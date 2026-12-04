@@ -13,6 +13,7 @@ Godot project folders stay in `~/godotprojects/`. This repo is the published sit
 ## Retro pages
 
 - `/retro/tennis-for-two`
+- `/retro/cathode-ray-tube`
 - `/retro/spacewar`
 - `/retro/missile-command`
 - `/retro/atlantis`
