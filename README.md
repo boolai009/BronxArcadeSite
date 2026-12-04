@@ -6,6 +6,8 @@ The site at https://bronxarcade.com/. Ten original browser games, plus the Retro
 
 Wasm builds and `turf-block-war/index.pck` are in the R2 bucket `bronxarcade-games`, not in `site/`. The other game packs are in `site/games/`.
 
+`site/_headers` is the header text for the Worker asset config. Do not upload that path as a static file. A published `/_headers` drops the security headers.
+
 Godot project folders stay in `~/godotprojects/`. This repo is the published site and the worker.
 
 ## Retro pages
