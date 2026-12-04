@@ -684,6 +684,42 @@ a.play {
 
 .paper p { margin: 0.45rem 0; }
 
+.paper h3 {
+  margin: 0.85rem 0 0.2rem;
+  font-size: 1.12rem;
+}
+
+.paper ul,
+.paper ol {
+  margin: 0.2rem 0 0.75rem;
+  padding-left: 1.25rem;
+}
+
+.paper li { margin: 0.28rem 0; }
+
+.paper li ul,
+.paper li ol { margin-bottom: 0.2rem; }
+
+.paper code { font-size: 0.92em; }
+
+.paper.article { transform: none; }
+
+.paper .sop {
+  display: block;
+  width: 0;
+  min-width: 100%;
+  box-sizing: border-box;
+  margin: 0.7rem 0 0.2rem;
+  padding: 0.8rem;
+  overflow-x: auto;
+  background: #1a1014;
+  color: var(--cream);
+  border: 3px solid #111;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  white-space: pre;
+}
+
 .paper a { color: #9a1460; }
 
 .paper a.retro-card { color: var(--ink); }

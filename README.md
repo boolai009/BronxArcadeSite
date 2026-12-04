@@ -13,8 +13,9 @@ Godot project folders stay in `~/godotprojects/`. This repo is the published sit
 ## Dev
 
 - `/dev`
+- `/dev/building-your-gaming-factory`
 
-The manifesto is on the page. No articles are up yet.
+The manifesto is on the index. One article is up. The page embeds `BLUEPRINT.md`, and the same file is at `/dev/BLUEPRINT.md`.
 
 ## Retro pages
 

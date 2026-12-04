@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Building your gaming factory · Bronx Arcade</title>
+  <meta name="description" content="The solo studio pipeline. BLUEPRINT.md, six stages, and the file that starts a new game repo.">
+  <meta name="theme-color" content="#120c0f">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/arcade.css">
+  <link rel="canonical" href="https://bronxarcade.com/dev/building-your-gaming-factory">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5578888340989943" crossorigin="anonymous"></script>
+</head>
+<body class="doc" data-ads="auto">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="play-bar">
+    <nav class="bar-links" aria-label="Site">
+      <a class="back" href="/index.html">The wall</a>
+      <a class="back" href="/retro.html">Retro</a>
+      <a class="back" href="/dev.html">Dev</a>
+    </nav>
+    <p class="bar-note">Bronx Arcade</p>
+  </header>
+  <main class="doc-main" id="content">
+    <article class="paper accent-pink wide article">
+      <p class="eyebrow">Blueprint</p>
+      <h1>Building your gaming factory</h1>
+
+      <h2>Stage 1: Architecting the Studio Floor (BLUEPRINT.md &amp; Git)</h2>
+      <p>Before building a single game, you have to build the factory. Instead of manually setting up folders and configs for every project, I start by sitting down with an AI to co-design a master specification file called <code>BLUEPRINT.md</code>. Think of it as the Standard Operating Procedures (SOPs) for the entire studio.</p>
+      <p>Inside <code>BLUEPRINT.md</code>, I formalize three core foundations:</p>
+      <ul>
+        <li>Standardized Studio Folder Anatomy: Every repository uses the exact same layout so both humans and AI agents always know where everything lives:
+          <ul>
+            <li><code>docs/</code> — The Game Design &amp; Art Bible (<code>GDD.md</code>), local factory rules (<code>BLUEPRINT.md</code>), and <code>CHANGELOG.md</code>.</li>
+            <li><code>skills/</code> — Reusable agent instructions (<code>AGENTS.md</code> and task-specific skill prompts).</li>
+            <li><code>assets_raw/</code> — Unprocessed AI generations and raw audio (kept separate so heavy source files never bloat browser load times).</li>
+            <li><code>assets_game/</code> — Cleaned, palette-locked sprites, WebP textures, and OGG sound effects ready for Godot.</li>
+            <li><code>src/</code> — The Godot project (<code>project.godot</code>, <code>.tscn</code> scenes, typed <code>.gd</code> scripts, and <code>.tres</code> data resources).</li>
+            <li><code>exports/web/</code> — The compiled HTML5 output ready for Bronx Arcade.</li>
+            <li><code>marketing/</code> — Promo videos, screenshots, GIFs, and launch copy.</li>
+          </ul>
+        </li>
+        <li>Strict Agent Guardrails: Rules AI agents are never allowed to break—such as never modifying <code>project.godot</code> blindly, never mixing deprecated Godot 3 syntax with Godot 4 typed GDScript, and never dumping raw assets into <code>src/</code>.</li>
+        <li>Everything is a Git Repo: Once <code>BLUEPRINT.md</code> is finalized, a CLI coding agent scaffolds the master template repo. Every new game starts by cloning that template into a fresh folder and Git repository. The Golden Rule: never let an AI agent touch a dirty working tree. Always commit a clean milestone first so a single <code>git reset --hard</code> restores everything in two seconds if an agent hallucinates a bad scene refactor.</li>
+      </ul>
+
+      <h2>Stage 2: The Creative Office — The Game Design &amp; Art Bible</h2>
+      <p>In a real game studio, engineers don't write engine code before the Creative Director locks down what the game actually is. Every repo starts in <code>docs/GDD.md</code> with a Game Design &amp; Art Bible.</p>
+      <p>Before opening Godot, I collaborate with AI to lock down three pillars:</p>
+      <ol>
+        <li>Core Gameplay Loop &amp; Controls: What does the player do in the first 10 seconds? What are the exact inputs, win/lose conditions, and scoring mechanics?</li>
+        <li>Art Direction &amp; Visual Bible: What is the visual identity? I define a fixed color palette, pixel grid resolution (e.g., 16x16 or 32x32), contrast rules, and UI styling so the game fits Bronx Arcade's bold, high-contrast aesthetic.</li>
+        <li>Scope &amp; Cut List: What features belong in the first playable version, and what gets cut so the game actually ships?</li>
+      </ol>
+
+      <h2>Stage 3: The Art Department (Solving the "AI Slop" Problem)</h2>
+      <p>The biggest giveaway of AI-assisted indie games is visual inconsistency—clashing pixel sizes, muddy lighting, or stray semi-transparent pixels. Treating the Art Department as a two-step pipeline keeps you in control as the Creative Director:</p>
+      <ul>
+        <li>The Drafting Table (<code>assets_raw/</code>): AI image and audio tools generate initial sprite sheets, tilesets, backgrounds, and chiptune sound effects using prompts strictly constrained by the Art Bible's palette and perspective rules.</li>
+        <li>Post-Processing &amp; Cleanup (<code>assets_game/</code>): Raw AI output never goes straight into the engine. Sprites run through cleanup tools (Aseprite, ImageMagick/Python scripts, or custom Godot shaders) to quantize colors to the locked palette, strip stray edge pixels, align sprite sheets to exact grid dimensions, and compress files into lightweight WebP and OGG formats so browser load times stay instant.</li>
+      </ul>
+
+      <h2>Stage 4: The Engineering Floor (src/, Agent Automation &amp; Milestones)</h2>
+      <p>With the Design Bible and engine-ready assets locked, production moves to the Engineering Floor. Instead of copying and pasting blindly from a chat window, I use specialized agent skills (<code>skills/</code>) to automate repetitive work while keeping human oversight on the "game feel":</p>
+      <ul>
+        <li>What AI Agents Automate: Scaffolding modular typed GDScript components (state machines, wave spawners, local browser <code>ConfigFile</code> high-score saves), generating balanced <code>.json</code> or <code>.tres</code> data tables for enemy waves and tower upgrades, and running automated HTML5 export scripts.</li>
+        <li>What Stays Human-Driven: Scene tree architecture, signal wiring, and "game juice" (tuning coyote time, input buffering, hit-stop frames, and screen shake so controls feel crisp at 60 FPS).</li>
+      </ul>
+      <p>To eliminate feature creep, every build advances through four strict milestones:</p>
+      <ol>
+        <li>Milestone 0 — The Greybox: Colored rectangles testing core movement, physics, and controls. If it isn't fun with boxes, it won't be fun with sprites.</li>
+        <li>Milestone 1 — The Vertical Slice: Integrating real sprites, sound effects, UI, and juice into one complete, playable 60-second arcade loop.</li>
+        <li>Milestone 2 — Systems &amp; Content Scaling: Expanding levels, enemy waves, upgrades, and browser high-score persistence via clean data tables.</li>
+        <li>Milestone 3 — Web Optimization &amp; Release: Shrinking HTML5 export size, verifying desktop/mobile inputs, and updating <code>CHANGELOG.md</code>.</li>
+      </ol>
+
+      <h2>Stage 5: Quality Assurance (exports/web/)</h2>
+      <p>Browser games live and die by zero-friction accessibility. Because Bronx Arcade requires no install and no account, a player decides within seconds whether to play or close the tab. Every release candidate passes two QA gates:</p>
+      <ol>
+        <li>Automated Headless Checks: Running Godot CLI scripts to verify that scenes load with zero null instance errors, wave math never divides by zero, and HTML5 web exports compile cleanly without thread or audio-buffer warnings.</li>
+        <li>The 30-Second Browser Test: Opening the exported build in a fresh incognito browser tab. Within 30 seconds, a brand-new visitor must understand what they control, what the goal is, and why it's fun, without reading a wall of tutorial text.</li>
+      </ol>
+
+      <h2>Stage 6: Publishing &amp; Marketing Desk (marketing/ &amp; Splash Updates)</h2>
+      <p>A game sitting silently on a server isn't finished—it needs a launch. Once QA signs off, the Marketing Desk runs a repeatable launch checklist using assets stored in <code>marketing/</code>:</p>
+      <ul>
+        <li>Gameplay Capture &amp; Promo Videos: Recording crisp 15-to-30-second gameplay hooks, looping GIFs, and vertical promo clips highlighting the core mechanic, paired with punchy hooks pulled straight from <code>GDD.md</code>.</li>
+        <li>Updating the Splash Site &amp; Dedicated Game Page: Deploying the <code>exports/web/</code> bundle to Bronx Arcade, featuring the build on The Wall, and publishing its dedicated page with full controls, strategy tips, screenshots, and <code>CHANGELOG.md</code> patch notes.</li>
+        <li>Community &amp; Social Rollout: Using marketing agent skills to draft tailored launch posts for X, Reddit indie dev communities, and Godot showcases—always linking directly to the zero-install browser build so players can jump right in.</li>
+      </ul>
+
+      <h2>The Factory in Action</h2>
+      <p>That is the complete solo studio pipeline: <code>BLUEPRINT.md</code> → Git Repo → Design &amp; Art Bible → Art Cleanup → Engineering Milestones → QA → Marketing &amp; Launch. It turns game development from an overwhelming mountain of unfinished ideas into a repeatable assembly line that fits into real life.</p>
+      <p>Want to play what comes off this assembly line? Head over to <a href="/index.html">The Wall</a> and launch a game right in your browser—or explore The Lab to read the Game Design Documents behind upcoming builds.</p>
+
+      <h2>How to start</h2>
+      <p>The blueprint below is the file. Make an empty directory. Save it there as <a href="/dev/BLUEPRINT.md">BLUEPRINT.md</a>. Feed that file to a CLI coding agent and tell it to initialize a new game repository. That is the instruction on the first lines of the file.</p>
+      <p>The Golden Rule still holds. Never let an AI agent touch a dirty working tree. Always commit a clean milestone first, so a single <code>git reset --hard</code> restores everything if an agent hallucinates a bad scene refactor.</p>
+      <h2>BLUEPRINT.md</h2>
+      <pre class="sop"># BLUEPRINT.md — Bronx Arcade Solo Game Studio SOP
+
+&gt; **Purpose:** Master specification for scaffolding, building, testing, and shipping zero-install Godot 4 HTML5 browser games for **Bronx Arcade**. Feed this file to a CLI coding agent in an empty directory to initialize a new game repository.
+
+---
+
+## 1. Studio Philosophy &amp; Non-Negotiables
+- **Target Platform:** Web Browser (HTML5 / WebGL2), desktop and mobile friendly.
+- **Zero Friction:** No account, no install, playable within 5 seconds of page load. Local progress/high scores saved via browser `ConfigFile` / `localStorage`.
+- **Engine Standard:** Godot 4.x using **strictly typed GDScript** (`var speed: float = 200.0`, explicit return types `-&gt; void`). Never use deprecated Godot 3 syntax.
+- **Asset Discipline:** Never dump unprocessed AI images or heavy WAV files into `src/`. All web assets must be palette-locked, grid-aligned, and compressed.
+
+---
+
+## 2. Standard Repository Anatomy
+Initialize every new game repo with this exact directory structure:
+
+```text
+game-slug/
+├── AGENTS.md                 # Entry instructions &amp; guardrails for CLI coding agents
+├── README.md                 # Quickstart, controls, and build commands
+├── .gitignore                # Ignores .godot/, exports/, assets_raw/, OS temp files
+├── docs/
+│   ├── BLUEPRINT.md          # Copy of this studio SOP
+│   ├── GDD.md                # Game Design &amp; Art Bible (locked before coding)
+│   └── CHANGELOG.md          # Public patch notes per milestone
+├── skills/
+│   ├── gdscript-coder.md     # Rules for modular nodes, signals, and typed GDScript
+│   ├── art-pipeline.md       # Palette quantization, sprite sheet slicing &amp; WebP rules
+│   ├── qa-browser-test.md    # Headless scene checks &amp; HTML5 export verification
+│   └── marketing-launch.md   # Promo video hooks, splash page copy &amp; social posts
+├── assets_raw/               # Unprocessed AI outputs &amp; raw audio (excluded from build)
+├── assets_game/              # Engine-ready WebP sprites, tilesets, fonts &amp; OGG audio
+├── src/                      # Godot 4 project root (project.godot, scenes/, scripts/, data/)
+├── exports/
+│   └── web/                  # Compiled HTML5 output (index.html, .wasm, .pck, .js)
+└── marketing/                # 15-30s gameplay captures, GIFs, thumbnails &amp; launch copy
+```
+
+---
+
+## 3. AI Agent Guardrails (`AGENTS.md` Rules)
+Every AI agent operating inside this repository must obey these rules:
+1. **Clean Git Tree Required:** Never run automated multi-file edits on an uncommitted working tree.
+2. **Protect `project.godot`:** Do not overwrite input maps, display scaling, or autoload singletons without explicit approval.
+3. **Modular Components:** Build small, reusable scripts (e.g., `HealthComponent`, `HitboxComponent`, `ScreenShakeCamera`) connected via Godot signals rather than monolithic manager scripts.
+4. **Data-Driven Content:** Store enemy stats, wave spawns, and upgrade curves in external `.json` or Godot `.tres` resource files under `src/data/`, never hardcoded inside gameplay loops.
+5. **Web Export Safety:** Avoid multithreaded features requiring `SharedArrayBuffer` unless explicitly configured; keep total HTML5 export size under **15 MB**.
+
+---
+
+## 4. Assembly Line Stages &amp; Milestones
+
+### Stage 1: Creative Office (`docs/GDD.md`)
+- [ ] Define the **10-Second Hook** (core loop, controls, win/lose conditions).
+- [ ] Lock the **Art Bible** (fixed color palette hex codes, base resolution, pixel grid size, UI font).
+- [ ] Write the **Scope &amp; Cut List** (what ships in v1.0 vs. what gets cut).
+
+### Stage 2: Art Department (`assets_raw/` → `assets_game/`)
+- [ ] Generate concept sprites, tilesets, and SFX into `assets_raw/` using Art Bible constraints.
+- [ ] Quantize colors to the locked palette and clean stray alpha pixels.
+- [ ] Export sprite sheets and compress final textures to `.webp` and audio to `.ogg` inside `assets_game/`.
+
+### Stage 3: Engineering Floor (`src/`)
+- [ ] **Milestone 0 (Greybox):** Core movement, physics, and controls playable with placeholder shapes. Commit to Git.
+- [ ] **Milestone 1 (Vertical Slice):** Integrate `assets_game/` sprites, SFX, hit-stop/screen shake, and HUD into one complete 60-second loop. Commit to Git.
+- [ ] **Milestone 2 (Systems &amp; Content):** Populate waves, levels, upgrades, and local high-score saving from `src/data/`. Commit to Git.
+
+### Stage 4: Quality Assurance (`exports/web/`)
+- [ ] **Headless Check:** Run Godot CLI to verify zero script parse errors or `null instance` warnings.
+- [ ] **HTML5 Export:** Compile release build to `exports/web/` and verify total bundle size.
+- [ ] **30-Second Browser Test:** Launch in an incognito browser tab. Verify controls, goal clarity, audio playback, and 60 FPS performance within 30 seconds.
+
+### Stage 5: Publishing &amp; Marketing Desk (`marketing/`)
+- [ ] Capture a 15–30 second gameplay trailer and looping GIF in `marketing/`.
+- [ ] Deploy `exports/web/` to **Bronx Arcade** and feature the game on **The Wall**.
+- [ ] Publish the dedicated game page with controls, strategy tips, screenshots, and `docs/CHANGELOG.md`.
+- [ ] Generate and post launch announcements tailored to the game's core hook.</pre>
+    </article>
+  </main>
+  <footer class="colophon">
+    <div class="wrap">
+      <nav class="foot-nav" aria-label="Site">
+        <a href="/index.html">The wall</a>
+        <a href="/retro.html">Retro</a>
+        <a href="/dev.html">Dev</a>
+        <a href="/about.html">About</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/contact.html">Contact</a>
+        <a href="https://xstreamio.com">XStreamIO</a>
+      </nav>
+      <p>bronxarcade.com</p>
+    </div>
+  </footer>
+  <script type="module" src="/js/ads.js"></script>
+</body>
+</html>
