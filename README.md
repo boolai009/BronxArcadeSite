@@ -12,6 +12,7 @@ Godot project folders stay in `~/godotprojects/`. This repo is the published sit
 
 ## Retro pages
 
+- `/retro/oxo`
 - `/retro/tennis-for-two`
 - `/retro/cathode-ray-tube`
 - `/retro/bertie-the-brain`
@@ -19,4 +20,4 @@ Godot project folders stay in `~/godotprojects/`. This repo is the published sit
 - `/retro/missile-command`
 - `/retro/atlantis`
 
-Third-party pictures on those pages are credited in the captions. The Computer History Museum photograph, the Arcade Artwork Odyssey² scan, and the YouTube still are copies kept so the pages still work if the original link goes away. They are not Bronx Arcade art. The Bertie page keeps a public-domain copy of U.S. patent 2,784,312. The Life photograph of the machine is not in this repo.
+Third-party pictures on those pages are credited in the captions. The Computer History Museum photograph, the Arcade Artwork Odyssey² scan, and the YouTube still are copies kept so the pages still work if the original link goes away. They are not Bronx Arcade art. The Bertie page keeps a public-domain copy of U.S. patent 2,784,312. The Life photograph of the machine is not in this repo. The OXO page keeps CC0 copies of the October 2024 replica monitor and rack photographs by BadgersCP. A 1952 photograph is not in this repo. A simulator screenshot is not in this repo.
