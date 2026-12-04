@@ -1,0 +1,7 @@
+# Playgama and AppLixir load third-party scripts on the play page.
+# Cross-origin isolation (required for Godot's threaded web export)
+# blocks those scripts, so this site exports games single-threaded
+# and does not send COOP or COEP.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

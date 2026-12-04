@@ -1,0 +1,18 @@
+# Bronx Arcade
+
+The site at https://bronxarcade.com/. Ten original browser games, plus the Retro pages.
+
+`site/` is the static site. `worker.js` is the Cloudflare Worker module. It serves feedback (likes and notes) and the player-token route. The secret `BDG_SECRET` stays in Cloudflare. It is not in this repo.
+
+Wasm builds and `turf-block-war/index.pck` are in the R2 bucket `bronxarcade-games`, not in `site/`. The other game packs are in `site/games/`.
+
+Godot project folders stay in `~/godotprojects/`. This repo is the published site and the worker.
+
+## Retro pages
+
+- `/retro/tennis-for-two`
+- `/retro/spacewar`
+- `/retro/missile-command`
+- `/retro/atlantis`
+
+Third-party pictures on those pages are credited in the captions. The Computer History Museum photograph, the Arcade Artwork Odyssey² scan, and the YouTube still are copies kept so the pages still work if the original link goes away. They are not Bronx Arcade art.

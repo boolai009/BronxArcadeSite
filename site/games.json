@@ -1,0 +1,555 @@
+{
+  "about": "List every web game here. Put its index.html in games/<slug>/. status \"auto\" shows Play once that file exists, and Details until then. \"coming-soon\" stays on the wall but will not launch. \"hidden\" stays off the wall. \"playable\" always offers Play.",
+  "games": [
+    {
+      "slug": "chrono-spire",
+      "title": "Chrono-Spire",
+      "tagline": "Hold one tower from stone clubs to Sci-Fi kaiju. Evolve, or watch it fall.",
+      "description": "Chrono-Spire is a single-tower defense game. One spire stands in the middle of the screen while goblins attack from both sides. You evolve it from stacked stone to a neon Sci-Fi fortress across nine ages. Every age changes the crown gun, the core weapon, the walls, and the floors. If the shell breaks, the spire de-evolves, knocks the horde back, and drops Tech Scrap so you can climb again.",
+      "tags": [
+        "tower defense",
+        "pixel",
+        "arcade"
+      ],
+      "engine": "Godot 4.7",
+      "players": "1",
+      "status": "auto",
+      "cover": "assets/covers/chrono-spire.jpg",
+      "accent": "#c6ff4a",
+      "controls": "Click a weapon to aim it yourself. 1 and 2 toggle Crown and Core. Q or SUPER fires the Crown's super shot at the closest dangerous enemy. Space starts the next wave. T, A, and K open Tech, Armory, and Skills. F changes game speed. P or Esc pauses.",
+      "story": [
+        {
+          "heading": "The game",
+          "paragraphs": [
+            "Chrono-Spire is a single-tower defense game. One spire stands in the middle of the screen while goblins attack from both sides. You evolve it from stacked stone to a neon Sci-Fi fortress across nine ages. Every age changes the crown gun, the core weapon, the walls, and the floors. If the shell breaks, the spire de-evolves, knocks the horde back, and drops Tech Scrap so you can climb again.",
+            "The run is 70 waves, then Endless. Goblin eras follow the wave, not your tower, so an old crossbow still feels old when the sky fills with jets and kaiju. Weapons fire on their own, or you grab one and aim it. Scouts study the tower and send whatever you forgot to counter. Each age ends in a horde rush, and the giants stomp in with the ages: a kiln colossus, a war mammoth, a steam gorilla, a robo-rex, a star squid, and Mecha-Gork."
+          ]
+        },
+        {
+          "heading": "How it's built",
+          "paragraphs": [
+            "Chrono-Spire is built around one tower and two clocks. The tower is the whole base: base, core, and crown, then floors of extra guns. One clock is yours. You spend gold and ore to evolve it from stone to Sci-Fi. The other clock belongs to the goblins. Their era advances with the wave number, whether or not you kept up. The game is the gap between those two clocks."
+          ]
+        },
+        {
+          "heading": "One tower, both sides",
+          "paragraphs": [
+            "A normal tower defense spreads you across lanes. This one puts everything in the middle of a small pixel screen and sends the siege in from the left and the right at once. Walls, traps, and a crushing gate sit on plots beside the spire. Fliers go over the walls, burrowers go under them, bombers blow them up. The ground is a second fight, not decoration.",
+            "The tower itself is three parts that swap together when the era changes. The base is the shell. The crown is the main gun. The core is the active weapon. Stories add hit points, crown range, and mounts. Any gun from the current age or an older one can go on a mount. The crown also keeps one super shot, saved for a giant or fired by hand at the most dangerous enemy in range."
+          ]
+        },
+        {
+          "heading": "Falling backward is the real progression",
+          "paragraphs": [
+            "Damage does not only empty a health bar. When the current era\u2019s shell breaks, the tower de-evolves one age. The horde is knocked back, the screen shakes, and Tech Scrap drops so the lost era can be bought back at a discount. The run ends only if that happens in the Stone Age. Higher-era guns and tech go dormant and wake up again if you climb back. A scrap rebuild returns at half health, and repeating it on the same era costs more, so collapsing on purpose is a bad plan.",
+            "That makes a setback a turn in the run, not a reload. Salvager skills exist because coming back from a fall is a build, the same way aiming by hand or trusting the auto-guns is a build."
+          ]
+        },
+        {
+          "heading": "The goblins study the tower",
+          "paragraphs": [
+            "Each goblin age lasts six waves, with two blend waves between ages. A full run is 70 waves, then Endless. From wave 5, scouts read the tower during prep and replace part of the next wave with goblins that fit its holes: no anti-air, no way to see burrowers or cloakers, thin walls, too many traps, weapons that cannot punch armor. The hint names the threat and the counter. Fix it before the wave and that threat leaves. A counter is only used if you are far enough along to buy it.",
+            "When the crafted part of a wave dies, a horde of that age\u2019s simplest goblin rushes in from both sides. They are tougher and faster than their normal cousins, so splash helps and walls and traps do the holding.",
+            "Each new goblin age also sends a kaiju. Later ages send two. From the AI Age, pups soak most of the giant\u2019s hits until they die. The giant\u2019s health grows with every working floor gun, and near the tower it knocks random floor guns offline. A spire bristling with guns meets a bigger monster and has more to lose when it stomps."
+          ]
+        },
+        {
+          "heading": "A gun keeps the century it was built in",
+          "paragraphs": [
+            "Armor takes a flat bite out of every hit, so a fast light gun barely scratches a plate and a heavy shell punches through. Tanks ignore weapons from earlier epochs entirely. Other Sci-Fi goblins take half damage from Industrial weapons and anything older. Information Age, AI, and Sci-Fi guns still hit them for full. An old floor gun mounted on a new tower is still the old gun. That is why replacing the crown matters more than filling every floor with leftovers.",
+            "Being behind the goblin era has its own penalty, separate from the gun\u2019s age: they take less damage and hit harder, up to two eras, and the screen says so. Being ahead pays bonus gold. Kills still drop scrap, which is the way back up.",
+            "Weapons shoot by themselves. Grabbing one and aiming it pays a small bonus, so the player is a commander who can step in, not a gunner who has to hold every trigger. Manual aim stays on that slot even if a de-evolution turns the gun into the previous age\u2019s version."
+          ]
+        },
+        {
+          "heading": "Two trees, two lifetimes",
+          "paragraphs": [
+            "Tech is bought during the run and is tied to an era. Each age has a key node that gates the next evolution, plus nodes for the crown, the core, the floors, and the counters to that age\u2019s tricks. When the tower falls back, tech above the new era sleeps.",
+            "Commander skills are the other tree. Points come slowly, fewer than the tree costs, and the whole tree resets every run. The three branches are manual aim, auto-guns, and recovery from de-evolution. Skills stay active through a fall. Tech is the age you reached. Skills are who you are this run."
+          ]
+        },
+        {
+          "heading": "Ore, and the age it belongs to",
+          "paragraphs": [
+            "Gold pays for repairs, slots, stories, and evolution. Ore is the second purse, and each metal belongs to an age. The mine pays the current era\u2019s ore every wave, with a little of the next age mixed in. Veins pop up during the fighting and have to be clicked before they crumble. The trader will buy or sell during prep, and the price gets worse the more you trade that pause. Evolving, upgrading, and tech all ask for the ore of their age. Scrap rebuilds after a fall do not, because scrap is the comeback currency, not a second mine."
+          ]
+        },
+        {
+          "heading": "What is meant to stand out",
+          "paragraphs": [
+            "The standout is the reversible tower. Most defense games only get stronger. This one can lose an age in the middle of a run and still be the same tower, with dormant guns, a cheaper rebuild, and a horde that did not wait for you.",
+            "The second standout is that the enemy calendar and the player calendar are separate on purpose. A player who rushed Sci-Fi meets stone goblins and gets rich. A player who stalled meets jets with a crossbow and feels it in the damage. Scouts, kaiju, and epoch armor all push the same idea: the build you brought is what the wave is about.",
+            "The rest of the presentation follows that. The screen stays small and pixel-sharp. The art is comic, big heads and bug eyes. The music follows the goblin age, not the tower, so the soundtrack belongs to whoever is attacking. Prep is where the decisions are. The wave is where they get answered."
+          ]
+        }
+      ],
+      "promo": "https://www.youtube.com/watch?v=f7JPm8gY7Mg"
+    },
+    {
+      "slug": "turf-block-war",
+      "title": "Turf / Block War",
+      "tagline": "Secretly arm a Henchman. Drive the other crew's Blood to 0.",
+      "description": "TURF / BLOCK WAR is a two-crew street card battler. Each turn you secretly arm a Henchman and try to drive the other crew's Blood to 0.",
+      "tags": [
+        "card",
+        "strategy",
+        "arcade"
+      ],
+      "engine": "Godot 4.7",
+      "players": "1\u20132",
+      "status": "auto",
+      "cover": "assets/covers/turf-block-war.jpg",
+      "accent": "#ff3d8a",
+      "controls": "Click cards into a Henchman, Weapon, or Mod slot. Pick Push, Hold, or Hustle, then Lock In. In Turf War, pick the block first. Hover a Blood, Cred, Heat, deck, or hand icon to read it. Pause with the button or Escape.",
+      "eyebrow": "Two crews",
+      "story": [
+        {
+          "heading": "The game",
+          "paragraphs": [
+            "TURF / BLOCK WAR is a two-crew street card battler. Each turn you secretly arm a Henchman and try to drive the other crew's Blood to 0.",
+            "You play a Bronx block: dogs, corner hustlers, syndicate shooters, muscle, and bodega healers. A fight is a clash of three card slots, then the survivor stays on the block until they are knocked out."
+          ]
+        },
+        {
+          "heading": "How a match plays",
+          "paragraphs": [
+            "Each crew starts with Blood (15 in Classic, 20 in Turf War). Blood at 0 loses. Both at 0 is a draw.",
+            "Block Cred is the only resource. It starts small (2 or 3) and the cap rises by 1 each turn, up to 6 or 9, then refills. You draw 4 cards to open Classic (6 in Turf War), then 1 a turn. Drawing from an empty deck is Fatigue: lose 1 Blood.",
+            "Each turn you lock in a loadout before you see the other crew's.",
+            "One Henchman, one Weapon, and one Mod, all optional, total cost at most your Cred.",
+            "A secret Stance: Push, Hold, or Hustle.",
+            "An optional buy from a market.",
+            "Then both sides reveal and the block resolves. A Henchman stays out with its remaining Grit until it is knocked out. A Weapon stays for its Ammo turns, or until that Henchman falls. A Mod lasts one turn. You cannot play a Weapon or Mod onto an empty block.",
+            "Damage past a Henchman's Grit spills into the owner's Blood, so overkill matters. In Classic, a hit on an empty block goes straight to Blood. You have to contest the street or you get hit for free."
+          ]
+        },
+        {
+          "heading": "Two ways to win the block",
+          "paragraphs": [
+            "Classic is one block. One Henchman each. The fight is a race to delete Blood.",
+            "Turf War is three blocks, resolved left to right, with Blood carrying between them. An empty block is not punched. Every block where your Henchman is standing and theirs is not costs them 1 Blood at the end of the turn. Knockout spillover still hits Blood. You are holding territory, not only trading blows. Cred, hand size, and Blood are all higher so you can staff more than one corner."
+          ]
+        },
+        {
+          "heading": "The clash is one shared grammar",
+          "paragraphs": [
+            "Every card uses the same stat sheet. An ability is a number or a flag, and the rules text is generated from those stats. Nothing in the fight code checks a card's name.",
+            "Attack depends on the weapon type.",
+            "A Henchman's ATK is its own.",
+            "A Firearm replaces that ATK. A cheap body with a gun is dangerous. Shorty's line is the rule: a gun does not care how tall you are.",
+            "A Melee weapon adds to ATK, so a strong body plus a bat is the other plan.",
+            "Then a short, fixed order: break the enemy Mod, disarm their weapon, snipe Blood, apply attack bonuses, halve ATK if blinded, then armor and bulwark. First Strike hits before the other side can answer, and a knocked-out side does not hit back. Armor Piercing skips Armor. Bulwark (flat damage reduction) still applies. After the hit come backfire, hustle money, healing, lifesteal, and card draw.",
+            "That split is the design bet. New cards are new combinations of the same verbs, so a card can be tuned by changing a number instead of writing a new rule."
+          ]
+        },
+        {
+          "heading": "The layers around the fight",
+          "paragraphs": [
+            "Four systems sit on top of the clash. Each one is data, and each one enters the fight as extra stats on a side."
+          ]
+        },
+        {
+          "heading": "Stances",
+          "paragraphs": [
+            "Stances are a hidden rock-paper-scissors, revealed with the cards. Push beats Hustle for +2 ATK. Hold beats Push and takes 2 less damage from every hit. Hustle beats Hold for +1 Cred next turn and a draw. Same stance, or no stance, and nobody wins it."
+          ]
+        },
+        {
+          "heading": "Heat",
+          "paragraphs": [
+            "Heat is the cost of shooting. Firearms add Heat every turn they fight, and Heat cools by 1 on its own. At 6, the cops raid: firearms are confiscated, next turn's Cred drops by 2, and Heat resets. Heat is public. Guns are the equalizer, and the raid is why you cannot live on them."
+          ]
+        },
+        {
+          "heading": "Crews",
+          "paragraphs": [
+            "Crews are deck identity. Two or more cards from the same crew on one block grant that crew's bonus.",
+            "Pound: 1 extra Blood damage when you attack.",
+            "Syndicate: +1 ATK if your Henchman survived last turn.",
+            "Corner: +1 Cred next turn if your Henchman lives.",
+            "Muscle: +1 ATK.",
+            "Bodega: Heal 1 Grit after the clash."
+          ]
+        },
+        {
+          "heading": "Block Events",
+          "paragraphs": [
+            "Block Events are a shared, public pile both players see while planning: Quiet Night, Block Party, Blackout, Police Sweep, Rain, Heatwave, Bodega Sale, Ambulance, News Crew, Check Day. They change costs, Heat, or stats for the turn so the same two decks do not play out the same way twice."
+          ]
+        },
+        {
+          "heading": "Markets",
+          "paragraphs": [
+            "Markets are the mid-match draft. The Black Market costs 3 Cred, only while you are behind on Blood, at most 3 buys, from a curated pool of strong cards. Chinatown is free, once per match, and can be any card in the game, including Fireworks, which can stop the rival from playing cards next turn if your Henchman survives."
+          ]
+        },
+        {
+          "heading": "Deck design",
+          "paragraphs": [
+            "A legal deck is 12 cards, at most 3 copies of any card, and at least 4 Henchmen. Market-only cards cannot be built in. Six presets are the identities the crews are built around.",
+            "Block Starter is a mixed teaching deck.",
+            "Pound Boss is cheap dogs and melee, biting first and packing extra Blood damage.",
+            "Syndicate Enforcer is small bodies and guns. Shorty plus a pistol is the plan.",
+            "Corner Crew is economy: survive, gain Cred, and The Plug pulls Black Market cards.",
+            "Heavy Hitters is high-Grit bodies and bats.",
+            "Bodega Crew is medics, cheese, and first-aid. They win by staying on the block.",
+            "There is a deck builder on the match screen. Solo plays your saved deck against a preset. Two Player can send a deck list, and the same legality rules apply on both sides."
+          ]
+        },
+        {
+          "heading": "Why it is built this way",
+          "paragraphs": [
+            "The match is deterministic from a seed. Both players send only card ids, a market buy, and a stance. Once both are locked in, every client runs the same resolve step. That is what makes online play lockstep: same decks, same seed, same mode, same inputs, same result. Stances stay secret until both arrive, the same way the cards do. The AI plays from public information only, and if no person is found in 12 seconds it takes the empty seat.",
+            "Balance is measured, not guessed. A score is how far every preset matchup sits from 50/50, plus a penalty when a card's win rate falls outside 40\u201360%. An auto-tuner proposes \u00b11 changes, tests them on the same seeds, and writes a report. A person applies the changes. Card data is version 12. Classic matchups landed near even. Turf War is still softer: Bodega's healing across three blocks has been the outlier, and later tune rounds are not in the data yet.",
+            "The known limit is the same one the design accepts. The AI is the balance opponent, so people will find stronger lines than it does. With a shared seed, a modified client could also compute the rival's draw order. Fine for a casual match. A competitive one would have the server own the shuffle and send each player only their own cards."
+          ]
+        }
+      ],
+      "promo": "https://www.youtube.com/watch?v=PcjhhkHlgYw"
+    },
+    {
+      "slug": "tower-siege",
+      "title": "Tower Siege",
+      "tagline": "Survive. Upgrade. Reign.",
+      "description": "Hold the rooftop. Aim the cannon, chew through the waves, and stack upgrades before the crowd reaches the door. Gold you earn sticks around for the next run.",
+      "tags": [
+        "tower defense",
+        "action",
+        "arcade"
+      ],
+      "engine": "Godot 4.7",
+      "players": "1\u20132",
+      "status": "auto",
+      "cover": "assets/covers/tower-siege.jpg",
+      "accent": "#3ec5ff",
+      "controls": "Aim with the mouse. The tower fires on its own. Pick an upgrade whenever the XP bar fills. M or the SOUND button turns sound on or off.",
+      "eyebrow": "One cannon",
+      "promo": "https://www.youtube.com/watch?v=dPBhTQwvdYc",
+      "story": [
+        {
+          "heading": "The game",
+          "paragraphs": [
+            "Tower Siege is a one-screen rooftop defense game. You hold a single cannon in the middle of a black neon arena, aim it, and keep the crowd from reaching the tower. Kills fill an XP bar. Each level-up pauses the run and offers three upgrades. Gold from the run stays on the device and buys permanent upgrades between runs. The run has no finish line. It ends when the tower hits zero.",
+            "One tower. Enemies walk in from every edge of the screen and die when they touch it, but each one that connects takes a bite out of the tower's health. The cannon fires on its own. Your job is where it points.",
+            "Between the steady trickle of enemies, a packed burst charges in from one direction every minute. New enemy types join as the minutes pass: weavers that snake, chargers that telegraph a dash, orbiters that circle and shoot, splitters that break into two. Every third wave brings a boss. On Throgs Neck, that boss is a pair of mini-bosses instead.",
+            "Kills pay XP and gold. When the XP bar fills, the field freezes and you pick one of three cards. Cards change the gun (pierce, explode, chain, helix), add a second weapon (railgun, flak, sawblade, orbital laser), or change the tower itself (thorns, EMP, a slow field). The build is whatever you draft that run. Gold banks at the end and buys starting power for every future run: more health, faster fire, a free opening card, a last stand that lets the tower dip below zero once.",
+            "Three Bronx arenas change the rules without changing the cannon. South Bronx Core is the even fight. Harlem River Reactor spins plasma arcs that cook anything crossing them and jam the main gun if you aim through a live arc. Throgs Neck Overdrive makes enemies 25% faster and pays 35% more XP and gold.",
+            "Two Player puts a second tower on the field. You take the blue one, a partner or an AI takes the orange one, and the run ends only when both are down."
+          ]
+        },
+        {
+          "heading": "Fantasy",
+          "paragraphs": [
+            "You are the last gun on a Bronx rooftop. The field is black, the tower and the enemies are neon, and the only score that matters is how long the door stays shut. Power comes from drafting a ridiculous gun, not from placing more towers."
+          ]
+        },
+        {
+          "heading": "Moment to moment",
+          "paragraphs": [
+            "Aim. The tower tracks the mouse on desktop and web. On Android, drag anywhere like a thumbstick, or leave Auto-Target on and it snaps to the nearest enemy.",
+            "The main gun fires by itself, about 1.5 shots a second for 10 damage at the start of a fresh save.",
+            "Pick a card. When XP fills, the run pauses and three upgrades are offered. You take one.",
+            "Spend gold. Between runs, the Upgrades screen buys permanent bonuses.",
+            "An enemy that reaches the tower deals its damage once and is removed. That kill pays nothing. Shooting it down pays XP, gold, and 10 score."
+          ]
+        },
+        {
+          "heading": "The run",
+          "paragraphs": [
+            "A run starts the moment you press Start. There is no build phase and no path to lay.",
+            "The tower sits at the center with 100 HP, modified by permanent health upgrades.",
+            "For the first 20 seconds only Runners spawn, so the opening is readable.",
+            "After that, a weighted mix walks in from random edges. The spawn gap starts at 2.5 seconds and tightens by 0.02 seconds each spawn, down to 0.4 seconds. Every three waves cleared, each spawn drops one extra enemy.",
+            "Every 60 seconds a wave fires. A banner says WAVE N INCOMING, and a burst of 8 + 3 \u00d7 wave runners charges from one random direction, staggered 0.15 seconds apart. Once Weavers exist, every third body in that burst is a Weaver.",
+            "After the burst, enemy HP rises 20%. The first new type for that wave is announced: NEW ENEMY.",
+            "Every 3rd wave, after the burst, a boss walks in. The field can hold one boss at a time. Throgs Neck sends two mini-bosses from opposite sides instead.",
+            "Score is 10 per kill plus the gold earned that run. The HUD shows tower HP, the XP bar, the wave callouts, and a pause button. Sound toggles with M or the SOUND button."
+          ]
+        },
+        {
+          "heading": "Enemies",
+          "paragraphs": [
+            "All of them walk toward the tower unless their pattern says otherwise. HP below is the wave-1 value. Later waves multiply it.",
+            "Runner. The crowd. Straight line. HP 10, speed 85, hit 8.",
+            "Fast. Same body, almost twice as quick, softer hit. HP 10, speed 160, hit 5.",
+            "Tank. Slow, three hits at the start, hurts. HP 30, speed 40, hit 25.",
+            "Weaver. Unlocks after wave 1. Same as a Runner, but snakes side to side. The weave tightens as it gets close so it still connects. HP 10, speed 75, hit 8.",
+            "Charger. Unlocks after wave 2. Walks in, stops for 0.8 seconds inside 320 units, then dashes at 430. If the dash misses off-screen, it walks back. HP 30, speed 55 then 430, hit 20.",
+            "Orbiter. Unlocks after wave 3. Reaches a ring 230 units out, circles one or two loops, and fires a shot at the end of each loop. Then it leaves. Leaving pays nothing. The shot is a one-hit projectile for 12 damage. HP 20, speed 120, hit 10 plus the shot.",
+            "Splitter. Unlocks after wave 4. On a rewarded death it bursts into two Fast enemies at half the current difficulty. HP 20, speed 60, hit 10.",
+            "Boss. Every 3rd wave on South Bronx and Harlem. Slow and huge. HP 500, speed 30, hit 40.",
+            "Mini-boss. The Throgs Neck pair. Smaller, quicker, still a spike. HP 220, speed 48, hit 25.",
+            "Gold is 1 for a Runner, Fast, or Weaver, 2 for a Splitter, 3 for a Tank, Charger, or Orbiter, 10 for a mini-boss, and 20 for a boss. XP follows the same shape, from 8\u201312 on the small bodies up to 100 on the boss."
+          ]
+        },
+        {
+          "heading": "Draft",
+          "paragraphs": [
+            "XP to the first card is 50. Each card multiplies the next threshold by 1.5. While a pick is open, further XP waits, so one kill cannot open two menus.",
+            "The offer is three cards still under their level cap, drawn from one shared pool. Cards fall into four jobs.",
+            "Make the main gun denser. Heavy Rounds (+30% damage, 5 levels), Rapid Fire (+25% fire rate, added rather than multiplied, 5 levels), High Velocity, Heavy Caliber, Spread Shot, Dual Barrel, Mirror Shot, Piercing Rounds, Ricochet, Split Shot, Overcharge (every 5th shot is 3\u00d7), Overclocked (+60% fire rate and a \u00b115\u00b0 spread), Twin Helix Barrage (two sine-wave streams).",
+            "Put a status on the bullet. Cryo Rounds, Thermite, Cryo-Shatter, Static Charge, Corrosive Acid, Critical Strike (3\u00d7 damage, chance caps at 60%), Execute Protocol (kill anything under 15% HP), Chain Lightning, Prism Splitter (tanks and bosses shed three shards).",
+            "Add a weapon that is not the main gun. Railgun every 4 seconds, Flak Cannon every 3 seconds into the densest cluster, Sawblade that bounces, Orbital Sentinel, Orbital Laser sweep, Tesla Satellites, Thermal Shockwave every 6 seconds (double versus tanks and bosses).",
+            "Change the tower. Lifesteal, Cryo Emitter aura, Chrono Field (nearby enemies move 35% slower), Thorns, EMP Pulse, Emergency Nova knockback, Time Warp every 20 kills, Overload Core (taking damage fires a screen-wide stun on a 30 second cooldown).",
+            "Head Start, a permanent upgrade, grants one random card before the first enemy."
+          ]
+        },
+        {
+          "heading": "Between runs",
+          "paragraphs": [
+            "Gold from the run is saved when the tower falls. The bank buys these, and each next level costs more.",
+            "Better Ammo: +15% starting damage. Cap 5.",
+            "Quick Trigger: +10% starting fire rate. Cap 5.",
+            "Reinforced Tower: +25 max HP. Cap 5.",
+            "Armor Plating: \u22121 damage from every hit. Cap 3.",
+            "XP Booster: +20% XP. Cap 3.",
+            "Gold Rush: +20% gold. Cap 3.",
+            "Head Start: one free card at the start of every run. Cap 1.",
+            "Last Stand: the tower can survive down to \u221230 HP. Cap 1.",
+            "Critical Chance: +5% starting crit. Cap 4.",
+            "Fast Learner: \u22125% XP needed per level. Cap 3.",
+            "Salvage: gold when a bullet expires. Cap 2.",
+            "Tower Repair: start each run at +20% HP. Cap 3.",
+            "Cursed Bullets: +20% damage, and you take +1 damage. Cap 1.",
+            "Magnetized Hull: +50% XP and gold pickup radius. Cap 2.",
+            "The save lives on the device. Web keeps it in the browser. Android keeps it on the phone."
+          ]
+        },
+        {
+          "heading": "Arenas",
+          "paragraphs": [
+            "You pick the arena on the main menu. It applies to that run.",
+            "South Bronx Core. Even speed, even rewards, one boss every third wave. The black field with a faint grid.",
+            "Harlem River Reactor. Four plasma arcs rotate around the tower on a five-second cycle. They warn, then go live for 1.4 seconds and burn anything standing in them. Aiming the main gun through a live arc jams it. The gun is fine the moment the arc passes.",
+            "Throgs Neck Overdrive. Enemies move 25% faster. XP and gold are 35% higher. Every third wave is two mini-bosses instead of one boss."
+          ]
+        },
+        {
+          "heading": "Two Player",
+          "paragraphs": [
+            "Two Player looks for a partner through the BDG lobby. If nobody is there, an AI takes the orange tower and aims at whoever is assigned to it.",
+            "The towers stand left and right. Enemies spawn toward the nearer living tower, and if one tower falls the survivors retarget the one still standing. The run ends when both towers are down. The host runs the simulation. The guest aims their own tower and sees a live snapshot of positions, health, XP, and cards. On even-numbered level-ups the partner drafts. On the others, you do."
+          ]
+        },
+        {
+          "heading": "When the tower falls",
+          "paragraphs": [
+            "The field freezes and the game-over screen shows the gold and score from that run. Solo play can watch a rewarded ad once to revive at 55% HP. Enemies near the tower are pushed back, and gold already banked is not paid again. A second ad can double that run's gold. Two Player has no revive. Play Again starts a new run on the same arena."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "last-train",
+      "title": "Last Train",
+      "tagline": "The last train is leaving.",
+      "description": "The last train is leaving. Run the roofs, jump the gaps, and duck birds, branches, and the shot from the street. Pick up a gun and it fires for you. Express trains speed you up. Slow freight lets you breathe. Your best run stays on this device.",
+      "tags": [
+        "arcade",
+        "runner",
+        "action"
+      ],
+      "engine": "Godot 4.7",
+      "players": "1\u20132",
+      "status": "auto",
+      "cover": "assets/covers/last-train.jpg",
+      "accent": "#ff3d8a",
+      "controls": "Jump: Space, W, Up, Enter, click, or tap. Duck: S, Down, right-click, or swipe down. In the air, this drops you faster. Pause: P, Esc, or the pause button. Tap, click, or P resumes. Sound: M, or SOUND. Initials: type A to Z, or use plus and minus. Enter or DONE locks them in. One player, or two stacked. Keyboard, mouse, or a finger. Nothing to install.",
+      "eyebrow": "The roofs",
+      "promo": "https://www.youtube.com/watch?v=Fkzq_20Se5g",
+      "story": [
+        {
+          "heading": "The game",
+          "paragraphs": [
+            "The last train is leaving. Run the roofs, jump the gaps, and duck birds, branches, and the shot from the street. Pick up a gun and it fires for you. Express trains speed you up. Slow freight lets you breathe. Your best run stays on this device.",
+            "Last Train is an endless runner played on top of a moving train. You do not steer. The train does the going. You jump, you duck, and you stay on the roof until you don't.",
+            "It starts as a clean run of coaches. Then the trains change. Boxcars, flatbeds, tankers, and double-deckers roll in, each with its own roof height, so the same jump is a different problem depending on what you are leaving and what you are landing on. A new train can be an express or a slow freight. The express kicks the speed up and blows the horn. The freight eases off and rumbles. The run itself also gets faster the farther you get.",
+            "The score is cars cleared. One number, top left, with your best beside it. Fall, and the screen tells you how: missed the car, slammed into a car, tripped on junk, bumped a hobo, clipped a branch, shot by a cop, hit by a bird, hit by flying trash."
+          ]
+        },
+        {
+          "heading": "Gameplay design",
+          "paragraphs": [
+            "The train is already leaving. Forward is not a button.",
+            "A jump you are asked to make can be made, including the climb onto a taller car. The run gets harder by adding things to dodge, not by hiding an impossible hole.",
+            "Early on, you jump. Later you duck, you time a bird, you slide under a shot, or you let the gun spend a round.",
+            "Express and freight change how the same roof feels.",
+            "The only prize is the count, and three initials if that count cracks the top ten."
+          ]
+        },
+        {
+          "heading": "One run",
+          "paragraphs": [
+            "One run. The title plays itself. A demo is already far enough along to show trains, birds, and junk, and the panel flips between how to play and the top ten. Press, click, or tap, and the demo gets out of the way.",
+            "You start on the first coach. The hint stays up until the first jump. Space, click, or tap to jump. Down, S, a right-click, or a swipe down to duck. In the air, holding duck drops you faster, which is how you stick a short landing or slip under something high.",
+            "You can still jump for a beat after your feet leave a roof. Land near the lip of the next car and you catch it. Come in too low on a taller car and you slam the side. Drop between cars and the run ends when you pass the rails.",
+            "Pause with P, Esc, or the button at the top right. The game also pauses when the tab loses focus. Resume, restart, or quit. Restart and quit ask first. M, or the SOUND button, cuts the noise.",
+            "After a fall, jump to ride again. A score that belongs on the board stops for three initials. Type them, or tap plus and minus, then DONE. Wait on the game-over screen and the demo comes back."
+          ]
+        },
+        {
+          "heading": "The cars",
+          "paragraphs": [
+            "Every train is one kind of car, a few cars long, painted in one of four looks. A stripe of pink, cyan, yellow, or lime marks which train you are on. The roof is what matters.",
+            "Coach. The opening train. A mid roof, and the only kind until you have cleared a couple of cars.",
+            "Boxcar. Taller than a coach. Joins once the run has started.",
+            "Flatbed. The low roof. Easy to drop onto, easy to overshoot if you came off something tall.",
+            "Tanker. Sits between the flatbed and the coach.",
+            "Double-decker. The high roof. It shows up once you have some cars behind you. Jumping up to it is the long jump. Jumping off it is the long fall.",
+            "Gaps widen as the score climbs, then stop at the farthest jump that still lands. A hazard on a roof leaves room to land in front of it and room to take off behind it. Junk near the end of a car can be jumped in a way that carries you across the next gap. A branch cannot. You need the roof after it.",
+            "When your feet hit a new train, the speed eases toward that train. You feel the express before you read the banner."
+          ]
+        },
+        {
+          "heading": "What shows up",
+          "paragraphs": [
+            "Nothing arrives all at once. Each new threat waits until you have cleared enough cars, then a banner names it. Birds and bags only meet you over open roof, clear of the gaps and the junk, so there is a way through.",
+            "1. Junk on the roofs. Crates, tires, and bags. Jump them. You can land on top. Running into the side trips you.",
+            "2. Birds. Some you jump, some you duck, some you can run beneath. A close pass whooshes.",
+            "3. High branches. They hang where a jump will clip them. Stay down.",
+            "4. A hobo. He paces the roof. Jump him, or shoot him once you have the gun. Bumping him ends the run.",
+            "5. Wavy birds. Same bird, now on a rhythm. Watch the rise.",
+            "6. A gun. Lying on the roof. Pick it up.",
+            "7. Low branches. These want a duck.",
+            "8. Flying trash. Bags on the wind, slower than the birds, tumbling.",
+            "9. A cop on the street. He winds up and fires a bolt at head height. Duck on the roof and it goes over you. Jump through it and it doesn't.",
+            "10. Diving birds. They drop in as they reach you, then climb away.",
+            "11. Zigzag birds. They cut up and down on a hard beat.",
+            "After that, the set is the same and the train is faster. More birds, less time, wider gaps that are still jumps you can make."
+          ]
+        },
+        {
+          "heading": "The gun",
+          "paragraphs": [
+            "The gun is a pickup, not a mode. Walk over it and it loads. It fires by itself at the nearest bird, bag, or hobo in front of you, and it tells you so: GUN, and the shots you have left.",
+            "It does not clear branches, and it does not shoot the cop. Those stay yours. Ammo is a pocketful. A later gun tops it up if you are not already full. When it is empty, the roof is back to jump and duck."
+          ]
+        },
+        {
+          "heading": "The score",
+          "paragraphs": [
+            "Every car you clear adds one. The first coach is the platform you start on, so the count begins at the first gap you actually cross. Your best is kept on this device, with the sound setting.",
+            "The top ten is ten rows of three initials. Make the board and the game asks for the letters before it lets you ride again. The list is the one on this device. There is no account."
+          ]
+        },
+        {
+          "heading": "Two on one train",
+          "paragraphs": [
+            "TWO PLAYER is on the title. Put in a name and look for someone else. The screen splits. Your partner rides the top half. You ride the bottom. Both of you are on the same track, built once for the match, so the gaps, the junk, and the birds agree. How far you get is your own feet.",
+            "If the lobby stays empty, an AI rider takes the other roof. The match still starts.",
+            "Fall while your partner is still up and you can RIDE AGAIN. That puts you back at the front of the same track. They keep their run. When both of you are down, the two scores sit over the top ten, and the host starts the next ride.",
+            "In the split, jump in the bottom half of the screen. Down, S, or a swipe still ducks."
+          ]
+        },
+        {
+          "heading": "Look and noise",
+          "paragraphs": [
+            "Night, a brick skyline drifting behind a farther one, track under the wheels, signals and gantries along the right of way. The cars are inked New York rolling stock, four paintings of each kind. The runner is a kid in a red cap and a blue jacket, small against the roof, with a pale rim so he reads on the dark cars. The score, the banners, and the title are spray paint: pink, cyan, yellow, lime.",
+            "There is no music bed. The train and the hazards make the noise. A jump, a land, a slide. A chirp when a bird comes in. A horn for the express, a rumble for the freight. A whoosh when something nearly tags you. A crack for the gun and for the cop. A crash when the run ends."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bounce-ball",
+      "title": "Bounce Ball",
+      "tagline": "Tap. Float. Don't drop.",
+      "description": "One tap lifts the ball. Gravity keeps pulling it down. Stay off the ground as long as you can, then tap to go again.",
+      "tags": [
+        "arcade",
+        "one tap"
+      ],
+      "engine": "Browser",
+      "players": "1",
+      "status": "auto",
+      "cover": "assets/covers/bounce-ball.jpg",
+      "accent": "#ffe14a",
+      "controls": "Tap or click anywhere to bounce. The ball falls on its own. When it hits the ground, the run is over."
+    },
+    {
+      "slug": "match-3",
+      "title": "Match-3",
+      "tagline": "Swap. Match. Chain.",
+      "description": "Swap gems to line up three or more. Big matches make special gems, combos raise the score, and your best stays on this device.",
+      "tags": [
+        "puzzle",
+        "match-3"
+      ],
+      "engine": "Godot 4.7",
+      "players": "1",
+      "status": "auto",
+      "cover": "assets/covers/match-3.jpg",
+      "accent": "#2de2e6",
+      "aspect": "9:16",
+      "controls": "Tap or drag a gem onto a neighbor. Match three or more in a row."
+    },
+    {
+      "slug": "evomatch3",
+      "title": "Evomatch3",
+      "tagline": "Match. Evolve. Paint the row.",
+      "description": "Swap drips of the same tier. Three in a line evolve. A line of five skips a tier. Finish a mural and that row clears. Thirty moves, and the best score stays on this device.",
+      "tags": [
+        "puzzle",
+        "match-3"
+      ],
+      "engine": "Godot 4.7",
+      "players": "1",
+      "status": "auto",
+      "cover": "assets/covers/evomatch3.jpg",
+      "accent": "#ff3d8a",
+      "aspect": "9:16",
+      "controls": "Tap a blob, then tap a neighbor of the same tier. Or drag it. A different tier will not swap."
+    },
+    {
+      "slug": "bronx-skyshield",
+      "title": "Bronx Skyshield",
+      "tagline": "Aim. Blast. Hold the block.",
+      "description": "Missile Command, reimagined over the Bronx. Drones dive on six neighborhoods. Click the sky to launch an interceptor, chain the blasts, and pick an upgrade after every wave. The run ends when every block is gone. Top scores stay on this device.",
+      "tags": [
+        "arcade",
+        "action",
+        "defense"
+      ],
+      "engine": "Godot 4.7",
+      "players": "1",
+      "status": "auto",
+      "cover": "assets/covers/bronx-skyshield.jpg",
+      "accent": "#2de2e6",
+      "controls": "Click or tap the sky to fire from the nearest ready launcher. A, S, and D fire the left, center, and right batteries. P or Esc pauses. After a wave, pick an upgrade with a click or by pressing 1, 2, or 3."
+    },
+    {
+      "slug": "bronx-skydefender",
+      "title": "Bronx Sky Defender",
+      "tagline": "Hold fire. Draft. Hold the line.",
+      "description": "Three fixed turrets hold a Bronx skyline. Raiders fly the lanes and drop beams on seven buildings. Hold to fire, draft an upgrade every two waves, and face a dreadnought every fifth wave. The run ends when every building is gone. Top scores stay on this device.",
+      "tags": [
+        "arcade",
+        "action",
+        "defense"
+      ],
+      "engine": "Godot 4.7",
+      "players": "1",
+      "status": "auto",
+      "cover": "assets/covers/bronx-skydefender.jpg",
+      "accent": "#ff6a1a",
+      "controls": "Hold A or the left third to fire up-right. Hold S, Space, or the middle to fire straight up. Hold D or the right third to fire up-left. More than one turret can fire at once. P or Esc pauses. In a draft, press 1, 2, or 3, or tap a card. R rerolls."
+    },
+    {
+      "slug": "grimmore",
+      "title": "Grimmore",
+      "tagline": "Set the table. Speak the hour.",
+      "description": "A quiet room and a cloth. Lay out the candles and herbs, mark the cloth, and read a working aloud. The hour colors the wall. The moon sits in the window. The words can be spoken once, or chanted.",
+      "tags": [
+        "cozy",
+        "pixel",
+        "ritual"
+      ],
+      "engine": "Godot 4.7",
+      "players": "1",
+      "status": "auto",
+      "cover": "assets/covers/grimmore.png",
+      "accent": "#e6c36a",
+      "controls": "Drag pieces from the shelf or the list. Click a candle or the incense to light it. Chalk draws on the open cloth. The book reads a working once. Chant repeats the words."
+    }
+  ]
+}

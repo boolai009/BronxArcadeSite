@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bronx Arcade</title>
+  <meta name="description" content="Godot games in the browser, painted on the wall at bronxarcade.com.">
+  <meta name="theme-color" content="#120c0f">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/spray-subset.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/arcade.css">
+  <meta property="og:title" content="Bronx Arcade">
+  <meta property="og:description" content="Godot games in the browser, painted on the wall.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bronxarcade.com/">
+  <meta property="og:image" content="https://bronxarcade.com/assets/hero.jpg">
+  <link rel="canonical" href="https://bronxarcade.com/">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5578888340989943" crossorigin="anonymous"></script>
+</head>
+<body data-ads="auto">
+  <a class="skip" href="#search">Skip to search</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <nav class="mast-nav" aria-label="Site">
+        <a href="index.html" aria-current="page">The wall</a>
+        <a href="retro.html">Retro</a>
+      </nav>
+      <p class="eyebrow">Godot in the browser</p>
+      <h1 class="logo"><span>BRONX</span><span>ARCADE</span></h1>
+      <p class="lede">Games painted loud and played right here. No install, no store. Search the wall and step in.</p>
+      <ul class="stickers">
+        <li>No install</li>
+        <li>No account</li>
+        <li>Godot</li>
+      </ul>
+    </div>
+  </header>
+  <svg class="drips" viewBox="0 0 1200 56" preserveAspectRatio="none" aria-hidden="true">
+    <rect width="1200" height="10" fill="#ff3d8a"/>
+    <path fill="#2de2e6" d="M70 10c10 18 16 34 16 34s12-16 18-34z"/>
+    <path fill="#ffe14a" d="M230 10c8 26 18 42 18 42s14-18 18-42z"/>
+    <path fill="#c6ff4a" d="M410 10c6 16 12 26 12 26s8-12 14-26z"/>
+    <path fill="#ff6a1a" d="M620 10c12 22 20 40 20 40s14-20 20-40z"/>
+    <path fill="#b388ff" d="M860 10c8 20 14 32 14 32s10-14 16-32z"/>
+    <path fill="#ff3d8a" d="M1040 10c10 24 16 38 16 38s12-16 18-38z"/>
+  </svg>
+  <main class="sheet">
+    <div class="wrap">
+      <search class="finder" aria-label="Search games">
+        <label for="search">Search the wall</label>
+        <div class="finder-row">
+          <input id="search" type="search" placeholder="tower, action, arcade…" autocomplete="off" enterkeyhint="search" spellcheck="false" aria-describedby="search-hint">
+          <button type="button" id="clear" hidden>Clear</button>
+        </div>
+        <p id="search-hint" class="finder-hint"><kbd>/</kbd> jumps here. Matches titles, tags, and descriptions.</p>
+      </search>
+      <div class="tags" id="tags" role="toolbar" aria-label="Filter by tag"></div>
+      <section class="lineup" aria-labelledby="lineup-title">
+        <h2 id="lineup-title">The lineup</h2>
+        <p class="count" id="count" aria-live="polite">Loading the wall…</p>
+        <div class="grid" id="grid"></div>
+        <p class="empty" id="empty" hidden>Nothing on this wall matches. Clear the search or pick another tag.</p>
+      </section>
+      <section class="blurb" aria-labelledby="blurb-title">
+        <h2 id="blurb-title">Play it in the browser</h2>
+        <p>Bronx Arcade is a wall of Godot games hosted on this site. Search by name or tag, open a game, and play. There is no account. Game progress stays in your browser, on your device.</p>
+      </section>
+      <section class="blurb" aria-labelledby="paper-title">
+        <h2 id="paper-title">Read it on the page</h2>
+        <p><a href="retro.html">Retro</a> keeps the older games. Each build has its own page: <a href="read/chrono-spire.html">Chrono-Spire</a>, <a href="read/turf-block-war.html">Turf / Block War</a>, <a href="read/tower-siege.html">Tower Siege</a>, <a href="read/last-train.html">Last Train</a>, <a href="read/bounce-ball.html">Bounce Ball</a>, <a href="read/match-3.html">Match-3</a>, <a href="read/evomatch3.html">Evomatch3</a>, <a href="read/bronx-skyshield.html">Bronx Skyshield</a>, <a href="read/bronx-skydefender.html">Bronx Sky Defender</a>, and <a href="read/grimmore.html">Grimmore</a>.</p>
+      </section>
+      <aside class="ad-slot" data-ad-slot="home" hidden>
+        <p class="ad-label">Advertisement</p>
+        <div class="ad-unit"></div>
+      </aside>
+    </div>
+  </main>
+  <footer class="colophon">
+    <div class="wrap">
+      <nav class="foot-nav" aria-label="Site">
+        <a href="index.html">The wall</a>
+        <a href="retro.html">Retro</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://xstreamio.com">XStreamIO</a>
+      </nav>
+      <p>bronxarcade.com</p>
+    </div>
+  </footer>
+  <script type="module" src="js/home.js"></script>
+  <script type="module" src="js/ads.js"></script>
+  <noscript>
+    <p class="noscript">Search needs JavaScript. The pages are linked under Read it on the page.</p>
+  </noscript>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Play · Bronx Arcade</title>
+  <meta name="description" content="Play a Godot game in the browser at Bronx Arcade.">
+  <meta name="theme-color" content="#120c0f">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/arcade.css">
+</head>
+<body class="page-play">
+  <a class="skip" href="#stage">Skip to the game</a>
+  <header class="play-bar">
+    <nav class="bar-links" aria-label="Site">
+    <a class="back" href="index.html">The wall</a>
+    <a class="back" href="retro.html">Retro</a>
+  </nav>
+    <h1 id="title">Loading…</h1>
+    <button id="full" type="button" hidden aria-pressed="false">Full screen</button>
+  </header>
+  <main id="stage" class="stage"></main>
+  <div id="applixir-player"></div>
+  <div class="wrap">
+    <div id="playgama-banner" class="playgama-banner" hidden></div>
+    <aside class="ad-slot" data-ad-slot="detail" hidden>
+      <p class="ad-label">Advertisement</p>
+      <div class="ad-unit"></div>
+    </aside>
+  </div>
+  <footer class="colophon">
+    <div class="wrap">
+      <nav class="foot-nav" aria-label="Site">
+        <a href="index.html">The wall</a>
+        <a href="retro.html">Retro</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p>bronxarcade.com</p>
+    </div>
+  </footer>
+  <script type="module" src="js/play.js"></script>
+</body>
+</html>
