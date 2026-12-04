@@ -1,6 +1,6 @@
 # Bronx Arcade
 
-The site at https://bronxarcade.com/. Ten original browser games, plus the Retro pages.
+The site at https://bronxarcade.com/. Ten original browser games, plus the Retro pages and the Dev page.
 
 `site/` is the static site. `worker.js` is the Cloudflare Worker module. It serves feedback (likes and notes) and the player-token route. The secret `BDG_SECRET` stays in Cloudflare. It is not in this repo.
 
@@ -9,6 +9,12 @@ Wasm builds and `turf-block-war/index.pck` are in the R2 bucket `bronxarcade-gam
 `site/_headers` is the header text for the Worker asset config. Do not upload that path as a static file. A published `/_headers` drops the security headers.
 
 Godot project folders stay in `~/godotprojects/`. This repo is the published site and the worker.
+
+## Dev
+
+- `/dev`
+
+The manifesto is on the page. No articles are up yet.
 
 ## Retro pages
 
