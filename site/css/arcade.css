@@ -885,6 +885,7 @@ a.play {
 .retro-shots figcaption { margin: 0.35rem 0 0; }
 @media (min-width: 720px) {
   .retro-shots { grid-template-columns: 1fr 1fr; }
+  .retro-shots.thirds { grid-template-columns: 1fr 1fr 1fr; }
 }
 
 .promo-frame.tall {
