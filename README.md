@@ -21,6 +21,7 @@ The manifesto is on the index. Three articles are up. The factory page embeds `B
 
 ## Retro pages
 
+- `/retro/oregon-trail`
 - `/retro/computer-space`
 - `/retro/oxo`
 - `/retro/tennis-for-two`
