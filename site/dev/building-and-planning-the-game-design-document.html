@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Building and planning the game design document · Bronx Arcade</title>
-  <meta name="description" content="How a Bronx Arcade design document explains the game. The core idea, the description, the mechanic, an example, and a reference.">
+  <meta name="description" content="How a Bronx Arcade design document explains the game. The idea, the description, the mechanic, an example, and a reference, written so a reader can see them.">
   <meta name="theme-color" content="#120c0f">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -28,7 +28,13 @@
       <p class="eyebrow">Design document</p>
       <h1>Building and planning the game design document</h1>
       <p><a href="/dev/working-with-the-factory.html">Working with the factory</a> says the bible comes first. This page is how that file explains the game to a reader. The reader might be you next month. It might be the agent. It might be someone who has never played it. If they cannot say the game back, the file is not done.</p>
-      <p>The file is still <code>docs/GDD.md</code>. One file. The art bible and the cut list stay in it. What follows is the part that explains the game. Five lines. In this order.</p>
+      <p>The file is still <code>docs/GDD.md</code>. One file. The art bible and the cut list stay in it. What follows is the part that explains the game. Five lines. In this order. Every one of them has to be descriptive and clear.</p>
+
+      <h2>Descriptive and clear</h2>
+      <p>Descriptive means a reader can see it. The thing, the action, and what happens next. Clear means one reading is enough. The sentence cannot fit two different games.</p>
+      <p>"A fun arcade game" is neither. "One tap lifts the ball. Gravity pulls it down. Hit the ground and the run is over." A stranger can see the ball, the tap, and the end.</p>
+      <p>The same test hits the rest of the file. "Bold and cool" is not an art bible. The hex colors, the pixel grid, and the font are. "Lots of enemies" is not a cut list. Name what ships, and name what stays out.</p>
+      <p>If a line is clever and still fuzzy, rewrite it until it is plain. A mood is not a document.</p>
 
       <h2>The core game idea</h2>
       <p>One sentence. What the game is, before the feature list starts.</p>
@@ -64,7 +70,7 @@
       <p>If the reference is doing all the explaining, and your sentence is empty, you do not have a game yet. Name the reference, then write yours.</p>
 
       <h2>Then lock it</h2>
-      <p>Put the five lines in <code>docs/GDD.md</code> before the art bible grows and before a picture. Commit. That commit is the gate. The art bible, the cut list, and the rest of the line are on <a href="/dev/working-with-the-factory.html">Working with the factory</a>. The floor plan is on <a href="/dev/building-your-gaming-factory.html">Building your gaming factory</a>.</p>
+      <p>Put the five lines in <code>docs/GDD.md</code> before the art bible grows and before a picture. Read them once, as a stranger. If a line is vague, it is not ready. Commit only when each line is descriptive and clear. That commit is the gate. The art bible, the cut list, and the rest of the line are on <a href="/dev/working-with-the-factory.html">Working with the factory</a>. The floor plan is on <a href="/dev/building-your-gaming-factory.html">Building your gaming factory</a>.</p>
     </article>
   </main>
   <footer class="colophon">
