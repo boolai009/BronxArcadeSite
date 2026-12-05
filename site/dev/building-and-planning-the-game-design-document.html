@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Building and planning the game design document · Bronx Arcade</title>
+  <meta name="description" content="How a Bronx Arcade design document explains the game. The core idea, the description, the mechanic, an example, and a reference.">
+  <meta name="theme-color" content="#120c0f">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/arcade.css">
+  <link rel="canonical" href="https://bronxarcade.com/dev/building-and-planning-the-game-design-document">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5578888340989943" crossorigin="anonymous"></script>
+</head>
+<body class="doc" data-ads="auto" data-board="building-and-planning-the-game-design-document">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="play-bar">
+    <nav class="bar-links" aria-label="Site">
+      <a class="back" href="/index.html">The wall</a>
+      <a class="back" href="/retro.html">Retro</a>
+      <a class="back" href="/dev.html">Dev</a>
+    </nav>
+    <p class="bar-note">Bronx Arcade</p>
+  </header>
+  <main class="doc-main" id="content">
+    <article class="paper accent-lime wide article">
+      <p class="eyebrow">Design document</p>
+      <h1>Building and planning the game design document</h1>
+      <p><a href="/dev/working-with-the-factory.html">Working with the factory</a> says the bible comes first. This page is how that file explains the game to a reader. The reader might be you next month. It might be the agent. It might be someone who has never played it. If they cannot say the game back, the file is not done.</p>
+      <p>The file is still <code>docs/GDD.md</code>. One file. The art bible and the cut list stay in it. What follows is the part that explains the game. Five lines. In this order.</p>
+
+      <h2>The core game idea</h2>
+      <p>One sentence. What the game is, before the feature list starts.</p>
+      <p><a href="/play.html?game=last-train">Last Train</a> is "The last train is leaving." <a href="/play.html?game=tower-siege">Tower Siege</a> is "Hold the rooftop." <a href="/play.html?game=bounce-ball">Bounce Ball</a> is "Tap. Float. Don't drop."</p>
+      <p>If the sentence needs a second sentence to make sense, it is not the idea yet. Write it again until a stranger can repeat it.</p>
+
+      <h2>The description</h2>
+      <p>The description is the first ten seconds, written so the reader can see them. The inputs. How you win. How you lose. How the score moves.</p>
+      <p>Last Train, as the wall already says it: you run the roofs, jump the gaps, and duck. You do not steer. The train does the going. Fall, and the run is over. The score is cars cleared.</p>
+      <p>That is a description. It is not a history of the studio, and it is not a list of every enemy. A reader can picture the opening without a trailer.</p>
+
+      <h2>The game mechanic</h2>
+      <p>A mechanic is a verb, then one sentence about what that verb does to the goal. Jump, shoot, place, steer, tap, aim. If you cannot write the sentence, it is a wish. It stays out of the file and out of the code.</p>
+      <p>Bounce Ball: tap. One tap lifts the ball. Gravity keeps pulling it down. Stay off the ground. The tap is the whole mechanic, and the sentence is the game.</p>
+      <p>Tower Siege: aim. The cannon fires on its own. Your job is where it points. The rooftop falls when the crowd reaches it. Aiming is the mechanic. Holding the roof is the goal.</p>
+      <p>Last Train: jump, and duck. You do not steer. The train does the going. The mechanic is staying on the roof.</p>
+      <p>A mechanic that needs a wall of tutorial text fails the same test. The reader should see the action and know why it belongs in this game.</p>
+
+      <h2>Examples</h2>
+      <p>An example is those lines filled in for one game, short enough to read in a minute. This is Bounce Ball, the way the wall already says it.</p>
+      <ul>
+        <li>Idea. Tap. Float. Don't drop.</li>
+        <li>Description. One tap lifts the ball. Gravity keeps pulling it down. Stay off the ground as long as you can. When it hits the ground, the run is over.</li>
+        <li>Mechanic. Tap. The tap is the only lift. Gravity is the threat.</li>
+        <li>The first ten seconds. The ball falls. You tap. It rises. It falls again.</li>
+      </ul>
+      <p>If you cannot fill those lines, you do not have a document yet. You have a mood. <a href="/play.html?game=bounce-ball">Play Bounce Ball</a> and the lines should match what your hands just did.</p>
+
+      <h2>References</h2>
+      <p>A reference is a game the reader already understands. You name it so the mechanic is visible. Then you write what this game keeps, and what it changes. The reference is not the design. Your sentence is.</p>
+      <p><a href="/play.html?game=bronx-skyshield">Bronx Skyshield</a> points at <a href="/retro/missile-command.html">Missile Command</a>. The wall says so: Missile Command, reimagined over the Bronx. What it keeps is a sky, launchers, and cities you fail when they are gone. What is ours is six Bronx neighborhoods, a click that fires the nearest ready launcher, and an upgrade after every wave. The run ends when every block is gone.</p>
+      <p>Idea: Aim. Blast. Hold the block. Mechanic: click the sky. The click is where the shot goes. The blocks still standing are the goal. The reference got the reader to the sky. The sentence is the Bronx game.</p>
+      <p>If the reference is doing all the explaining, and your sentence is empty, you do not have a game yet. Name the reference, then write yours.</p>
+
+      <h2>Then lock it</h2>
+      <p>Put the five lines in <code>docs/GDD.md</code> before the art bible grows and before a picture. Commit. That commit is the gate. The art bible, the cut list, and the rest of the line are on <a href="/dev/working-with-the-factory.html">Working with the factory</a>. The floor plan is on <a href="/dev/building-your-gaming-factory.html">Building your gaming factory</a>.</p>
+    </article>
+  </main>
+  <footer class="colophon">
+    <div class="wrap">
+      <nav class="foot-nav" aria-label="Site">
+        <a href="/index.html">The wall</a>
+        <a href="/retro.html">Retro</a>
+        <a href="/dev.html">Dev</a>
+        <a href="/about.html">About</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/contact.html">Contact</a>
+        <a href="https://xstreamio.com">XStreamIO</a>
+      </nav>
+      <p>bronxarcade.com</p>
+    </div>
+  </footer>
+  <script type="module" src="/js/ads.js"></script>
+  <script type="module" src="/js/board.js"></script>
+</body>
+</html>
