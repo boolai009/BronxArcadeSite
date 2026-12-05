@@ -21,6 +21,7 @@ The manifesto is on the index. Three articles are up. The factory page embeds `B
 
 ## Retro pages
 
+- `/retro/yars-revenge`
 - `/retro/zaxxon`
 - `/retro/indy-500`
 - `/retro/air-sea-battle`
