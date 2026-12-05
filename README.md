@@ -19,6 +19,7 @@ The manifesto is on the index. One article is up. The page embeds `BLUEPRINT.md`
 
 ## Retro pages
 
+- `/retro/computer-space`
 - `/retro/oxo`
 - `/retro/tennis-for-two`
 - `/retro/cathode-ray-tube`
