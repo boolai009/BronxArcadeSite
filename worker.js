@@ -98,7 +98,7 @@ async function clientKey(request) {
   return [...new Uint8Array(digest)].slice(0, 8).map((byte) => byte.toString(16).padStart(2, "0")).join("");
 }
 
-const PAGE_SLUGS = new Set(["tennis-for-two", "atlantis", "missile-command", "spacewar", "cathode-ray-tube", "bertie-the-brain", "oxo", "computer-space", "oregon-trail", "pong", "star-trek", "draughts", "dev", "building-your-gaming-factory", "working-with-the-factory", "building-and-planning-the-game-design-document"]);
+const PAGE_SLUGS = new Set(["tennis-for-two", "atlantis", "missile-command", "spacewar", "cathode-ray-tube", "bertie-the-brain", "oxo", "computer-space", "oregon-trail", "pong", "star-trek", "draughts", "michigan-pool", "dev", "building-your-gaming-factory", "working-with-the-factory", "building-and-planning-the-game-design-document"]);
 
 async function knownSlug(request, env, slug) {
   if (!/^[a-z0-9-]+$/.test(slug)) return false;
