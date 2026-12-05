@@ -30,6 +30,23 @@
       <p>The factory is already standing. <a href="/dev/building-your-gaming-factory.html">Building your gaming factory</a> is the floor plan, and <a href="/dev/BLUEPRINT.md">BLUEPRINT.md</a> is the file an agent reads. This page is one game walking that floor, station by station.</p>
       <p>You do not open Godot first. You do not ask for a sprite first. You write the game down.</p>
 
+      <h2>The line</h2>
+      <p>Top to bottom. One commit between stations. A no on the test goes back to the bible.</p>
+      <ol class="flow">
+        <li><b>Bible</b><span><code>docs/GDD.md</code>. The hook, the art bible, and the cut list. The verb explains the game.</span></li>
+        <li><b>Commit</b><span>Clean tree. That commit is the gate.</span></li>
+        <li><b>Art</b><span><code>assets_raw/</code>, then palette-locked WebP and OGG in <code>assets_game/</code>.</span></li>
+        <li><b>Boxes</b><span>Milestone 0. The verb, the win, and the loss. Commit.</span></li>
+        <li><b>One minute</b><span>Milestone 1. Sprites, sound, juice, HUD. Commit.</span></li>
+        <li><b>Content</b><span>Milestone 2. Waves, levels, upgrades, the local score. Commit.</span></li>
+        <li class="flow-ask"><b>Thirty seconds</b><span>Fresh tab. Does the verb explain the game?</span>
+          <ul>
+            <li class="flow-no"><b>No</b><span>Back to the bible. Write the sentence. Commit. No tutorial.</span></li>
+            <li class="flow-yes"><b>Yes. The wall.</b><span>15 to 30 seconds of that verb. Controls, a screenshot, the changelog.</span></li>
+          </ul>
+        </li>
+      </ol>
+
       <h2>Start with the bible</h2>
       <p>The first station is <code>docs/GDD.md</code>. One file. It is the game design and the art bible. Both get locked before a script, and before a picture.</p>
       <p>Three things go in it, in this order.</p>
