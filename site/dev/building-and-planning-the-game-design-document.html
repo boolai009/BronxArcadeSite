@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Building and planning the game design document · Bronx Arcade</title>
-  <meta name="description" content="How a Bronx Arcade design document explains the game. The idea, the description, the mechanic, an example, and a reference, written so a reader can see them.">
+  <meta name="description" content="How a Bronx Arcade design document explains the game. The idea, the description, the mechanic, the challenge, an example, and a reference, written so a reader can see them.">
   <meta name="theme-color" content="#120c0f">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -28,7 +28,7 @@
       <p class="eyebrow">Design document</p>
       <h1>Building and planning the game design document</h1>
       <p><a href="/dev/working-with-the-factory.html">Working with the factory</a> says the bible comes first. This page is how that file explains the game to a reader. The reader might be you next month. It might be the agent. It might be someone who has never played it. If they cannot say the game back, the file is not done.</p>
-      <p>The file is still <code>docs/GDD.md</code>. One file. The art bible and the cut list stay in it. What follows is the part that explains the game. Five lines. In this order. Every one of them has to be descriptive and clear.</p>
+      <p>The file is still <code>docs/GDD.md</code>. One file. The art bible and the cut list stay in it. What follows is the part that explains the game. Six lines. In this order. Every one of them has to be descriptive and clear.</p>
 
       <h2>Descriptive and clear</h2>
       <p>Descriptive means a reader can see it. The thing, the action, and what happens next. Clear means one reading is enough. The sentence cannot fit two different games.</p>
@@ -68,12 +68,23 @@
       <p>Last Train: jump, and duck. You do not steer. The train does the going. The mechanic is staying on the roof.</p>
       <p>A mechanic that needs a wall of tutorial text fails the same test. The reader should see the action and know why it belongs in this game.</p>
 
+      <h2>Challenges and obstacles</h2>
+      <p>The game needs something in the way. Name the obstacle. Name the action that answers it. Then set how hard that obstacle is.</p>
+      <p>The player has to be able to do it. If the first obstacle is already impossible, they never reach the game. They quit. Write the opening so a new player can clear it.</p>
+      <p>It still has to be a challenge, and it still has to be fun. If nothing pushes back, there is nothing to clear. The player should be able to miss. Getting past it should feel like they did it.</p>
+      <p>Put that range in the file, in one reading. The obstacle. The action. What too hard looks like in this game. What no challenge looks like. The fun sits where the player can do it and can still fail.</p>
+      <p><a href="/play.html?game=bounce-ball">Bounce Ball</a>. The obstacle is the ground. The action is the tap. Too hard: the ball falls so fast a tap cannot catch it. No challenge: the ball hangs, and the ground never matters. The challenge is a fall the tap can still answer, and a miss that ends the run.</p>
+      <p><a href="/play.html?game=last-train">Last Train</a>. The obstacles are the gap, the bird, the branch, and the shot from the street. The actions are jump and duck. The wall already says an express speeds you up and a slow freight lets you breathe. Too hard: the first gap cannot be jumped. No challenge: the roofs never change and nothing comes at you. The challenge is a gap you can clear, and a faster one after it.</p>
+      <p><a href="/play.html?game=tower-siege">Tower Siege</a>. The obstacle is the crowd. The action is aim. The cannon fires on its own. Too hard: the first wave is at the door before a shot can land. No challenge: the crowd never reaches the roof, so aiming changes nothing. The challenge is a crowd you can hold, that still gets closer.</p>
+      <p>If you cannot write the obstacle, the answer, and both ends of that range, the mechanic is a verb with nothing to push against. It is not ready.</p>
+
       <h2>Examples</h2>
       <p>An example is those lines filled in for one game, short enough to read in a minute. This is Bounce Ball, the way the wall already says it.</p>
       <ul>
         <li>Idea. Tap. Float. Don't drop.</li>
         <li>Description. One tap lifts the ball. Gravity keeps pulling it down. Stay off the ground as long as you can. When it hits the ground, the run is over.</li>
         <li>Mechanic. Tap. The tap is the only lift. Gravity is the threat.</li>
+        <li>Challenge. The ground is the obstacle. A new player can catch the ball. A late tap still drops it.</li>
         <li>The first ten seconds. The ball falls. You tap. It rises. It falls again.</li>
       </ul>
       <figure class="retro-still">
@@ -93,7 +104,7 @@
       <p>If the reference is doing all the explaining, and your sentence is empty, you do not have a game yet. Name the reference, then write yours.</p>
 
       <h2>Then lock it</h2>
-      <p>Put the five lines in <code>docs/GDD.md</code> before the art bible grows and before a picture. Read them once, as a stranger. If a line is vague, it is not ready. Commit only when each line is descriptive and clear. That commit is the gate. The art bible, the cut list, and the rest of the line are on <a href="/dev/working-with-the-factory.html">Working with the factory</a>. The floor plan is on <a href="/dev/building-your-gaming-factory.html">Building your gaming factory</a>.</p>
+      <p>Put the six lines in <code>docs/GDD.md</code> before the art bible grows and before a picture. Read them once, as a stranger. If a line is vague, it is not ready. Commit only when each line is descriptive and clear, and the challenge is one a player can do and can still miss. That commit is the gate. The art bible, the cut list, and the rest of the line are on <a href="/dev/working-with-the-factory.html">Working with the factory</a>. The floor plan is on <a href="/dev/building-your-gaming-factory.html">Building your gaming factory</a>.</p>
     </article>
   </main>
   <footer class="colophon">
