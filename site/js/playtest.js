@@ -88,7 +88,7 @@ if (list && empty) {
     });
     if (games.length) {
       const noun = games.length === 1 ? "One build is open" : `${games.length} builds are open`;
-      empty.textContent = `${noun}. These games are still in development.`;
+      empty.textContent = `${noun}.`;
       list.replaceChildren(...games.map(card));
     }
   } catch {

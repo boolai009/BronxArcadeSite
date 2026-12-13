@@ -1000,6 +1000,29 @@ a.play {
   margin-top: 0;
 }
 
+.playtest-disclaimer {
+  width: min(68rem, calc(100% - 2rem));
+  margin: 0.75rem auto 0;
+  padding: 0.7rem 0.95rem;
+  background: var(--yellow);
+  color: var(--ink);
+  border: 3px solid #111;
+  box-shadow: 6px 6px 0 #111;
+  font-weight: 800;
+}
+
+.paper .playtest-disclaimer {
+  width: auto;
+  margin: 0.55rem 0 0.35rem;
+  box-shadow: 4px 4px 0 #111;
+}
+
+.playtest-disclaimer strong {
+  font-family: Poster, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+}
+
 .share-page {
   position: fixed;
   left: 0.75rem;
