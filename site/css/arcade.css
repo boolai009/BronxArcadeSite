@@ -1086,6 +1086,45 @@ a.play {
   image-rendering: crisp-edges;
   background: #120c0f;
 }
+.day-graph { margin: 0.7rem 0 0.4rem; }
+.day-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 9rem;
+  padding: 0 0 0 2px;
+  border-bottom: 3px solid #111;
+  border-left: 3px solid #111;
+  background: repeating-linear-gradient(to top, transparent, transparent 2.15rem, rgba(17, 17, 17, 0.08) 2.2rem);
+}
+.day-bars span {
+  flex: 1 1 0;
+  height: var(--h);
+  min-height: 5px;
+  background: var(--lime);
+  border: 2px solid #111;
+  border-bottom: 0;
+}
+.day-bars span.ahead {
+  min-height: 0;
+  height: 0;
+  background: transparent;
+  border: 0;
+}
+.day-bars span.end {
+  min-height: 0;
+  height: 38%;
+  background: var(--pink);
+}
+.day-scale {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.28rem 0 0.7rem;
+  font-size: 0.88rem;
+}
+.time-list time {
+  font-weight: 800;
+}
 @media (min-width: 720px) {
   .retro-shots { grid-template-columns: 1fr 1fr; }
   .retro-shots.thirds { grid-template-columns: 1fr 1fr 1fr; }
