@@ -1,0 +1,7 @@
+.wrangler/
+node_modules/
+
+# Game packs stay on disk and in R2. They are too large for git.
+site/games/**/*.wasm
+site/games/**/*.pck
+site/games/**/*.zip

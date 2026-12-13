@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Working with the factory · Bronx Arcade</title>
+  <meta name="description" content="How to walk one game through the factory. The design and the art bible come first. Every mechanic has to explain the game.">
+  <meta name="theme-color" content="#120c0f">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/arcade.css">
+  <link rel="canonical" href="https://bronxarcade.com/dev/working-with-the-factory">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5578888340989943" crossorigin="anonymous"></script>
+  <meta property="og:title" content="Working with the factory · Bronx Arcade">
+  <meta property="og:description" content="How to walk one game through the factory. The design and the art bible come first. Every mechanic has to explain the game.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://bronxarcade.com/dev/working-with-the-factory">
+  <meta property="og:image" content="https://bronxarcade.com/assets/og-1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Working with the factory · Bronx Arcade">
+  <meta name="twitter:description" content="How to walk one game through the factory. The design and the art bible come first. Every mechanic has to explain the game.">
+  <meta name="twitter:image" content="https://bronxarcade.com/assets/og-1200x630.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Bronx Arcade",
+      "url": "https://bronxarcade.com",
+      "logo": "https://bronxarcade.com/assets/hero.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/mike-aponte-71901b7",
+        "https://github.com/boolai009",
+        "https://x.com/ProGrammer88140"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Working with the factory · Bronx Arcade",
+      "description": "How to walk one game through the factory. The design and the art bible come first. Every mechanic has to explain the game.",
+      "author": {
+        "@type": "Organization",
+        "name": "Bronx Arcade"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Bronx Arcade",
+        "url": "https://bronxarcade.com",
+        "logo": "https://bronxarcade.com/assets/hero.jpg"
+      },
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-09",
+      "mainEntityOfPage": "https://bronxarcade.com/dev/working-with-the-factory",
+      "url": "https://bronxarcade.com/dev/working-with-the-factory"
+    }
+  ]
+}
+</script>
+</head>
+<body class="doc" data-ads="auto" data-board="working-with-the-factory">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="play-bar">
+    <nav class="bar-links" aria-label="Site">
+      <a class="back" href="/">The wall</a>
+      <a class="back" href="/retro">Retro</a>
+      <a class="back" href="/dev">Dev</a>
+      <a class="back" href="/upcoming">Upcoming</a>
+    </nav>
+    <p class="bar-note">Bronx Arcade</p>
+  </header>
+  <main class="doc-main" id="content">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">The wall</a></li><li><a href="/dev">Dev</a></li><li><span aria-current="page">Working with the factory</span></li></ol></nav>
+    <article class="paper accent-cyan wide article">
+      <p class="eyebrow">Assembly line</p>
+      <h1>Working with the factory</h1>
+      <p>The factory is already standing; <a href="/dev/building-your-gaming-factory">Building your gaming factory</a> is the floor plan, and <a href="/dev/BLUEPRINT.md">BLUEPRINT.md</a> is the file an agent reads. This page is one game walking that floor, station by station. You do not open Godot first. You do not ask for a sprite first. You write the game down.</p>
+
+      <h2>The line</h2>
+      <p>Top to bottom; One commit between stations. A no on the test goes back to the bible.</p>
+      <ol class="flow">
+        <li><b>Bible</b><span><code>docs/GDD.md</code>. The hook, the art bible, and the cut list. The verb explains the game.</span></li>
+        <li><b>Commit</b><span>Clean tree. That commit is the gate.</span></li>
+        <li><b>Art</b><span><code>assets_raw/</code>, then palette-locked WebP and OGG in <code>assets_game/</code>.</span></li>
+        <li><b>Boxes</b><span>Milestone 0. The verb, the win, and the loss. Commit.</span></li>
+        <li><b>One minute</b><span>Milestone 1. Sprites, sound, juice, HUD. Commit.</span></li>
+        <li><b>Content</b><span>Milestone 2. Waves, levels, upgrades, the local score. Commit.</span></li>
+        <li class="flow-ask"><b>Thirty seconds</b><span>Fresh tab. Does the verb explain the game?</span>
+          <ul>
+            <li class="flow-no"><b>No</b><span>Back to the bible. Write the sentence. Commit. No tutorial.</span></li>
+            <li class="flow-yes"><b>Yes. The wall.</b><span>15 to 30 seconds of that verb. Controls, a screenshot, the changelog.</span></li>
+          </ul>
+        </li>
+      </ol>
+
+      <h2>Start with the bible</h2>
+      <p>The first station is <code>docs/GDD.md</code>. One file; It is the game design and the art bible. Both get locked before a script, and before a picture. Three things go in it, in this order.</p>
+      <ol>
+        <li>The 10-second hook. What the player does in the first ten seconds. The inputs. How you win. How you lose. How the score moves.</li>
+        <li>The art bible. A fixed palette, written as hex. The base resolution. The pixel grid, 16 or 32 or whatever this game actually uses. The UI font. A color that is not in the bible does not ship.</li>
+        <li>The scope and the cut list. What is in the first playable version. What is out. A feature on the cut list does not come back because an agent had a spare hour.</li>
+      </ol>
+
+      <h2>A mechanic has to explain the game</h2>
+      <p>This is the rule before any of those three are allowed to grow. Every gameplay mechanic has to explain the game. Write the verb; Jump, shoot, place, steer. Then write the one sentence that says what that verb does to the goal. If you cannot say it in one sentence, it is not a mechanic yet. It is a wish; It stays out of the bible, and it stays out of the code. A mechanic that needs a wall of tutorial text fails the same test.</p>
+      <p>The player should see the action and know why it belongs in this game. If the explanation is longer than the action, cut it, or rewrite the game until the action is the explanation. Do that in the bible, before the art station and before the engineering floor. A mechanic invented in the middle of a coding session is how a half-finished folder happens.</p>
+
+      <h2>Lock it, then move</h2>
+      <p>When the bible is done, commit it. The working tree is clean; That commit is the gate. The next station is allowed to start. An agent does not edit the game until this file is in git. If a later station wants a new mechanic, it comes back here. The sentence gets written; That change is its own commit.</p>
+      <p>The Golden Rule still holds; Never let an agent touch a dirty working tree. A bad pass comes back with <code>git reset --hard</code>.</p>
+
+      <h2>Art, from the bible</h2>
+      <p>Prompts for sprites, tiles, and sound use the palette and the grid from the bible. The raw files land in <code>assets_raw/</code>. They are not the game. Cleanup quantizes to the locked colors, strips the stray edge pixels, aligns the sheet to the grid, and writes WebP and OGG into <code>assets_game/</code>. Nothing raw goes into <code>src/</code>. If a picture needs a color the bible does not have, the bible changes first, in its own commit, or the picture gets cut.</p>
+
+      <h2>One milestone at a time</h2>
+      <p>The engineering floor does not take the whole game in one prompt. It takes the verb from the bible, then it stops and commits.</p>
+      <ol>
+        <li>Milestone 0 is boxes. Movement, the verb, the win, and the loss. If the mechanic does not explain the game with rectangles, sprites will not save it. Commit.</li>
+        <li>Milestone 1 is one minute. The real sprites, the sound, the hit-stop, the shake, and the HUD. One loop a person can play. Commit.</li>
+        <li>Milestone 2 is the content. Waves, levels, upgrades, and the local high score. The numbers live in data files under <code>src/data/</code>, not inside the loop. Commit.</li>
+      </ol>
+      <p>Each milestone is a clean tree before the next prompt.</p>
+
+      <h2>The thirty-second test</h2>
+      <p>Run the headless check; Then export HTML5; Keep the bundle under 15 MB, and keep the threads off. Open that export in a fresh tab. In thirty seconds a new player has to know what they control, what the goal is, and why the verb matters. If they need a paragraph, the mechanic does not explain the game yet. Go back to the bible; Do not add a tutorial to hide it.</p>
+
+      <h2>Then it ships</h2>
+      <p>Record 15 to 30 seconds of that same verb. Put the export on <a href="/">The Wall</a>. The game page gets the controls, a screenshot, and the changelog. The line in the trailer is the sentence from the bible, not a new pitch written at the last station. That is the walk; Bible first; Then art. Then boxes, then one minute, then the content.</p>
+      <p>Then the thirty-second test; Then the wall.</p>
+      <aside class="related" aria-label="Related"><h2>Related</h2><ul><li><a href="/dev/building-and-planning-the-game-design-document">Building and planning the game design document</a></li><li><a href="/dev/building-your-gaming-factory">Building your gaming factory</a></li><li><a href="/dev">Dev</a></li></ul></aside>
+    </article>
+  </main>
+  <footer class="colophon">
+    <div class="wrap">
+      <nav class="foot-nav" aria-label="Site">
+        <a href="/">The wall</a>
+        <a href="/retro">Retro</a>
+        <a href="/dev">Dev</a>
+        <a href="/upcoming">Upcoming</a>
+        <a href="/about">About</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/contact">Contact</a>
+        <a href="https://xstreamio.com">XStreamIO</a>
+      </nav>
+      <p>bronxarcade.com</p>
+    </div>
+  </footer>
+  <script type="module" src="/js/ads.js"></script>
+  <script type="module" src="/js/board.js"></script>
+</body>
+</html>

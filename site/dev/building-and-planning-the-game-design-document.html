@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game design document, six lines · Bronx Arcade</title>
+  <meta name="description" content="Working with the factory says the bible comes first. This page is how that file explains the game to a reader.">
+  <meta name="theme-color" content="#120c0f">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/arcade.css">
+  <link rel="canonical" href="https://bronxarcade.com/dev/building-and-planning-the-game-design-document">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5578888340989943" crossorigin="anonymous"></script>
+  <meta property="og:title" content="Game design document, six lines · Bronx Arcade">
+  <meta property="og:description" content="Working with the factory says the bible comes first. This page is how that file explains the game to a reader.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://bronxarcade.com/dev/building-and-planning-the-game-design-document">
+  <meta property="og:image" content="https://bronxarcade.com/assets/og-1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Game design document, six lines · Bronx Arcade">
+  <meta name="twitter:description" content="Working with the factory says the bible comes first. This page is how that file explains the game to a reader.">
+  <meta name="twitter:image" content="https://bronxarcade.com/assets/og-1200x630.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Bronx Arcade",
+      "url": "https://bronxarcade.com",
+      "logo": "https://bronxarcade.com/assets/hero.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/mike-aponte-71901b7",
+        "https://github.com/boolai009",
+        "https://x.com/ProGrammer88140"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Game design document, six lines · Bronx Arcade",
+      "description": "Working with the factory says the bible comes first. This page is how that file explains the game to a reader.",
+      "author": {
+        "@type": "Organization",
+        "name": "Bronx Arcade"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Bronx Arcade",
+        "url": "https://bronxarcade.com",
+        "logo": "https://bronxarcade.com/assets/hero.jpg"
+      },
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-09",
+      "mainEntityOfPage": "https://bronxarcade.com/dev/building-and-planning-the-game-design-document",
+      "url": "https://bronxarcade.com/dev/building-and-planning-the-game-design-document"
+    }
+  ]
+}
+</script>
+</head>
+<body class="doc" data-ads="auto" data-board="building-and-planning-the-game-design-document">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="play-bar">
+    <nav class="bar-links" aria-label="Site">
+      <a class="back" href="/">The wall</a>
+      <a class="back" href="/retro">Retro</a>
+      <a class="back" href="/dev">Dev</a>
+      <a class="back" href="/upcoming">Upcoming</a>
+    </nav>
+    <p class="bar-note">Bronx Arcade</p>
+  </header>
+  <main class="doc-main" id="content">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">The wall</a></li><li><a href="/dev">Dev</a></li><li><span aria-current="page">Building and planning the game design document</span></li></ol></nav>
+    <article class="paper accent-lime wide article">
+      <p class="eyebrow">Design document</p>
+      <h1>Building and planning the game design document</h1>
+      <p><a href="/dev/working-with-the-factory">Working with the factory</a> says the bible comes first. This page is how that file explains the game to a reader. The reader might be you next month. It might be the agent; It might be someone who has never played it. If they cannot say the game back, the file is not done. The file is still <code>docs/GDD.md</code>; One file; The art bible and the cut list stay in it.</p>
+      <p>What follows is the part that explains the game. Six lines; In this order; Every one of them has to be descriptive and clear.</p>
+
+      <h2>Descriptive and clear</h2>
+      <p>Descriptive means a reader can see it. The thing, the action, and what happens next. Clear means one reading is enough; The sentence cannot fit two different games. "A fun arcade game" is neither; "One tap lifts the ball. Gravity pulls it down; Hit the ground and the run is over." A stranger can see the ball, the tap, and the end. The same test hits the rest of the file.</p>
+      <p>"Bold and cool" is not an art bible. The hex colors, the pixel grid, and the font are. "Lots of enemies" is not a cut list. Name what ships, and name what stays out. If a line is clever and still fuzzy, rewrite it until it is plain. A mood is not a document.</p>
+
+      <h2>The core game idea</h2>
+      <p>One sentence; What the game is, before the feature list starts. <a href="/play?game=last-train">Last Train</a> is "The last train is leaving." <a href="/play?game=tower-siege">Tower Siege</a> is "Hold the rooftop; <a href="/play?game=bounce-ball">Bounce Ball</a> is "Tap; Float; Don't drop."</p>
+      <div class="retro-shots thirds">
+        <figure>
+          <picture><source srcset="/assets/covers/last-train.avif" type="image/avif"><source srcset="/assets/covers/last-train.webp" type="image/webp"><img src="/assets/covers/last-train.jpg" alt="A person in a yellow jacket jumps the gap between two train cars at night. Paint bursts off both roofs." width="1248" height="832"></picture>
+          <figcaption>Last Train. The last train is leaving.</figcaption>
+        </figure>
+        <figure>
+          <picture><source srcset="/assets/covers/tower-siege.avif" type="image/avif"><source srcset="/assets/covers/tower-siege.webp" type="image/webp"><img src="/assets/covers/tower-siege.jpg" alt="One cannon sits on a stone rooftop. A crowd presses the building from the street below." width="1248" height="832"></picture>
+          <figcaption>Tower Siege. Hold the rooftop.</figcaption>
+        </figure>
+        <figure>
+          <picture><source srcset="/assets/covers/bounce-ball.avif" type="image/avif"><source srcset="/assets/covers/bounce-ball.webp" type="image/webp"><img src="/assets/covers/bounce-ball.jpg" alt="A beach ball hangs in the air above a painted curb. The ground is the line it must not hit." width="1248" height="832"></picture>
+          <figcaption>Bounce Ball. Tap. Float. Don't drop.</figcaption>
+        </figure>
+      </div>
+      <p>These are the covers on the wall. They are not frames from play. The caption is the idea; If the picture does not match the sentence, one of them is wrong. If the sentence needs a second sentence to make sense, it is not the idea yet. Write it again until a stranger can repeat it.</p>
+
+      <h2>The description</h2>
+      <p>The description is the first ten seconds, written so the reader can see them. The inputs; How you win; How you lose; How the score moves. Last Train, as the wall already says it: you run the roofs, jump the gaps, and duck. You do not steer; The train does the going. Fall, and the run is over; The score is cars cleared; That is a description. It is not a history of the studio, and it is not a list of every enemy. A reader can picture the opening without a trailer.</p>
+
+      <h2>The game mechanic</h2>
+      <p>A mechanic is a verb, then one sentence about what that verb does to the goal. Jump, shoot, place, steer, tap, aim; If you cannot write the sentence, it is a wish. It stays out of the file and out of the code. Bounce Ball: tap; One tap lifts the ball. Gravity keeps pulling it down; Stay off the ground; The tap is the whole mechanic, and the sentence is the game. Tower Siege: aim; The cannon fires on its own.</p>
+      <p>Your job is where it points; The rooftop falls when the crowd reaches it. Aiming is the mechanic; Holding the roof is the goal. Last Train: jump, and duck; You do not steer; The train does the going. The mechanic is staying on the roof. A mechanic that needs a wall of tutorial text fails the same test. The reader should see the action and know why it belongs in this game.</p>
+
+      <h2>Challenges and obstacles</h2>
+      <p>The game needs something in the way. Name the obstacle; Name the action that answers it. Then set how hard that obstacle is. The player has to be able to do it. If the first obstacle is already impossible, they never reach the game. They quit; Write the opening so a new player can clear it.</p>
+      <p>It still has to be a challenge, and it still has to be fun. If nothing pushes back, there is nothing to clear. The player should be able to miss. Getting past it should feel like they did it. Put that range in the file, in one reading. The obstacle; The action; What too hard looks like in this game.</p>
+      <p>What no challenge looks like; The fun sits where the player can do it and can still fail. Give the player the tools that beat the obstacle. Name each tool. A tool is what their hands do, or what the game hands them and they learn to use. The opening has to show the tool. If the player cannot find it, they cannot beat the challenge. Often the challenge is mastering that tool.</p>
+      <p>The obstacle stays the same kind of thing. The player gets better at the tap, the jump, the aim. Write the tool, what using it well looks like, and what a miss looks like. If mastering the tool is the whole challenge, say that. Give the player short-term objectives that make the end reachable. Name the end first.</p>
+      <p>Then name the next thing they can finish. A short objective uses the tool, clears one obstacle, and leaves them closer. The player can see when it is done. The end is too far to be the only objective. If the file only says "reach the end," the next ten seconds are empty. Write the near objective in one sentence. Finishing it is what makes the end possible.</p>
+      <p><a href="/play?game=bounce-ball">Bounce Ball</a>; The obstacle is the ground. The tool is the tap; Too hard: the ball falls so fast a tap cannot catch it. No challenge: the ball hangs, and the ground never matters. Mastering when to tap is the challenge. A late tap still drops it. There is no later level; The end of the run is the ground. The short objective is this tap; Each catch is what keeps the run going.</p>
+      <p><a href="/play?game=last-train">Last Train</a>; The obstacles are the gap, the bird, the branch, and the shot from the street. The tools are jump and duck; The wall already says an express speeds you up and a slow freight lets you breathe. Too hard: the first gap cannot be jumped. No challenge: the roofs never change and nothing comes at you. Mastering when to jump and when to duck is the challenge. The express changes the timing; It does not hand you a new tool.</p>
+      <p>There is no last station; The end of a run is the cars you cleared. The short objective is this car: the jump or the duck in front of you. <a href="/play?game=tower-siege">Tower Siege</a>; The obstacle is the crowd. The tool is aim; The cannon fires on its own. Too hard: the first wave is at the door before a shot can land. No challenge: the crowd never reaches the roof, so aiming changes nothing.</p>
+      <p>Mastering where the cannon points is the challenge. The upgrade you pick is a tool too. The player has to be able to read it in the pause. The run has no finish line; It ends when the tower is gone. The short objective is this wave, then the upgrade. Holding this minute is what makes a longer hold possible.</p>
+      <p>If you cannot write the obstacle, the tool, the short objective, and both ends of that range, the mechanic is a verb with nothing to push against. It is not ready.</p>
+
+      <h2>Examples</h2>
+      <p>An example is those lines filled in for one game, short enough to read in a minute. This is Bounce Ball, the way the wall already says it.</p>
+      <ul>
+        <li>Idea. Tap. Float. Don't drop.</li>
+        <li>Description. One tap lifts the ball. Gravity keeps pulling it down. Stay off the ground as long as you can. When it hits the ground, the run is over.</li>
+        <li>Mechanic. Tap. The tap is the only lift. Gravity is the threat.</li>
+        <li>Challenge. The ground is the obstacle. The tap is the tool. The short objective is this tap. A new player can catch the ball. Mastering the tap is the challenge. A late tap still drops it.</li>
+        <li>The first ten seconds. The ball falls. You tap. It rises. It falls again.</li>
+      </ul>
+      <figure class="retro-still">
+        <picture><source srcset="/assets/covers/bounce-ball.avif" type="image/avif"><source srcset="/assets/covers/bounce-ball.webp" type="image/webp"><img src="/assets/covers/bounce-ball.jpg" alt="The Bounce Ball cover. The ball is in the air, and the curb is the ground under it." width="1248" height="832"></picture>
+        <figcaption>The same cover, read as the example. The ball is up. The curb is the fail. <a href="/play?game=bounce-ball">Play Bounce Ball</a> and the lines should match what your hands just did.</figcaption>
+      </figure>
+      <p>If you cannot fill those lines, you do not have a document yet. You have a mood.</p>
+
+      <h2>References</h2>
+      <p>A reference is a game the reader already understands. You name it so the mechanic is visible. Then you write what this game keeps, and what it changes. The reference is not the design; Your sentence is; <a href="/play?game=bronx-skyshield">Bronx Skyshield</a> points at <a href="/retro/missile-command">Missile Command</a>. The wall says so: Missile Command, reimagined over the Bronx. What it keeps is a sky, launchers, and cities you fail when they are gone.</p>
+      <p>What is ours is six Bronx neighborhoods, a click that fires the nearest ready launcher, and an upgrade after every wave. The run ends when every block is gone.</p>
+      <figure class="retro-still">
+        <picture><source srcset="/assets/covers/bronx-skyshield.avif" type="image/avif"><source srcset="/assets/covers/bronx-skyshield.webp" type="image/webp"><img src="/assets/covers/bronx-skyshield.jpg" alt="Rockets leave rooftop launchers over a lit city. The shots go up into a painted sky." width="1248" height="832" loading="lazy"></picture>
+        <figcaption>Bronx Skyshield, the cover on the wall. Launchers on the roofs. Shots in the sky. This picture is the Bronx game, not the reference.</figcaption>
+      </figure>
+      <p>Idea: Aim; Blast; Hold the block; Mechanic: click the sky; The click is where the shot goes. The blocks still standing are the goal. The reference got the reader to the sky. The sentence is the Bronx game. If the reference is doing all the explaining, and your sentence is empty, you do not have a game yet. Name the reference, then write yours.</p>
+
+      <h2>Then lock it</h2>
+      <p>Put the six lines in <code>docs/GDD.md</code> before the art bible grows and before a picture. Read them once, as a stranger; If a line is vague, it is not ready. Commit only when each line is descriptive and clear, the challenge is one a player can do and can still miss, the tool that beats it is one they can master, and the short objectives are what make the end reachable. That commit is the gate; The art bible, the cut list, and the rest of the line are on <a href="/dev/working-with-the-factory">Working with the factory</a>. The floor plan is on <a href="/dev/building-your-gaming-factory">Building your gaming factory</a>.</p>
+      <aside class="related" aria-label="Related"><h2>Related</h2><ul><li><a href="/dev/working-with-the-factory">Working with the factory</a></li><li><a href="/dev/building-your-gaming-factory">Building your gaming factory</a></li><li><a href="/dev">Dev</a></li></ul></aside>
+    </article>
+  </main>
+  <footer class="colophon">
+    <div class="wrap">
+      <nav class="foot-nav" aria-label="Site">
+        <a href="/">The wall</a>
+        <a href="/retro">Retro</a>
+        <a href="/dev">Dev</a>
+        <a href="/upcoming">Upcoming</a>
+        <a href="/about">About</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/contact">Contact</a>
+        <a href="https://xstreamio.com">XStreamIO</a>
+      </nav>
+      <p>bronxarcade.com</p>
+    </div>
+  </footer>
+  <script type="module" src="/js/ads.js"></script>
+  <script type="module" src="/js/board.js"></script>
+</body>
+</html>

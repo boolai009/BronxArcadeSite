@@ -1,0 +1,34 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "bronxarcade",
+  "compatibility_date": "2026-11-17",
+  "main": "worker/index.js",
+  "workers_dev": true,
+  "vars": {
+    "BDG_APP_ID": "app_bb2809c200cd692a"
+  },
+  "assets": {
+    "directory": "./site",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "FEEDBACK",
+      "database_name": "bronxarcade-feedback",
+      "database_id": "c7b5eaf6-a2f7-48c4-85e4-5354126855d9"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "GAME_WASM",
+      "bucket_name": "bronxarcade-games"
+    }
+  ],
+  "routes": [
+    { "pattern": "bronxarcade.com", "custom_domain": true },
+    { "pattern": "www.bronxarcade.com", "custom_domain": true }
+  ]
+}
