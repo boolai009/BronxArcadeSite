@@ -1090,6 +1090,10 @@ a.play {
   background: #120c0f;
   image-rendering: auto;
 }
+.proto-compare img.proto-pixel {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
 .day-graph { margin: 0.7rem 0 0.4rem; }
 .day-bars {
   display: flex;
