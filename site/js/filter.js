@@ -37,7 +37,7 @@ export function parseCatalog(data) {
 export function filterGames(games, { query = "", tag = "" } = {}) {
   const wanted = normalize(tag);
   return games.filter((game) => {
-    if (!game || game.status === "hidden") return false;
+    if (!game || game.status === "hidden" || game.status === "playtest") return false;
     if (typeof game.slug !== "string" || typeof game.title !== "string") return false;
     if (wanted && !(game.tags ?? []).some((item) => normalize(item) === wanted)) return false;
     return matchesQuery(game, query);
@@ -47,7 +47,7 @@ export function filterGames(games, { query = "", tag = "" } = {}) {
 export function collectTags(games) {
   const seen = new Map();
   for (const game of games) {
-    if (!game || game.status === "hidden") continue;
+    if (!game || game.status === "hidden" || game.status === "playtest") continue;
     const tags = Array.isArray(game.tags) ? game.tags : [];
     for (const tag of tags) {
       const key = normalize(tag);

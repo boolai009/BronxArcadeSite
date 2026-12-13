@@ -978,6 +978,19 @@ a.play {
 
 .retro-line { font-size: 0.98rem; }
 
+.playtest-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 1rem;
+  align-items: center;
+  margin-top: 0.45rem;
+}
+
+.paper .playtest-actions .play {
+  color: var(--ink);
+  margin-top: 0;
+}
+
 .retro-still { margin: 0.8rem 0 1rem; }
 .retro-still img {
   display: block;

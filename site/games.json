@@ -1,5 +1,5 @@
 {
-  "about": "List every web game here. Put its index.html in games/<slug>/. status \"auto\" shows Play once that file exists, and Details until then. \"coming-soon\" stays on the wall but will not launch, and it is listed on /upcoming. \"hidden\" stays off the wall. \"playable\" always offers Play.",
+  "about": "List every web game here. Put its index.html in games/<slug>/. status \"auto\" shows Play once that file exists, and Details until then. \"coming-soon\" stays on the wall but will not launch, and it is listed on /upcoming. \"playtest\" stays off the wall and off Games, and it is listed on /playtest. Add \"dev\" as a list of {\"title\",\"href\"} pages under /dev/ for that build. \"hidden\" stays off the wall. \"playable\" always offers Play.",
   "home": {
     "preview": ["chrono-spire", "tower-siege", "last-train"],
     "news": [
