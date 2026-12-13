@@ -1081,6 +1081,11 @@ a.play {
   border: 3px solid #111;
 }
 .retro-shots figcaption { margin: 0.35rem 0 0; }
+.proto-shots img {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  background: #120c0f;
+}
 @media (min-width: 720px) {
   .retro-shots { grid-template-columns: 1fr 1fr; }
   .retro-shots.thirds { grid-template-columns: 1fr 1fr 1fr; }
