@@ -1,5 +1,25 @@
 {
   "about": "List every web game here. Put its index.html in games/<slug>/. status \"auto\" shows Play once that file exists, and Details until then. \"coming-soon\" stays on the wall but will not launch, and it is listed on /upcoming. \"hidden\" stays off the wall. \"playable\" always offers Play.",
+  "home": {
+    "preview": ["chrono-spire", "tower-siege", "last-train"],
+    "news": [
+      {
+        "title": "Grimmore",
+        "line": "Set the table. Speak the hour.",
+        "href": "/play?game=grimmore"
+      },
+      {
+        "title": "Bronx Sky Defender",
+        "line": "Hold fire. Draft. Hold the line.",
+        "href": "/play?game=bronx-skydefender"
+      },
+      {
+        "title": "Evomatch3",
+        "line": "Match. Evolve. Paint the row.",
+        "href": "/play?game=evomatch3"
+      }
+    ]
+  },
   "games": [
     {
       "slug": "chrono-spire",

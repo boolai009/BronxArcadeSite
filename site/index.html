@@ -50,18 +50,19 @@
 </script>
 </head>
 <body data-ads="auto">
-  <a class="skip" href="#search">Skip to search</a>
+  <a class="skip" href="#preview">Skip to the games</a>
   <header class="mast">
     <div class="wrap mast-inner">
       <nav class="mast-nav" aria-label="Site">
         <a href="/" aria-current="page">The wall</a>
+        <a href="/games">Games</a>
         <a href="/retro">Retro</a>
         <a href="/dev">Dev</a>
         <a href="/upcoming">Upcoming</a>
       </nav>
       <p class="eyebrow">Godot in the browser</p>
       <h1 class="logo"><span>BRONX</span><span>ARCADE</span></h1>
-      <p class="lede">Games painted loud and played right here. No install, no store. Search the wall and step in.</p>
+      <p class="lede">Games painted loud and played right here. No install, no store. Three up front, and the rest of the wall one page away.</p>
       <ul class="stickers">
         <li>No install</li>
         <li>No account</li>
@@ -80,24 +81,30 @@
   </svg>
   <main class="sheet">
     <div class="wrap">
-      <search class="finder" aria-label="Search games">
-        <label for="search">Search the wall</label>
-        <div class="finder-row">
-          <input id="search" type="search" placeholder="tower, action, arcade…" autocomplete="off" enterkeyhint="search" spellcheck="false" aria-describedby="search-hint">
-          <button type="button" id="clear" hidden>Clear</button>
+      <section class="lineup" id="preview" aria-labelledby="preview-title">
+        <h2 id="preview-title">On the wall</h2>
+        <div class="preview-grid">
+          <a class="card more-card" id="more" href="/games">
+            <div class="card-body">
+              <p class="tagline">The rest of the wall</p>
+              <h3>More</h3>
+              <p class="desc">Search every game.</p>
+              <span class="play">Games</span>
+            </div>
+          </a>
         </div>
-        <p id="search-hint" class="finder-hint"><kbd>/</kbd> jumps here; Matches titles, tags, and descriptions.</p>
-      </search>
-      <div class="tags" id="tags" role="toolbar" aria-label="Filter by tag"></div>
-      <section class="lineup" aria-labelledby="lineup-title">
-        <h2 id="lineup-title">The lineup</h2>
-        <p class="count" id="count" aria-live="polite">Loading the wall…</p>
-        <div class="grid" id="grid"></div>
-        <p class="empty" id="empty" hidden>Nothing on this wall matches; Clear the search or pick another tag.</p>
+      </section>
+      <section class="news-panel" aria-labelledby="news-title">
+        <h2 id="news-title">What's new</h2>
+        <ul class="news-list" id="news-list">
+          <li><a href="/play?game=grimmore"><strong>Grimmore</strong><span>Set the table. Speak the hour.</span></a></li>
+          <li><a href="/play?game=bronx-skydefender"><strong>Bronx Sky Defender</strong><span>Hold fire. Draft. Hold the line.</span></a></li>
+          <li><a href="/play?game=evomatch3"><strong>Evomatch3</strong><span>Match. Evolve. Paint the row.</span></a></li>
+        </ul>
       </section>
       <section class="blurb" aria-labelledby="blurb-title">
         <h2 id="blurb-title">Play it in the browser</h2>
-        <p>Bronx Arcade is a wall of Godot games hosted on this site. Search by name or tag, open a game, and play; There is no account; Game progress stays in your browser, on your device.</p>
+        <p>Bronx Arcade is a wall of Godot games hosted on this site. <a href="/games">Search by name or tag</a>, open a game, and play; There is no account; Game progress stays in your browser, on your device.</p>
       </section>
       <section class="blurb" aria-labelledby="paper-title">
         <h2 id="paper-title">Read it on the page</h2>
@@ -113,6 +120,7 @@
     <div class="wrap">
       <nav class="foot-nav" aria-label="Site">
         <a href="/">The wall</a>
+        <a href="/games">Games</a>
         <a href="/retro">Retro</a>
         <a href="/dev">Dev</a>
         <a href="/upcoming">Upcoming</a>
