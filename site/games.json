@@ -106,6 +106,24 @@
       "promo": "https://www.youtube.com/watch?v=f7JPm8gY7Mg"
     },
     {
+      "slug": "chrono-spire-jackpot-jamboree",
+      "title": "Chrono-Spire: Jackpot Jamboree",
+      "tagline": "One spire. Nine ages. Pull the lever.",
+      "description": "A slot-machine tower defense. One cartoon spire climbs nine ages while goblins siege a six-lane field. The build on this page is the playtest, and a save from here may not match the finished game.",
+      "tags": [
+        "tower defense",
+        "pixel",
+        "arcade"
+      ],
+      "engine": "Godot 4.7",
+      "players": "1",
+      "status": "playtest",
+      "cover": "assets/covers/chrono-spire.jpg",
+      "accent": "#c6ff4a",
+      "controls": "Click a weapon to aim it yourself. 1 and 2 toggle Crown and Core. Q or SUPER fires the Crown's super shot at the closest dangerous enemy. Space starts the next wave. T, A, and K open Tech, Armory, and Skills. F changes game speed. P or Esc pauses.",
+      "eyebrow": "In the shop"
+    },
+    {
       "slug": "turf-block-war",
       "title": "Turf / Block War",
       "tagline": "Secretly arm a Henchman. Drive the other crew's Blood to 0.",

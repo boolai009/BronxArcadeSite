@@ -201,8 +201,9 @@ export default {
     }
     const slug = packed[1];
     const ext = packed[2];
-    // The card-art pack is over the 25 MiB static-asset limit, so this one file comes from R2.
-    if (ext === "pck" && slug !== "turf-block-war") {
+    // Packs over the 25 MiB static-asset limit come from R2. Turf Block War's
+    // card art and the Jackpot Jamboree playtest pack are the ones that do.
+    if (ext === "pck" && slug !== "turf-block-war" && slug !== "chrono-spire-jackpot-jamboree") {
       return allowSameOriginFrame(await env.ASSETS.fetch(request));
     }
 
