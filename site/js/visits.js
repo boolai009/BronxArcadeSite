@@ -36,9 +36,8 @@ function formatCount(value) {
 
 function paint(counts, home) {
   if (document.querySelector(".visit-count")) return;
-  const footer = document.querySelector("footer");
   const box = document.createElement("aside");
-  box.className = footer ? "visit-count" : "visit-count corner";
+  box.className = "visit-count";
   box.setAttribute("aria-label", "Visit counts");
   if (home) {
     const site = document.createElement("p");
@@ -48,8 +47,7 @@ function paint(counts, home) {
   const page = document.createElement("p");
   page.textContent = `This page ${formatCount(counts.page)}`;
   box.append(page);
-  if (footer) footer.before(box);
-  else document.body.append(box);
+  document.body.append(box);
 }
 
 async function readCounts(path) {
