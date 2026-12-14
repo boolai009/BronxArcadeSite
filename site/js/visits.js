@@ -10,7 +10,15 @@ function currentPath() {
   }
   path = path.split("?")[0].split("#")[0].replace(/\/+/g, "/");
   if (path.length > 1 && path.endsWith("/")) path = path.slice(0, -1);
-  return path.toLowerCase();
+  path = path.toLowerCase();
+  if (path.endsWith(".html")) path = path.slice(0, -5);
+  if (path === "/index" || path === "") path = "/";
+  // One /play screen loads every game. Count the game, not the shared screen.
+  if (path === "/play") {
+    const game = (new URLSearchParams(location.search).get("game") || "").trim().toLowerCase();
+    if (/^[a-z0-9-]{1,80}$/.test(game)) return `/play/${game}`;
+  }
+  return path;
 }
 
 function remembered() {

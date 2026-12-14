@@ -82,8 +82,22 @@ function fromArcade(request, url) {
 
 function visitPath(value) {
   if (typeof value !== "string") return "";
-  const path = value.split("?")[0].split("#")[0];
+  let raw = value.split("#")[0];
+  let game = "";
+  const queryAt = raw.indexOf("?");
+  if (queryAt !== -1) {
+    game = new URLSearchParams(raw.slice(queryAt + 1)).get("game") || "";
+    raw = raw.slice(0, queryAt);
+  }
+  let path = raw.replace(/\/+/g, "/");
+  if (path.length > 1 && path.endsWith("/")) path = path.slice(0, -1);
+  path = path.toLowerCase();
+  if (path.endsWith(".html")) path = path.slice(0, -5);
+  if (path === "/index" || path === "") path = "/";
   if (!path.startsWith("/") || path.length > 200 || path.includes("..") || path.includes("\\")) return "";
+  // One /play screen loads every game. Count the game, not the shared screen.
+  game = game.trim().toLowerCase();
+  if (path === "/play" && /^[a-z0-9-]{1,80}$/.test(game)) path = `/play/${game}`;
   return path;
 }
 
