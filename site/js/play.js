@@ -1,5 +1,5 @@
 import { mountAds } from "./ads.js";
-import { isPlayable, parseCatalog } from "./filter.js";
+import { isPlayable, notesHref, parseCatalog } from "./filter.js";
 import { startMonetization } from "./monetization.js";
 
 const params = new URLSearchParams(location.search);
@@ -312,6 +312,17 @@ function mountFeedback(game) {
   });
 }
 
+function mountNotesLink(game) {
+  const href = notesHref(game);
+  if (!href || document.querySelector("#game-notes")) return;
+  const link = document.createElement("a");
+  link.id = "game-notes";
+  link.className = "back";
+  link.href = href;
+  link.textContent = "Notes";
+  fullBtn.before(link);
+}
+
 function mountPlaytestDisclaimer(game) {
   if (game.status !== "playtest" || document.querySelector(".playtest-disclaimer")) return;
   const note = document.createElement("p");
@@ -448,6 +459,7 @@ async function main() {
 
   titleEl.textContent = game.title;
   document.title = `${game.title} · Bronx Arcade`;
+  mountNotesLink(game);
   mountPlaytestDisclaimer(game);
   mountNote(game);
   mountStory(game);

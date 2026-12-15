@@ -1,3 +1,5 @@
+import { notesHref } from "./filter.js";
+
 const list = document.querySelector("#playtest-list");
 const empty = document.querySelector("#playtest-empty");
 
@@ -67,6 +69,13 @@ function card(game) {
   play.href = `/play?game=${encodeURIComponent(game.slug)}`;
   play.textContent = "Playtest";
   actions.append(play);
+  const notes = notesHref(game);
+  if (notes) {
+    const page = document.createElement("a");
+    page.href = notes;
+    page.textContent = "Notes";
+    actions.append(page);
+  }
   for (const page of devPages(game)) {
     const notes = document.createElement("a");
     notes.href = page.href;

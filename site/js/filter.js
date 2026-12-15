@@ -59,6 +59,12 @@ export function collectTags(games) {
     .map(([key, label]) => ({ key, label }));
 }
 
+export function notesHref(game) {
+  if (!game || typeof game.slug !== "string" || !/^[a-z0-9-]+$/.test(game.slug)) return "";
+  const href = `/upcoming/${game.slug}`;
+  return game.notes === href ? href : "";
+}
+
 export function isPlayable(game, exportReady) {
   if (!game || game.status === "hidden" || game.status === "coming-soon") return false;
   if (game.status === "playable") return true;
