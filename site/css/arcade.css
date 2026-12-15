@@ -710,6 +710,15 @@ a.play {
 
 .doc-main { padding: 1.4rem 0 2rem; }
 
+.doc-main > .crumbs {
+  width: min(42rem, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.doc-main:has(> .paper.wide) > .crumbs {
+  width: min(68rem, calc(100% - 2rem));
+}
+
 .paper {
   position: relative;
   width: min(42rem, calc(100% - 2rem));
@@ -920,6 +929,19 @@ a.play {
 }
 
 .paper.wide { width: min(68rem, calc(100% - 2rem)); }
+
+@media (max-width: 760px) {
+  .paper.wide {
+    width: calc(100% - 1.75rem);
+    margin-left: auto;
+    margin-right: auto;
+    transform: none;
+  }
+  .doc-main > .crumbs,
+  .doc-main:has(> .paper.wide) > .crumbs {
+    width: calc(100% - 1.75rem);
+  }
+}
 
 .retro-list,
 .build-list {
