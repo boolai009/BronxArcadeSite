@@ -1,0 +1,138 @@
+{
+  "edition": "V2",
+  "id": "information_age",
+  "name": "Information Age",
+  "maxStories": 7,
+  "anchor": "bottom-center",
+  "units": "px",
+  "pitch": 18,
+  "designPitch": 20,
+  "order": [
+    "base",
+    "story (repeat 0 to maxStories)",
+    "core",
+    "crown"
+  ],
+  "rise": {
+    "base": 60,
+    "core": 32,
+    "story": 18
+  },
+  "placement": [
+    "Draw the base at the foot. All positions are bottom center.",
+    "Draw each story 60 + index × pitch px above the foot. Start at index 0.",
+    "Place the core at 60 + count × pitch and the crown at 92 + count × pitch.",
+    "Rubble replaces the whole tower at the foot.",
+    "The game table uses 18 px per story. GDD Amendment 45 uses 20 px. Trim no rows."
+  ],
+  "strips": {
+    "base": {
+      "file": "spr_tower_information_age_base.png",
+      "width": 72,
+      "height": 64,
+      "frames": 4,
+      "pivot": [
+        36,
+        64
+      ],
+      "layout": "horizontal",
+      "order": [
+        "squash",
+        "neutral",
+        "stretch",
+        "react"
+      ]
+    },
+    "story": {
+      "file": "spr_tower_information_age_story.png",
+      "width": 48,
+      "height": 24,
+      "frames": 4,
+      "pivot": [
+        24,
+        24
+      ],
+      "layout": "horizontal",
+      "order": [
+        "squash",
+        "neutral",
+        "stretch",
+        "react"
+      ]
+    },
+    "core": {
+      "file": "spr_tower_information_age_core.png",
+      "width": 48,
+      "height": 34,
+      "frames": 16,
+      "pivot": [
+        24,
+        34
+      ],
+      "layout": "horizontal",
+      "order": [
+        "happy_squash",
+        "happy_neutral",
+        "happy_stretch",
+        "happy_react",
+        "worried_squash",
+        "worried_neutral",
+        "worried_stretch",
+        "worried_react",
+        "dizzy_squash",
+        "dizzy_neutral",
+        "dizzy_stretch",
+        "dizzy_react",
+        "proud_squash",
+        "proud_neutral",
+        "proud_stretch",
+        "proud_react"
+      ]
+    },
+    "crown": {
+      "file": "spr_tower_information_age_crown.png",
+      "width": 96,
+      "height": 48,
+      "frames": 10,
+      "pivot": [
+        48,
+        48
+      ],
+      "layout": "horizontal",
+      "order": [
+        "squash",
+        "neutral",
+        "stretch",
+        "react",
+        "lift",
+        "windup",
+        "fire",
+        "follow-through",
+        "empty",
+        "hop"
+      ]
+    },
+    "rubble": {
+      "file": "spr_tower_information_age_rubble.png",
+      "width": 112,
+      "height": 56,
+      "frames": 1,
+      "pivot": [
+        56,
+        56
+      ],
+      "layout": "horizontal",
+      "order": [
+        "rubble"
+      ]
+    }
+  },
+  "preview": {
+    "file": "information_age-preview.gif",
+    "frames": 56,
+    "width": 276,
+    "height": 560,
+    "durationMs": 5400
+  },
+  "art": "V2 base, story, core and rubble. Crown is the original ten-frame strip from the project."
+}

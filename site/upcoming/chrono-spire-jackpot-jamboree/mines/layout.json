@@ -1,0 +1,362 @@
+[
+  {
+    "name": "Stone vein",
+    "path": "ores/spr_ore_stone_vein.png",
+    "width": 42,
+    "height": 22,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Stone pickup",
+    "path": "ores/spr_ore_stone.png",
+    "width": 10,
+    "height": 8,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Stone idle",
+    "path": "Motion/spr_ore_stone_idle.png",
+    "width": 42,
+    "height": 22,
+    "frames": 16,
+    "duration_ms": 1600,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Stone glint",
+    "path": "Motion/spr_ore_stone_glint.png",
+    "width": 10,
+    "height": 8,
+    "frames": 8,
+    "duration_ms": 640,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Copper vein",
+    "path": "ores/spr_ore_copper_vein.png",
+    "width": 42,
+    "height": 22,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Copper pickup",
+    "path": "ores/spr_ore_copper.png",
+    "width": 10,
+    "height": 8,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Copper idle",
+    "path": "Motion/spr_ore_copper_idle.png",
+    "width": 42,
+    "height": 22,
+    "frames": 16,
+    "duration_ms": 1600,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Copper glint",
+    "path": "Motion/spr_ore_copper_glint.png",
+    "width": 10,
+    "height": 8,
+    "frames": 8,
+    "duration_ms": 640,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Tin vein",
+    "path": "ores/spr_ore_tin_vein.png",
+    "width": 42,
+    "height": 22,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Tin pickup",
+    "path": "ores/spr_ore_tin.png",
+    "width": 10,
+    "height": 8,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Tin idle",
+    "path": "Motion/spr_ore_tin_idle.png",
+    "width": 42,
+    "height": 22,
+    "frames": 16,
+    "duration_ms": 1600,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Tin glint",
+    "path": "Motion/spr_ore_tin_glint.png",
+    "width": 10,
+    "height": 8,
+    "frames": 8,
+    "duration_ms": 640,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Iron vein",
+    "path": "ores/spr_ore_iron_vein.png",
+    "width": 42,
+    "height": 22,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Iron pickup",
+    "path": "ores/spr_ore_iron.png",
+    "width": 10,
+    "height": 8,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Iron idle",
+    "path": "Motion/spr_ore_iron_idle.png",
+    "width": 42,
+    "height": 22,
+    "frames": 16,
+    "duration_ms": 1600,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Iron glint",
+    "path": "Motion/spr_ore_iron_glint.png",
+    "width": 10,
+    "height": 8,
+    "frames": 8,
+    "duration_ms": 640,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Coal vein",
+    "path": "ores/spr_ore_coal_vein.png",
+    "width": 42,
+    "height": 22,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Coal pickup",
+    "path": "ores/spr_ore_coal.png",
+    "width": 10,
+    "height": 8,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Coal idle",
+    "path": "Motion/spr_ore_coal_idle.png",
+    "width": 42,
+    "height": 22,
+    "frames": 16,
+    "duration_ms": 1600,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Coal glint",
+    "path": "Motion/spr_ore_coal_glint.png",
+    "width": 10,
+    "height": 8,
+    "frames": 8,
+    "duration_ms": 640,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Silicon vein",
+    "path": "ores/spr_ore_silicon_vein.png",
+    "width": 42,
+    "height": 22,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Silicon pickup",
+    "path": "ores/spr_ore_silicon.png",
+    "width": 10,
+    "height": 8,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Silicon idle",
+    "path": "Motion/spr_ore_silicon_idle.png",
+    "width": 42,
+    "height": 22,
+    "frames": 16,
+    "duration_ms": 1600,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Silicon glint",
+    "path": "Motion/spr_ore_silicon_glint.png",
+    "width": 10,
+    "height": 8,
+    "frames": 8,
+    "duration_ms": 640,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Crystal vein",
+    "path": "ores/spr_ore_crystal_vein.png",
+    "width": 42,
+    "height": 22,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Crystal pickup",
+    "path": "ores/spr_ore_crystal.png",
+    "width": 10,
+    "height": 8,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Crystal idle",
+    "path": "Motion/spr_ore_crystal_idle.png",
+    "width": 42,
+    "height": 22,
+    "frames": 16,
+    "duration_ms": 1600,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Crystal glint",
+    "path": "Motion/spr_ore_crystal_glint.png",
+    "width": 10,
+    "height": 8,
+    "frames": 8,
+    "duration_ms": 640,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Tech Scrap",
+    "path": "pickups/spr_pickup_tech_scrap.png",
+    "width": 14,
+    "height": 14,
+    "frames": 2,
+    "duration_ms": 500,
+    "pivot": "bottom_center",
+    "optional": false
+  },
+  {
+    "name": "Tech Scrap spin",
+    "path": "Motion/spr_pickup_tech_scrap_spin.png",
+    "width": 14,
+    "height": 14,
+    "frames": 8,
+    "duration_ms": 500,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Mine Shaft 1",
+    "path": "Mine Shaft/mine_level_1.png",
+    "width": 42,
+    "height": 22,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Mine Shaft 2",
+    "path": "Mine Shaft/mine_level_2.png",
+    "width": 42,
+    "height": 22,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Mine Shaft 3",
+    "path": "Mine Shaft/mine_level_3.png",
+    "width": 42,
+    "height": 22,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Mine Shaft 4",
+    "path": "Mine Shaft/mine_level_4.png",
+    "width": 42,
+    "height": 22,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Mine Shaft 5",
+    "path": "Mine Shaft/mine_level_5.png",
+    "width": 42,
+    "height": 22,
+    "frames": 1,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": true
+  },
+  {
+    "name": "Mine Shaft levels",
+    "path": "Mine Shaft/mine_levels.png",
+    "width": 42,
+    "height": 22,
+    "frames": 5,
+    "duration_ms": 0,
+    "pivot": "bottom_center",
+    "optional": true
+  }
+]

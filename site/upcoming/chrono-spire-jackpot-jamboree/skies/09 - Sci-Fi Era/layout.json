@@ -1,0 +1,21 @@
+{
+  "id": "sci_fi",
+  "name": "Sci-Fi Era",
+  "title": "The Amethyst Orbit",
+  "sprite": "spr_backdrop_sci_fi.png",
+  "width": 640,
+  "height": 360,
+  "frames": 1,
+  "pivot": "bottom_center",
+  "origin": [
+    0,
+    0
+  ],
+  "hudHeight": 62,
+  "groundOffset": [
+    -32,
+    94
+  ],
+  "preview": "sci-fi-sky-preview.png",
+  "approvedReference": null
+}

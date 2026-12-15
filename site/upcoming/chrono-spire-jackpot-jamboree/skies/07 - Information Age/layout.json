@@ -1,0 +1,21 @@
+{
+  "id": "information_age",
+  "name": "Information Age",
+  "title": "After Hours",
+  "sprite": "spr_backdrop_information_age.png",
+  "width": 640,
+  "height": 360,
+  "frames": 1,
+  "pivot": "bottom_center",
+  "origin": [
+    0,
+    0
+  ],
+  "hudHeight": 62,
+  "groundOffset": [
+    -32,
+    94
+  ],
+  "preview": "information-age-sky-preview.png",
+  "approvedReference": null
+}

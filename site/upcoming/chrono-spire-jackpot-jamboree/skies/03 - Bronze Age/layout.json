@@ -1,0 +1,21 @@
+{
+  "id": "bronze_age",
+  "name": "Bronze Age",
+  "title": "The Golden Strait",
+  "sprite": "spr_backdrop_bronze_age.png",
+  "width": 640,
+  "height": 360,
+  "frames": 1,
+  "pivot": "bottom_center",
+  "origin": [
+    0,
+    0
+  ],
+  "hudHeight": 62,
+  "groundOffset": [
+    -32,
+    94
+  ],
+  "preview": "bronze-age-sky-preview.png",
+  "approvedReference": null
+}

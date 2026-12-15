@@ -1,0 +1,21 @@
+{
+  "id": "industrial",
+  "name": "Industrial Age",
+  "title": "The Furnace Line",
+  "sprite": "spr_backdrop_industrial.png",
+  "width": 640,
+  "height": 360,
+  "frames": 1,
+  "pivot": "bottom_center",
+  "origin": [
+    0,
+    0
+  ],
+  "hudHeight": 62,
+  "groundOffset": [
+    -32,
+    94
+  ],
+  "preview": "industrial-sky-preview.png",
+  "approvedReference": null
+}

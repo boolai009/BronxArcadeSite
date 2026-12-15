@@ -1,0 +1,43 @@
+{
+  "id": "stone_age",
+  "name": "Stone Age",
+  "title": "Ember Valley",
+  "sprite": "spr_ground_stone_age.png",
+  "width": 704,
+  "height": 266,
+  "frames": 1,
+  "pivot": "bottom_left",
+  "origin": [
+    -32,
+    94
+  ],
+  "viewport": [
+    640,
+    360
+  ],
+  "laneEdges": [
+    165,
+    193,
+    221,
+    249,
+    277,
+    305,
+    333
+  ],
+  "spriteEdges": [
+    71,
+    99,
+    127,
+    155,
+    183,
+    211,
+    239
+  ],
+  "hazeBase": "#a07e5c",
+  "grass": {
+    "atlas": "spr_grass_stone_age.png",
+    "sidecar": "spr_grass_stone_age.json",
+    "clumps": 134
+  },
+  "preview": "stone-age-preview.png"
+}
