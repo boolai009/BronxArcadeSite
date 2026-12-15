@@ -6,19 +6,43 @@ section{padding:18px 0;border-top:1px solid #304154;margin-top:17px}canvas{displ
 @media(max-width:660px){nav{grid-template-columns:repeat(4,1fr)}nav button{font-size:12px}.pair{grid-template-columns:1fr}#levels{grid-template-columns:repeat(3,1fr)}#levels a{font-size:12px}.tools{gap:6px}a,button{font-size:12px;padding:8px}h2{font-size:19px}}
 </style><link rel="stylesheet" href="/css/arcade.css"><link rel="icon" href="/favicon.ico" sizes="48x48"><meta name="theme-color" content="#120c0f"><meta name="description" content="Mines and pickups for Chrono-Spire: Jackpot Jamboree. Samples. Not in the playtest build yet."><link rel="canonical" href="https://bronxarcade.com/upcoming/chrono-spire-jackpot-jamboree/mines/">
 <style id="jj-theme">
-body.doc main{color:var(--cream)}
-body.doc main h1,body.doc main h2,body.doc main h3{font-family:Poster,sans-serif;color:var(--cream);letter-spacing:.02em}
-body.doc main p,body.doc main small,body.doc main footer,body.doc main output,body.doc main .detail{color:var(--cream);font-family:Body,"Segoe UI",sans-serif}
-body.doc main header{border-bottom:8px solid transparent;border-image:linear-gradient(90deg,#ff3d8a,#ffe14a,#2de2e6,#c6ff4a) 1;padding-bottom:.8rem}
-body.doc main a,body.doc main button{font-family:Poster,sans-serif;color:var(--ink);background:var(--yellow);border:3px solid #111;border-radius:0;box-shadow:3px 3px 0 var(--pink);text-decoration:none}
-body.doc main a:hover,body.doc main button:hover{background:var(--lime)}
-body.doc main button.on,body.doc main a.primary,body.doc main button[aria-pressed="true"],body.doc main .tabs button.on{background:var(--lime);box-shadow:3px 3px 0 var(--cyan)}
-body.doc main select,body.doc main input[type="range"]{accent-color:#ff3d8a}
-body.doc main select{font-family:Body,sans-serif;color:var(--ink);background:var(--cream);border:3px solid #111;border-radius:0}
-body.doc main figure{background:#fff6ea}
-body.doc main figure,body.doc main figure small,body.doc main figure figcaption,body.doc main figure span{color:var(--ink)}
-body.doc main canvas{image-rendering:pixelated;image-rendering:crisp-edges}
-body.doc main section,body.doc main footer{border-color:#3a2a32}
+body.doc main.paper{color:var(--ink)}
+body.doc main.paper h1,
+body.doc main.paper h2,
+body.doc main.paper h3,
+body.doc main.paper p,
+body.doc main.paper small,
+body.doc main.paper footer,
+body.doc main.paper output,
+body.doc main.paper label,
+body.doc main.paper .detail,
+body.doc main.paper summary{color:var(--ink);font-family:Body,"Segoe UI",sans-serif}
+body.doc main.paper h1,
+body.doc main.paper h2,
+body.doc main.paper h3{font-family:Poster,sans-serif;letter-spacing:.02em}
+body.doc main.paper header{border-bottom:3px solid #111;border-image:none;padding-bottom:.8rem}
+body.doc main.paper a,
+body.doc main.paper button{font-family:Poster,sans-serif;color:var(--ink);background:var(--yellow);border:3px solid #111;border-radius:0;box-shadow:3px 3px 0 var(--pink);text-decoration:none}
+body.doc main.paper a:hover,
+body.doc main.paper button:hover{background:var(--lime)}
+body.doc main.paper button.on,
+body.doc main.paper a.primary,
+body.doc main.paper button[aria-pressed="true"],
+body.doc main.paper .tabs button.on{background:var(--lime);box-shadow:3px 3px 0 var(--cyan)}
+body.doc main.paper select{font-family:Body,sans-serif;color:var(--ink);background:var(--cream);border:3px solid #111;border-radius:0}
+body.doc main.paper figure,
+body.doc main.paper #field,
+body.doc main.paper .sample{background:#120c0f;border:3px solid #111;border-radius:0;color:var(--cream)}
+body.doc main.paper figure small,
+body.doc main.paper figure figcaption,
+body.doc main.paper figure span,
+body.doc main.paper .sample,
+body.doc main.paper .sample b{color:var(--cream)}
+body.doc main.paper canvas{image-rendering:pixelated;image-rendering:crisp-edges;border-radius:0}
+body.doc main.paper nav canvas,
+body.doc main.paper button canvas{border:0;background:transparent}
+body.doc main.paper section,
+body.doc main.paper footer{border-color:#1a1014}
 body.doc > .colophon{display:block}
 body.doc > .play-bar,body.doc .bar-links,body.doc .foot-nav,body.doc .jj-sub{display:flex}
 .jj-note{margin:.35rem 0 .8rem}
@@ -37,9 +61,9 @@ body.doc > .play-bar,body.doc .bar-links,body.doc .foot-nav,body.doc .jj-sub{dis
   </header>
   <div class="doc-main"><div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">The wall</a></li><li><a href="/upcoming">Upcoming</a></li><li><a href="/upcoming/chrono-spire-jackpot-jamboree">Chrono-Spire: Jackpot Jamboree</a></li><li><span aria-current="page">Mines and pickups</span></li></ol></nav>
-    <nav class="jj-sub" aria-label="Jackpot Jamboree"><a href="/upcoming/chrono-spire-jackpot-jamboree">Notes</a><a href="/upcoming/chrono-spire-jackpot-jamboree/mines/" aria-current="page">Mines</a><a href="/upcoming/chrono-spire-jackpot-jamboree/skies/">Skies</a><a href="/upcoming/chrono-spire-jackpot-jamboree/grounds/">Grounds</a><a href="/upcoming/chrono-spire-jackpot-jamboree/towers/">Towers</a></nav>
+    
   </div></div>
-<main id="content">
+<main id="content" class="paper accent-lime wide article"><nav class="jj-sub" aria-label="Jackpot Jamboree"><a href="/upcoming/chrono-spire-jackpot-jamboree">Notes</a><a href="/upcoming/chrono-spire-jackpot-jamboree/mines/" aria-current="page">Mines</a><a href="/upcoming/chrono-spire-jackpot-jamboree/skies/">Skies</a><a href="/upcoming/chrono-spire-jackpot-jamboree/grounds/">Grounds</a><a href="/upcoming/chrono-spire-jackpot-jamboree/towers/">Towers</a></nav>
 <header><div><small>Chrono-Spire: Jackpot Jamboree</small><h1>Mines &amp; pickups</h1><p class="jj-note">Samples. Not in the playtest build yet.</p></div><div class="tools"><a href="Comparison.png">Comparison sheet</a></div></header>
 <nav id="types" aria-label="Ore types"></nav>
 <div class="row"><h2 id="heading">Stone</h2><div class="tools"><button id="standard">Game frames</button><button id="smooth">Extra frames</button><button id="play">Pause</button></div></div>
