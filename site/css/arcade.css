@@ -1109,6 +1109,10 @@ a.play {
   height: auto;
   border: 3px solid #111;
 }
+.retro-still.hero img {
+  width: 100%;
+  max-width: none;
+}
 .retro-still figcaption { margin: 0.35rem 0 0; }
 .retro-still.box img { width: min(100%, 16rem); }
 
