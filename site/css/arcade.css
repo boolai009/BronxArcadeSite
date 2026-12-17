@@ -1305,6 +1305,15 @@ a.play {
   aspect-ratio: 9 / 16;
 }
 
+.screen.waiting {
+  display: grid;
+  place-items: center;
+  margin: 0.8rem auto 1rem;
+  padding: 1rem;
+  color: #f4e8cc;
+  text-align: center;
+}
+
 .screen:fullscreen,
 .screen:-webkit-full-screen {
   width: 100%;

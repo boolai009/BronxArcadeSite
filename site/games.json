@@ -4,6 +4,11 @@
     "preview": ["chrono-spire", "tower-siege", "last-train"],
     "news": [
       {
+        "title": "IRON REQUIEM",
+        "line": "Concept art is up. The demo is not.",
+        "href": "/iron-requiem"
+      },
+      {
         "title": "Grimmore",
         "line": "Set the table. Speak the hour.",
         "href": "/play?game=grimmore"
@@ -589,6 +594,25 @@
       "cover": "assets/covers/grimmore.png",
       "accent": "#e6c36a",
       "controls": "Drag pieces from the shelf or the list. Click a candle or the incense to light it. Chalk draws on the open cloth. The book reads a working once. Chant repeats the words."
+    },
+    {
+      "slug": "iron-requiem",
+      "title": "IRON REQUIEM",
+      "tagline": "Destroy the Machines. Become Their God.",
+      "description": "A vertical bullet-hell action RPG. The picture on the page is concept art. The demo is not playable yet.",
+      "tags": [
+        "arcade",
+        "action",
+        "bullet-hell"
+      ],
+      "engine": "Godot 4.7",
+      "players": "1",
+      "status": "coming-soon",
+      "cover": "assets/covers/iron-requiem.jpg",
+      "accent": "#27d9f5",
+      "notes": "/upcoming/iron-requiem",
+      "line": "Concept art is up. The demo is not.",
+      "controls": "The demo is not up. The planned keyboard and controller layout is on the game page."
     }
   ]
 }
