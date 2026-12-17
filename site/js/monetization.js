@@ -87,25 +87,38 @@ async function showPlaygamaRewarded(callback) {
   }
 }
 
+function clearApplixir() {
+  document.getElementById("applixir-player")?.replaceChildren();
+  coverGame(false);
+}
+
 function showApplixir(callback) {
   const settled = { done: false };
-  const done = (earned) => finishReward(callback, earned, settled);
+  const done = (earned) => {
+    clearApplixir();
+    finishReward(callback, earned, settled);
+  };
   if (typeof window.initializeAndOpenPlayer !== "function") {
     done(false);
     return;
   }
-  coverGame(true);
   let earned = false;
+  let started = false;
   try {
     window.initializeAndOpenPlayer({
       apiKey: applixirKey,
       injectionElementId: "applixir-player",
       adStatusCallbackFn: (status) => {
         const type = typeof status === "string" ? status : status?.type;
+        if (type === "loaded" || type === "start") {
+          started = true;
+          coverGame(true);
+          return;
+        }
         if (type === "complete") {
           earned = true;
           done(true);
-        } else if (type === "skipped" || type === "manuallyEnded" || type === "consentDeclined") {
+        } else if (type === "adSkippedNoReward" || type === "thankYouModalClosed" || type === "manuallyEnded" || type === "consentDeclined" || type === "consentUnavailable") {
           done(false);
         } else if (type === "allAdsCompleted") {
           window.setTimeout(() => done(earned), 0);
@@ -113,7 +126,9 @@ function showApplixir(callback) {
       },
       adErrorCallbackFn: () => done(false),
     });
-    window.setTimeout(() => done(false), 120000);
+    window.setTimeout(() => {
+      if (!started) done(false);
+    }, 20000);
   } catch {
     done(false);
   }
@@ -140,6 +155,17 @@ window.BronxArcade = {
   showInterstitial,
   showRewarded,
 };
+
+window.addEventListener("message", (event) => {
+  if (event.origin !== window.location.origin) return;
+  const data = event.data;
+  if (!data || data.type !== "watch-ad") return;
+  if (data.source !== "chrono-spire" && data.source !== "last-train") return;
+  if (event.source && typeof event.source.postMessage === "function") {
+    event.source.postMessage({ source: "bronxarcade", type: "watch-ad-ack" }, event.origin);
+  }
+  showRewarded(() => {});
+});
 
 async function bootNetworks(gameId) {
   let config = null;

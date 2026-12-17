@@ -1,5 +1,5 @@
 import { mountAds } from "./ads.js";
-import { isPlayable, parseCatalog } from "./filter.js";
+import { isPlayable, notesHref, parseCatalog } from "./filter.js";
 import { startMonetization } from "./monetization.js";
 
 const params = new URLSearchParams(location.search);
@@ -16,6 +16,18 @@ function syncFullButton() {
   const on = fullscreenElement() != null;
   fullBtn.textContent = on ? "Window" : "Full screen";
   fullBtn.setAttribute("aria-pressed", on ? "true" : "false");
+  document.querySelector(".screen")?.classList.toggle("is-fullscreen", on);
+}
+
+let fullPaint = 0;
+function scheduleFullButton() {
+  const paint = ++fullPaint;
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      if (paint !== fullPaint) return;
+      syncFullButton();
+    });
+  });
 }
 
 function requestFullscreen(target) {
@@ -300,6 +312,30 @@ function mountFeedback(game) {
   });
 }
 
+function mountNotesLink(game) {
+  const href = notesHref(game);
+  if (!href || document.querySelector("#game-notes")) return;
+  const link = document.createElement("a");
+  link.id = "game-notes";
+  link.className = "back";
+  link.href = href;
+  link.textContent = "Notes";
+  fullBtn.before(link);
+}
+
+function mountPlaytestDisclaimer(game) {
+  if (game.status !== "playtest" || document.querySelector(".playtest-disclaimer")) return;
+  const note = document.createElement("p");
+  note.className = "playtest-disclaimer";
+  const lead = document.createElement("strong");
+  lead.textContent = "Playtest only.";
+  note.append(
+    lead,
+    " This build is ready to try, and it is not the finished game. Anything about it can change or be taken down later, including the rules, the art, the sound, the story, scores, saves, and the playtest itself. A save from this build may not open in a later one."
+  );
+  stage.before(note);
+}
+
 function mountNote(game) {
   document.querySelector(".play-note")?.remove();
   const note = document.createElement("p");
@@ -371,7 +407,7 @@ function embedGame(game) {
   screen.className = game.aspect === "9:16" ? "screen portrait" : "screen";
   const frame = document.createElement("iframe");
   frame.title = game.title;
-  frame.src = `games/${game.slug}/index.html`;
+  frame.src = `games/${game.slug}/`;
   frame.allow = "autoplay; fullscreen; gamepad";
   frame.allowFullscreen = true;
   const exitBtn = document.createElement("button");
@@ -389,14 +425,14 @@ function embedGame(game) {
     const action = fullscreenElement() ? exitFullscreen() : requestFullscreen(screen);
     action.catch(() => {});
   });
-  document.addEventListener("fullscreenchange", syncFullButton);
-  document.addEventListener("webkitfullscreenchange", syncFullButton);
+  document.addEventListener("fullscreenchange", scheduleFullButton);
+  document.addEventListener("webkitfullscreenchange", scheduleFullButton);
   startMonetization(game.slug, frame);
 }
 
 async function exportReady(slugValue) {
   try {
-    const res = await fetch(`games/${slugValue}/index.html`, { method: "HEAD" });
+    const res = await fetch(`games/${slugValue}/`, { method: "HEAD" });
     return res.ok;
   } catch {
     return false;
@@ -423,6 +459,8 @@ async function main() {
 
   titleEl.textContent = game.title;
   document.title = `${game.title} · Bronx Arcade`;
+  mountNotesLink(game);
+  mountPlaytestDisclaimer(game);
   mountNote(game);
   mountStory(game);
   mountFeedback(game);

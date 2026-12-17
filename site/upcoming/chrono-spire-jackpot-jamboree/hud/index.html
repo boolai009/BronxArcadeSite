@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HUD kit · Bronx Arcade</title>
+  <meta name="description" content="HUD kit for Chrono-Spire: Jackpot Jamboree. Prep, prize, battle, store, build, tech, reels, and the home panel, in Royal and in the 38-color set. A design sample. Not the playtest build.">
+  <meta name="theme-color" content="#120c0f">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="stylesheet" href="/css/arcade.css">
+  <link rel="canonical" href="https://bronxarcade.com/upcoming/chrono-spire-jackpot-jamboree/hud/">
+  <style>
+    .hud {
+      background: #120c0f;
+      border: 3px solid #111;
+      padding: 0.8rem;
+      color: #fff6ea;
+    }
+    .hud input {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .hud label {
+      display: inline-block;
+      cursor: pointer;
+      font-family: Poster, sans-serif;
+      background: var(--yellow);
+      color: var(--ink);
+      border: 3px solid #111;
+      box-shadow: 3px 3px 0 var(--pink);
+      border-radius: 0;
+      padding: 0.35rem 0.7rem;
+      margin: 0.25rem 0.35rem 0.25rem 0;
+      font-size: 1rem;
+    }
+    .hud input:checked + label {
+      background: var(--lime);
+      color: var(--ink);
+      box-shadow: 3px 3px 0 var(--cyan);
+    }
+    .hud label:hover { background: var(--lime); }
+    .hud input:focus-visible + label { outline: 3px solid var(--cyan); outline-offset: 2px; }
+    .hud label[for="native"] { box-shadow: 3px 3px 0 var(--cyan); }
+    .hud figure { display: none; margin: 0.8rem 0 0; }
+    .hud #s0:checked ~ #p0,
+    .hud #s1:checked ~ #p1,
+    .hud #s2:checked ~ #p2,
+    .hud #s3:checked ~ #p3,
+    .hud #s4:checked ~ #p4,
+    .hud #s5:checked ~ #p5,
+    .hud #s6:checked ~ #p6,
+    .hud #s7:checked ~ #p7,
+    .hud #s8:checked ~ #p8,
+    .hud #s9:checked ~ #p9 { display: block; }
+    .hud figcaption { margin: 0 0 0.6rem; color: #fff6ea; }
+    .hud img {
+      display: block;
+      margin: 0 auto;
+      width: min(100%, 1280px);
+      height: auto;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      background: #120c0f;
+      border: 3px solid #111;
+    }
+    .hud #native:checked ~ figure img { width: min(100%, 640px); }
+    .hud #p7 img { width: min(100%, 498px); }
+    .hud #native:checked ~ #p7 img { width: min(100%, 166px); }
+    @media (max-width: 760px) {
+      body.doc main.paper { width: calc(100% - 1.75rem); margin-left: auto; margin-right: auto; transform: none; }
+      body.doc .doc-main > .wrap { width: calc(100% - 1.75rem); margin-left: auto; margin-right: auto; }
+    }
+  </style>
+</head>
+<body class="doc" data-ads="auto">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="play-bar">
+    <nav class="bar-links" aria-label="Site">
+      <a class="back" href="/">The wall</a>
+      <a class="back" href="/games">Games</a>
+      <a class="back" href="/playtest">Playtest</a>
+      <a class="back" href="/retro">Retro</a>
+      <a class="back" href="/dev">Dev</a>
+      <a class="back" href="/upcoming">Upcoming</a>
+    </nav>
+    <p class="bar-note">Bronx Arcade</p>
+  </header>
+  <div class="doc-main"><div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">The wall</a></li><li><a href="/upcoming">Upcoming</a></li><li><a href="/upcoming/chrono-spire-jackpot-jamboree">Chrono-Spire: Jackpot Jamboree</a></li><li><span aria-current="page">HUD</span></li></ol></nav>
+  </div></div>
+  <main id="content" class="paper accent-lime wide article">
+    <nav class="jj-sub" aria-label="Jackpot Jamboree">
+      <a href="/upcoming/chrono-spire-jackpot-jamboree">Notes</a>
+      <a href="/upcoming/chrono-spire-jackpot-jamboree/mines/">Mines</a>
+      <a href="/upcoming/chrono-spire-jackpot-jamboree/skies/">Skies</a>
+      <a href="/upcoming/chrono-spire-jackpot-jamboree/grounds/">Grounds</a>
+      <a href="/upcoming/chrono-spire-jackpot-jamboree/towers/">Towers</a>
+      <a href="/upcoming/chrono-spire-jackpot-jamboree/sci-fi/">Sci-Fi</a>
+      <a href="/upcoming/chrono-spire-jackpot-jamboree/effects/">Effects</a>
+      <a href="/upcoming/chrono-spire-jackpot-jamboree/build/">Build</a>
+      <a href="/upcoming/chrono-spire-jackpot-jamboree/slots/">Slots</a>
+      <a href="/upcoming/chrono-spire-jackpot-jamboree/ui/">UI</a>
+      <a href="/upcoming/chrono-spire-jackpot-jamboree/hud/" aria-current="page">HUD</a>
+    </nav>
+    <header>
+      <small>Chrono-Spire: Jackpot Jamboree</small>
+      <h1>HUD kit</h1>
+      <p class="jj-note">Prep, prize, battle, store, build, tech, reels, and the home panel. Royal is the recommended palette. Jamboree-38 uses the 38 colors from the art bible. A design sample. It is not the playtest build.</p>
+    </header>
+    <div class="hud">
+      <input id="s0" type="radio" name="screen" checked><label for="s0">Prep</label>
+      <input id="s1" type="radio" name="screen"><label for="s1">Prize</label>
+      <input id="s2" type="radio" name="screen"><label for="s2">Battle</label>
+      <input id="s3" type="radio" name="screen"><label for="s3">Store</label>
+      <input id="s4" type="radio" name="screen"><label for="s4">Build</label>
+      <input id="s5" type="radio" name="screen"><label for="s5">Tech</label>
+      <input id="s6" type="radio" name="screen"><label for="s6">Reels</label>
+      <input id="s7" type="radio" name="screen"><label for="s7">Home panel</label>
+      <input id="s8" type="radio" name="screen"><label for="s8">Royal</label>
+      <input id="s9" type="radio" name="screen"><label for="s9">Jamboree-38</label>
+      <input type="checkbox" id="native"><label for="native">Native size</label>
+      <figure id="p0"><figcaption>Separate ore balances, two aim controls, and the evolution requirement stay visible.</figcaption><img alt="Prep screen at 640 by 360, with the tower, incoming goblins, and a free spin." src="Preview/prep.png"></figure>
+      <figure id="p1"><figcaption>The prize sits between the tower and the cabinet. The next pull shows its price.</figcaption><img alt="Prize screen, with the prize card between the tower and the slot machine." src="Preview/prize.png"></figure>
+      <figure id="p2"><figcaption>The meter follows the final horde. The gold Super button appears when charged.</figcaption><img alt="Battle screen, with the horde meter and the Super button." src="Preview/battle.png"></figure>
+      <figure id="p3"><figcaption>Repair, Upgrade, and Trade Ore.</figcaption><img alt="Store screen, with repair, upgrade, and ore trade." src="Preview/store.png"></figure>
+      <figure id="p4"><figcaption>Build Shop and Armory.</figcaption><img alt="Build screen, with the shop and the armory." src="Preview/build.png"></figure>
+      <figure id="p5"><figcaption>Research, Evolve, and Skills.</figcaption><img alt="Tech screen, with research, evolve, and skills." src="Preview/tech.png"></figure>
+      <figure id="p6"><figcaption>Focus returns to the machine or its pending prize. No spin or purchase occurs.</figcaption><img alt="Reels screen, focused on the slot machine." src="Preview/reels.png"></figure>
+      <figure id="p7"><figcaption>Use this panel over the existing home artwork.</figcaption><img alt="Home panel, meant to sit over the title art." src="Preview/home-panel.png"></figure>
+      <figure id="p8"><figcaption>Recommended palette. The top bar shows a four-ore example.</figcaption><img alt="Royal palette sheet of buttons, icons, meters, and panels." src="Preview/royal.png"></figure>
+      <figure id="p9"><figcaption>The same components drawn with the 38 colors in the art bible.</figcaption><img alt="Jamboree 38-color palette sheet of the same interface pieces." src="Preview/jamboree-38.png"></figure>
+    </div>
+  </main>
+  <footer class="colophon">
+    <div class="wrap">
+      <nav class="foot-nav" aria-label="Site">
+        <a href="/">The wall</a>
+        <a href="/games">Games</a>
+        <a href="/playtest">Playtest</a>
+        <a href="/retro">Retro</a>
+        <a href="/dev">Dev</a>
+        <a href="/upcoming">Upcoming</a>
+        <a href="/about">About</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/contact">Contact</a>
+        <a href="https://xstreamio.com">XStreamIO</a>
+      </nav>
+      <p class="kofi"><a href="https://ko-fi.com/U2J42CD3E3" target="_blank" rel="noopener noreferrer"><img height="36" src="https://storage.ko-fi.com/cdn/kofi6.png?v=6" alt="Buy Me a Coffee at ko-fi.com"></a></p>
+      <p>bronxarcade.com</p>
+    </div>
+  </footer>
+  <script type="module" src="/js/ads.js"></script>
+</body>
+</html>

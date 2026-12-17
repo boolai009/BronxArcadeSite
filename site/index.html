@@ -3,39 +3,73 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bronx Arcade</title>
-  <meta name="description" content="Godot games in the browser, painted on the wall at bronxarcade.com.">
+  <title>Games in the browser · Bronx Arcade</title>
+  <meta name="description" content="Games painted loud and played right here. No install, no store. Search the wall and step in. Bronx Arcade is a wall of web games hosted on this site.">
   <meta name="theme-color" content="#120c0f">
   <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/spray-subset.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/hero.jpg" as="image" fetchpriority="high">
   <link rel="stylesheet" href="css/arcade.css">
-  <meta property="og:title" content="Bronx Arcade">
-  <meta property="og:description" content="Godot games in the browser, painted on the wall.">
+  <link rel="canonical" href="https://bronxarcade.com/">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5578888340989943" crossorigin="anonymous"></script>
+  <meta property="og:title" content="Games in the browser · Bronx Arcade">
+  <meta property="og:description" content="Games painted loud and played right here. No install, no store. Search the wall and step in. Bronx Arcade is a wall of web games hosted on this site.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bronxarcade.com/">
   <meta property="og:image" content="https://bronxarcade.com/assets/hero.jpg">
-  <link rel="canonical" href="https://bronxarcade.com/">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5578888340989943" crossorigin="anonymous"></script>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Games in the browser · Bronx Arcade">
+  <meta name="twitter:description" content="Games painted loud and played right here. No install, no store. Search the wall and step in. Bronx Arcade is a wall of web games hosted on this site.">
+  <meta name="twitter:image" content="https://bronxarcade.com/assets/hero.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Bronx Arcade",
+      "url": "https://bronxarcade.com",
+      "logo": "https://bronxarcade.com/assets/hero.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/mike-aponte-71901b7",
+        "https://github.com/boolai009",
+        "https://x.com/ProGrammer88140"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "headline": "Games in the browser · Bronx Arcade",
+      "url": "https://bronxarcade.com/",
+      "mainEntityOfPage": "https://bronxarcade.com/",
+      "description": "Games painted loud and played right here. No install, no store. Search the wall and step in. Bronx Arcade is a wall of web games hosted on this site."
+    }
+  ]
+}
+</script>
 </head>
 <body data-ads="auto">
-  <a class="skip" href="#search">Skip to search</a>
+  <a class="skip" href="#preview">Skip to the games</a>
   <header class="mast">
     <div class="wrap mast-inner">
       <nav class="mast-nav" aria-label="Site">
-        <a href="index.html" aria-current="page">The wall</a>
-        <a href="retro.html">Retro</a>
-        <a href="dev.html">Dev</a>
+        <a href="/" aria-current="page">The wall</a>
+        <a href="/games">Games</a>
+        <a href="/playtest">Playtest</a>
+        <a href="/retro">Retro</a>
+        <a href="/dev">Dev</a>
+        <a href="/upcoming">Upcoming</a>
       </nav>
-      <p class="eyebrow">Godot in the browser</p>
+      <p class="eyebrow">Web games</p>
       <h1 class="logo"><span>BRONX</span><span>ARCADE</span></h1>
-      <p class="lede">Games painted loud and played right here. No install, no store. Search the wall and step in.</p>
+      <p class="lede">Games painted loud and played right here. No install, no store. Three up front, and the rest of the wall one page away.</p>
       <ul class="stickers">
         <li>No install</li>
         <li>No account</li>
-        <li>Godot</li>
+        <li>Web games</li>
       </ul>
+      <p class="mast-feature"><a href="/upcoming/chrono-spire-jackpot-jamboree">Chrono-Spire: Jackpot Jamboree</a></p>
     </div>
   </header>
   <svg class="drips" viewBox="0 0 1200 56" preserveAspectRatio="none" aria-hidden="true">
@@ -49,28 +83,35 @@
   </svg>
   <main class="sheet">
     <div class="wrap">
-      <search class="finder" aria-label="Search games">
-        <label for="search">Search the wall</label>
-        <div class="finder-row">
-          <input id="search" type="search" placeholder="tower, action, arcade…" autocomplete="off" enterkeyhint="search" spellcheck="false" aria-describedby="search-hint">
-          <button type="button" id="clear" hidden>Clear</button>
+      <section class="lineup" id="preview" aria-labelledby="preview-title">
+        <h2 id="preview-title">On the wall</h2>
+        <div class="preview-grid">
+          <a class="card more-card" id="more" href="/games">
+            <div class="card-body">
+              <p class="tagline">The rest of the wall</p>
+              <h3>More</h3>
+              <p class="desc">Search every game.</p>
+              <span class="play">Games</span>
+            </div>
+          </a>
         </div>
-        <p id="search-hint" class="finder-hint"><kbd>/</kbd> jumps here. Matches titles, tags, and descriptions.</p>
-      </search>
-      <div class="tags" id="tags" role="toolbar" aria-label="Filter by tag"></div>
-      <section class="lineup" aria-labelledby="lineup-title">
-        <h2 id="lineup-title">The lineup</h2>
-        <p class="count" id="count" aria-live="polite">Loading the wall…</p>
-        <div class="grid" id="grid"></div>
-        <p class="empty" id="empty" hidden>Nothing on this wall matches. Clear the search or pick another tag.</p>
+      </section>
+      <section class="news-panel" aria-labelledby="news-title">
+        <h2 id="news-title">What's new</h2>
+        <ul class="news-list" id="news-list">
+          <li><a href="/upcoming/chrono-spire-jackpot-jamboree"><strong>Chrono-Spire: Jackpot Jamboree</strong><span>Notes, art, and the playtest.</span></a></li>
+          <li><a href="/play?game=grimmore"><strong>Grimmore</strong><span>Set the table. Speak the hour.</span></a></li>
+          <li><a href="/play?game=bronx-skydefender"><strong>Bronx Sky Defender</strong><span>Hold fire. Draft. Hold the line.</span></a></li>
+          <li><a href="/play?game=evomatch3"><strong>Evomatch3</strong><span>Match. Evolve. Paint the row.</span></a></li>
+        </ul>
       </section>
       <section class="blurb" aria-labelledby="blurb-title">
         <h2 id="blurb-title">Play it in the browser</h2>
-        <p>Bronx Arcade is a wall of Godot games hosted on this site. Search by name or tag, open a game, and play. There is no account. Game progress stays in your browser, on your device.</p>
+        <p>Bronx Arcade is a wall of web games hosted on this site. <a href="/games">Search by name or tag</a>, open a game, and play; There is no account; Game progress stays in your browser, on your device.</p>
       </section>
       <section class="blurb" aria-labelledby="paper-title">
         <h2 id="paper-title">Read it on the page</h2>
-        <p><a href="retro.html">Retro</a> keeps the older games. <a href="dev.html">Dev</a> is how the games get made. Each build has its own page: <a href="read/chrono-spire.html">Chrono-Spire</a>, <a href="read/turf-block-war.html">Turf / Block War</a>, <a href="read/tower-siege.html">Tower Siege</a>, <a href="read/last-train.html">Last Train</a>, <a href="read/bounce-ball.html">Bounce Ball</a>, <a href="read/match-3.html">Match-3</a>, <a href="read/evomatch3.html">Evomatch3</a>, <a href="read/bronx-skyshield.html">Bronx Skyshield</a>, <a href="read/bronx-skydefender.html">Bronx Sky Defender</a>, and <a href="read/grimmore.html">Grimmore</a>.</p>
+        <p><a href="/retro">Retro</a> keeps the older games; <a href="/dev">Dev</a> is how the games get made. Each build has its own page: <a href="/read/chrono-spire">Chrono-Spire</a>, <a href="/read/turf-block-war">Turf / Block War</a>, <a href="/read/tower-siege">Tower Siege</a>, <a href="/read/last-train">Last Train</a>, <a href="/read/bounce-ball">Bounce Ball</a>, <a href="/read/match-3">Match-3</a>, <a href="/read/evomatch3">Evomatch3</a>, <a href="/read/bronx-skyshield">Bronx Skyshield</a>, <a href="/read/bronx-skydefender">Bronx Sky Defender</a>, and <a href="/read/grimmore">Grimmore</a>.</p>
       </section>
       <aside class="ad-slot" data-ad-slot="home" hidden>
         <p class="ad-label">Advertisement</p>
@@ -81,14 +122,18 @@
   <footer class="colophon">
     <div class="wrap">
       <nav class="foot-nav" aria-label="Site">
-        <a href="index.html">The wall</a>
-        <a href="retro.html">Retro</a>
-        <a href="dev.html">Dev</a>
-        <a href="about.html">About</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="contact.html">Contact</a>
+        <a href="/">The wall</a>
+        <a href="/games">Games</a>
+        <a href="/playtest">Playtest</a>
+        <a href="/retro">Retro</a>
+        <a href="/dev">Dev</a>
+        <a href="/upcoming">Upcoming</a>
+        <a href="/about">About</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/contact">Contact</a>
         <a href="https://xstreamio.com">XStreamIO</a>
       </nav>
+      <p class="kofi"><a href="https://ko-fi.com/U2J42CD3E3" target="_blank" rel="noopener noreferrer"><img height="36" src="https://storage.ko-fi.com/cdn/kofi6.png?v=6" alt="Buy Me a Coffee at ko-fi.com"></a></p>
       <p>bronxarcade.com</p>
     </div>
   </footer>

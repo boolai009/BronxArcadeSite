@@ -92,6 +92,141 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+<style>
+#watch-ad-btn {
+	position: fixed;
+	z-index: 30;
+	top: 8px;
+	right: 8px;
+	margin: 0;
+	padding: 6px 10px;
+	font: 700 14px/1 Arial, sans-serif;
+	color: #1a1208;
+	background: #f2c14e;
+	border: 3px solid #111;
+	cursor: pointer;
+}
+#applixir-ad-container {
+	position: fixed;
+	inset: 0;
+	z-index: 40;
+	pointer-events: none;
+}
+#applixir-ad-container.showing { pointer-events: auto; }
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+	let container = document.getElementById("applixir-ad-container");
+	if (!container) {
+		container = document.createElement("div");
+		container.id = "applixir-ad-container";
+		document.body.append(container);
+	}
+	let button = document.getElementById("watch-ad-btn");
+	if (!button) {
+		button = document.createElement("button");
+		button.id = "watch-ad-btn";
+		button.type = "button";
+		button.textContent = "Watch ad";
+		document.body.append(button);
+	}
+	const done = new Set([
+		"complete",
+		"allAdsCompleted",
+		"manuallyEnded",
+		"consentDeclined",
+		"consentUnavailable",
+		"adSkippedNoReward",
+		"thankYouModalClosed",
+	]);
+	let sdk = null;
+	let watchdog = 0;
+
+	function resumeGame() {
+		window.clearTimeout(watchdog);
+		container.classList.remove("showing");
+		container.replaceChildren();
+		const canvas = document.getElementById("canvas");
+		if (canvas) canvas.focus();
+	}
+
+	function openHere() {
+		loadSdk().then(() => {
+			if (typeof initializeAndOpenPlayer !== "function") {
+				throw new Error("Applixir did not load");
+			}
+			container.classList.add("showing");
+			watchdog = window.setTimeout(() => {
+				if (!container.childElementCount) resumeGame();
+			}, 20000);
+			initializeAndOpenPlayer(options);
+		}).catch((error) => {
+			console.error("Ad error:", error);
+			resumeGame();
+		});
+	}
+
+	function loadSdk() {
+		if (typeof initializeAndOpenPlayer === "function") return Promise.resolve();
+		if (sdk) return sdk;
+		sdk = new Promise((resolve, reject) => {
+			const script = document.createElement("script");
+			script.src = "https://cdn.applixir.com/applixir.app.v6.1.0.js";
+			script.async = true;
+			script.onload = () => resolve();
+			script.onerror = () => {
+				sdk = null;
+				reject(new Error("Applixir did not load"));
+			};
+			document.head.append(script);
+		});
+		return sdk;
+	}
+
+	const options = {
+		// Sandbox key: test ads only. Replace it with your own key after activation.
+		apiKey: "5a4db0c5-0000-4000-8000-5a4db0c50001",
+		injectionElementId: "applixir-ad-container",
+		adStatusCallbackFn: (status) => {
+			const type = status && status.type;
+			if (type === "loaded" || type === "start") {
+				window.clearTimeout(watchdog);
+				container.classList.add("showing");
+				return;
+			}
+			if (type === "complete") {
+				// Grant the reward here.
+			}
+			if (done.has(type)) resumeGame();
+		},
+		adErrorCallbackFn: (error) => {
+			const detail = error && error.getError ? error.getError().data : error;
+			console.error("Ad error:", detail);
+			resumeGame();
+		},
+	};
+
+	button.addEventListener("click", () => {
+		if (window.parent && window.parent !== window) {
+			let acked = false;
+			const onAck = (event) => {
+				if (event.origin !== window.location.origin) return;
+				if (event.data && event.data.source === "bronxarcade" && event.data.type === "watch-ad-ack") {
+					acked = true;
+				}
+			};
+			window.addEventListener("message", onAck);
+			window.parent.postMessage({ source: "chrono-spire", type: "watch-ad" }, window.location.origin);
+			window.setTimeout(() => {
+				window.removeEventListener("message", onAck);
+				if (!acked) openHere();
+			}, 800);
+			return;
+		}
+		openHere();
+	});
+});
+</script>
 
 	</head>
 	<body>

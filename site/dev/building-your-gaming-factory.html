@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Building your gaming factory · Bronx Arcade</title>
-  <meta name="description" content="The solo studio pipeline. BLUEPRINT.md, six stages, and the file that starts a new game repo.">
+  <meta name="description" content="Before building a single game, you have to build the factory. Instead of manually setting up folders and configs for every project.">
   <meta name="theme-color" content="#120c0f">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -12,25 +12,76 @@
   <link rel="stylesheet" href="/css/arcade.css">
   <link rel="canonical" href="https://bronxarcade.com/dev/building-your-gaming-factory">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5578888340989943" crossorigin="anonymous"></script>
+  <meta property="og:title" content="Building your gaming factory · Bronx Arcade">
+  <meta property="og:description" content="Before building a single game, you have to build the factory. Instead of manually setting up folders and configs for every project.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://bronxarcade.com/dev/building-your-gaming-factory">
+  <meta property="og:image" content="https://bronxarcade.com/assets/og-1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Building your gaming factory · Bronx Arcade">
+  <meta name="twitter:description" content="Before building a single game, you have to build the factory. Instead of manually setting up folders and configs for every project.">
+  <meta name="twitter:image" content="https://bronxarcade.com/assets/og-1200x630.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Bronx Arcade",
+      "url": "https://bronxarcade.com",
+      "logo": "https://bronxarcade.com/assets/hero.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/mike-aponte-71901b7",
+        "https://github.com/boolai009",
+        "https://x.com/ProGrammer88140"
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Building your gaming factory · Bronx Arcade",
+      "description": "Before building a single game, you have to build the factory. Instead of manually setting up folders and configs for every project.",
+      "author": {
+        "@type": "Organization",
+        "name": "Bronx Arcade"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Bronx Arcade",
+        "url": "https://bronxarcade.com",
+        "logo": "https://bronxarcade.com/assets/hero.jpg"
+      },
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-09",
+      "mainEntityOfPage": "https://bronxarcade.com/dev/building-your-gaming-factory",
+      "url": "https://bronxarcade.com/dev/building-your-gaming-factory"
+    }
+  ]
+}
+</script>
 </head>
 <body class="doc" data-ads="auto" data-board="building-your-gaming-factory">
   <a class="skip" href="#content">Skip to content</a>
   <header class="play-bar">
     <nav class="bar-links" aria-label="Site">
-      <a class="back" href="/index.html">The wall</a>
-      <a class="back" href="/retro.html">Retro</a>
-      <a class="back" href="/dev.html">Dev</a>
+      <a class="back" href="/">The wall</a>
+      <a class="back" href="/games">Games</a>
+      <a class="back" href="/playtest">Playtest</a>
+      <a class="back" href="/retro">Retro</a>
+      <a class="back" href="/dev">Dev</a>
+      <a class="back" href="/upcoming">Upcoming</a>
     </nav>
     <p class="bar-note">Bronx Arcade</p>
   </header>
   <main class="doc-main" id="content">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">The wall</a></li><li><a href="/dev">Dev</a></li><li><span aria-current="page">Building your gaming factory</span></li></ol></nav>
     <article class="paper accent-pink wide article">
       <p class="eyebrow">Blueprint</p>
       <h1>Building your gaming factory</h1>
 
       <h2>Stage 1: Architecting the Studio Floor (BLUEPRINT.md &amp; Git)</h2>
-      <p>Before building a single game, you have to build the factory. Instead of manually setting up folders and configs for every project, I start by sitting down with an AI to co-design a master specification file called <code>BLUEPRINT.md</code>. Think of it as the Standard Operating Procedures (SOPs) for the entire studio.</p>
-      <p>Inside <code>BLUEPRINT.md</code>, I formalize three core foundations:</p>
+      <p>Before building a single game, you have to build the factory. Instead of manually setting up folders and configs for every project, I start by sitting down with an AI to co-design a master specification file called <code>BLUEPRINT.md</code>. Think of it as the Standard Operating Procedures (SOPs) for the entire studio. Inside <code>BLUEPRINT.md</code>, I formalize three core foundations:</p>
       <ul>
         <li>Standardized Studio Folder Anatomy: Every repository uses the exact same layout so both humans and AI agents always know where everything lives:
           <ul>
@@ -48,8 +99,7 @@
       </ul>
 
       <h2>Stage 2: The Creative Office — The Game Design &amp; Art Bible</h2>
-      <p>In a real game studio, engineers don't write engine code before the Creative Director locks down what the game actually is. Every repo starts in <code>docs/GDD.md</code> with a Game Design &amp; Art Bible.</p>
-      <p>Before opening Godot, I collaborate with AI to lock down three pillars:</p>
+      <p>In a real game studio, engineers don't write engine code before the Creative Director locks down what the game actually is. Every repo starts in <code>docs/GDD.md</code> with a Game Design &amp; Art Bible. Before opening Godot, I collaborate with AI to lock down three pillars:</p>
       <ol>
         <li>Core Gameplay Loop &amp; Controls: What does the player do in the first 10 seconds? What are the exact inputs, win/lose conditions, and scoring mechanics?</li>
         <li>Art Direction &amp; Visual Bible: What is the visual identity? I define a fixed color palette, pixel grid resolution (e.g., 16x16 or 32x32), contrast rules, and UI styling so the game fits Bronx Arcade's bold, high-contrast aesthetic.</li>
@@ -93,12 +143,11 @@
       </ul>
 
       <h2>The Factory in Action</h2>
-      <p>That is the complete solo studio pipeline: <code>BLUEPRINT.md</code> → Git Repo → Design &amp; Art Bible → Art Cleanup → Engineering Milestones → QA → Marketing &amp; Launch. It turns game development from an overwhelming mountain of unfinished ideas into a repeatable assembly line that fits into real life.</p>
-      <p>Want to play what comes off this assembly line? Head over to <a href="/index.html">The Wall</a> and launch a game right in your browser—or explore The Lab to read the Game Design Documents behind upcoming builds.</p>
+      <p>That is the complete solo studio pipeline: <code>BLUEPRINT.md</code> → Git Repo → Design &amp; Art Bible → Art Cleanup → Engineering Milestones → QA → Marketing &amp; Launch. It turns game development from an overwhelming mountain of unfinished ideas into a repeatable assembly line that fits into real life. Want to play what comes off this assembly line? Head over to <a href="/">The Wall</a> and launch a game right in your browser—or explore The Lab to read the Game Design Documents behind upcoming builds.</p>
 
       <h2>How to start</h2>
-      <p>The blueprint below is the file. Make an empty directory. Save it there as <a href="/dev/BLUEPRINT.md">BLUEPRINT.md</a>. Feed that file to a CLI coding agent and tell it to initialize a new game repository. That is the instruction on the first lines of the file.</p>
-      <p>The Golden Rule still holds. Never let an AI agent touch a dirty working tree. Always commit a clean milestone first, so a single <code>git reset --hard</code> restores everything if an agent hallucinates a bad scene refactor.</p>
+      <p>The blueprint below is the file. Make an empty directory. Save it there as <a href="/dev/BLUEPRINT.md">BLUEPRINT.md</a>. Feed that file to a CLI coding agent and tell it to initialize a new game repository. That is the instruction on the first lines of the file. The Golden Rule still holds.</p>
+      <p>Never let an AI agent touch a dirty working tree. Always commit a clean milestone first, so a single <code>git reset --hard</code> restores everything if an agent hallucinates a bad scene refactor.</p>
       <h2>BLUEPRINT.md</h2>
       <pre class="sop"># BLUEPRINT.md — Bronx Arcade Solo Game Studio SOP
 
@@ -178,19 +227,24 @@ Every AI agent operating inside this repository must obey these rules:
 - [ ] Deploy `exports/web/` to **Bronx Arcade** and feature the game on **The Wall**.
 - [ ] Publish the dedicated game page with controls, strategy tips, screenshots, and `docs/CHANGELOG.md`.
 - [ ] Generate and post launch announcements tailored to the game's core hook.</pre>
+      <aside class="related" aria-label="Related"><h2>Related</h2><ul><li><a href="/dev/building-and-planning-the-game-design-document">Building and planning the game design document</a></li><li><a href="/dev/working-with-the-factory">Working with the factory</a></li><li><a href="/dev">Dev</a></li></ul></aside>
     </article>
   </main>
   <footer class="colophon">
     <div class="wrap">
       <nav class="foot-nav" aria-label="Site">
-        <a href="/index.html">The wall</a>
-        <a href="/retro.html">Retro</a>
-        <a href="/dev.html">Dev</a>
-        <a href="/about.html">About</a>
-        <a href="/privacy.html">Privacy</a>
-        <a href="/contact.html">Contact</a>
+        <a href="/">The wall</a>
+        <a href="/games">Games</a>
+        <a href="/playtest">Playtest</a>
+        <a href="/retro">Retro</a>
+        <a href="/dev">Dev</a>
+        <a href="/upcoming">Upcoming</a>
+        <a href="/about">About</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/contact">Contact</a>
         <a href="https://xstreamio.com">XStreamIO</a>
       </nav>
+      <p class="kofi"><a href="https://ko-fi.com/U2J42CD3E3" target="_blank" rel="noopener noreferrer"><img height="36" src="https://storage.ko-fi.com/cdn/kofi6.png?v=6" alt="Buy Me a Coffee at ko-fi.com"></a></p>
       <p>bronxarcade.com</p>
     </div>
   </footer>

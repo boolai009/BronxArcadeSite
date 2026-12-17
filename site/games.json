@@ -1,5 +1,25 @@
 {
-  "about": "List every web game here. Put its index.html in games/<slug>/. status \"auto\" shows Play once that file exists, and Details until then. \"coming-soon\" stays on the wall but will not launch. \"hidden\" stays off the wall. \"playable\" always offers Play.",
+  "about": "List every web game here. Put its index.html in games/<slug>/. status \"auto\" shows Play once that file exists, and Details until then. \"coming-soon\" stays on the wall but will not launch, and it is listed on /upcoming. \"playtest\" stays off the wall and off Games, and it is listed on /playtest. Add \"dev\" as a list of {\"title\",\"href\"} pages under /dev/ for that build. \"hidden\" stays off the wall. \"playable\" always offers Play.",
+  "home": {
+    "preview": ["chrono-spire", "tower-siege", "last-train"],
+    "news": [
+      {
+        "title": "Grimmore",
+        "line": "Set the table. Speak the hour.",
+        "href": "/play?game=grimmore"
+      },
+      {
+        "title": "Bronx Sky Defender",
+        "line": "Hold fire. Draft. Hold the line.",
+        "href": "/play?game=bronx-skydefender"
+      },
+      {
+        "title": "Evomatch3",
+        "line": "Match. Evolve. Paint the row.",
+        "href": "/play?game=evomatch3"
+      }
+    ]
+  },
   "games": [
     {
       "slug": "chrono-spire",
@@ -84,6 +104,25 @@
         }
       ],
       "promo": "https://www.youtube.com/watch?v=f7JPm8gY7Mg"
+    },
+    {
+      "slug": "chrono-spire-jackpot-jamboree",
+      "title": "Chrono-Spire: Jackpot Jamboree",
+      "tagline": "One spire. Nine ages. Pull the lever.",
+      "description": "A slot-machine tower defense. One cartoon spire climbs nine ages while goblins siege a six-lane field. Playtest only: this build is not the finished game, and the rules, the art, and the playtest itself can still change.",
+      "tags": [
+        "tower defense",
+        "pixel",
+        "arcade"
+      ],
+      "engine": "Godot 4.7",
+      "players": "1",
+      "status": "playtest",
+      "notes": "/upcoming/chrono-spire-jackpot-jamboree",
+      "cover": "assets/covers/chrono-spire-jackpot-jamboree.jpg",
+      "accent": "#c6ff4a",
+      "controls": "Space pulls the Machine. A paid pull needs a second Space within one second. Enter takes. Backspace sells. W starts the wave. Click a gun to aim it. 1 and 2 toggle Crown and Core. Q or SUPER fires the Crown's charged shot. Click a vein three times to mine it. F changes game speed. P or Esc pauses.",
+      "eyebrow": "In the shop"
     },
     {
       "slug": "turf-block-war",

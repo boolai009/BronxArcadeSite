@@ -1,0 +1,232 @@
+[
+  {
+    "file": "Royal/sprites/machine/spr_machine_big.png",
+    "width": 136,
+    "height": 208,
+    "count": 3,
+    "frames": [
+      "chase 1",
+      "chase 2",
+      "chase 3"
+    ],
+    "sha256": "8DF5000D6539E55486E9087485B4E9B9492994FAD894799C5032E76A5A5BB574"
+  },
+  {
+    "file": "Royal/sprites/machine/spr_machine_big_eyes.png",
+    "width": 56,
+    "height": 32,
+    "count": 7,
+    "frames": [
+      "look",
+      "glance",
+      "blink",
+      "closed",
+      "smug",
+      "gasp",
+      "sweat"
+    ],
+    "sha256": "69FEA8C67E4E411150A390217B9782BBFCFE55C36FA8C595E401599748B44D53"
+  },
+  {
+    "file": "Royal/sprites/machine/spr_machine_big_lever.png",
+    "width": 24,
+    "height": 100,
+    "count": 3,
+    "frames": [
+      "up",
+      "half",
+      "down"
+    ],
+    "sha256": "3854447B81E1F0BC12CE1F85E64B2602D497547619ED70341CFB74A68309AB3F"
+  },
+  {
+    "file": "Royal/ui/reels/ui_reel_symbols.png",
+    "width": 24,
+    "height": 24,
+    "count": 8,
+    "frames": [
+      "armory",
+      "build",
+      "ore",
+      "tech",
+      "crown",
+      "wall",
+      "spire",
+      "hourglass"
+    ],
+    "sha256": "CEC8031953EE710854D3BE794E6FB5139965D6E7CC3363EA3FAAE3119687349A"
+  },
+  {
+    "file": "Royal/Optional/ui_reel_symbols_9.png",
+    "width": 24,
+    "height": 24,
+    "count": 9,
+    "frames": [
+      "armory",
+      "build",
+      "ore",
+      "tech",
+      "crown",
+      "wall",
+      "spire",
+      "hourglass",
+      "recruit"
+    ],
+    "sha256": "89FEBB114B246401B2D14A8BDAC9D3FA156C22A0FDD3E83FADC7B647411066D9"
+  },
+  {
+    "file": "Royal/ui/spr_ui_mini_spin.png",
+    "width": 108,
+    "height": 109,
+    "count": 3,
+    "frames": [
+      "idle",
+      "down",
+      "bulbs"
+    ],
+    "sha256": "8DF8A8B7BCFFA769D479D51D7E8C2A6E76FEC69B5290BCA569114BCCEABEBE99"
+  },
+  {
+    "file": "Jamboree-38/sprites/machine/spr_machine_big.png",
+    "width": 136,
+    "height": 208,
+    "count": 3,
+    "frames": [
+      "chase 1",
+      "chase 2",
+      "chase 3"
+    ],
+    "sha256": "20E01B71DCD800DF0D999C1B68010131A612B71DDA974627857F2CD5EEAAC07B"
+  },
+  {
+    "file": "Jamboree-38/sprites/machine/spr_machine_big_eyes.png",
+    "width": 56,
+    "height": 32,
+    "count": 7,
+    "frames": [
+      "look",
+      "glance",
+      "blink",
+      "closed",
+      "smug",
+      "gasp",
+      "sweat"
+    ],
+    "sha256": "BE2D3F10226A1E9B3F30E4EB5C1BB3974BD3CB26F9097D79EB3021B0586A2AFA"
+  },
+  {
+    "file": "Jamboree-38/sprites/machine/spr_machine_big_lever.png",
+    "width": 24,
+    "height": 100,
+    "count": 3,
+    "frames": [
+      "up",
+      "half",
+      "down"
+    ],
+    "sha256": "9A6A032128AEF67752269AFDD6C76D8DDD0DEFEB79C6E3E26BAA79AE5A6A7BA6"
+  },
+  {
+    "file": "Jamboree-38/ui/reels/ui_reel_symbols.png",
+    "width": 24,
+    "height": 24,
+    "count": 8,
+    "frames": [
+      "armory",
+      "build",
+      "ore",
+      "tech",
+      "crown",
+      "wall",
+      "spire",
+      "hourglass"
+    ],
+    "sha256": "CAC4A4F4805DBBA23683182502755A090620E704794E54A57C7AE65445D52698"
+  },
+  {
+    "file": "Jamboree-38/Optional/ui_reel_symbols_9.png",
+    "width": 24,
+    "height": 24,
+    "count": 9,
+    "frames": [
+      "armory",
+      "build",
+      "ore",
+      "tech",
+      "crown",
+      "wall",
+      "spire",
+      "hourglass",
+      "recruit"
+    ],
+    "sha256": "141C61A6CCB8712D2DECA9CD94F17C58AF43803CB2EEE89F5DFA557FC389D715"
+  },
+  {
+    "file": "Jamboree-38/ui/spr_ui_mini_spin.png",
+    "width": 108,
+    "height": 109,
+    "count": 3,
+    "frames": [
+      "idle",
+      "down",
+      "bulbs"
+    ],
+    "sha256": "4B7CC64CB6213780EFD343E44EC2C7E603FAA2DA6CD6AC49DEA79622E52D970F"
+  },
+  {
+    "file": "Extras/Seven.png",
+    "width": 24,
+    "height": 24,
+    "count": 1,
+    "frames": null,
+    "sha256": "6DFBD51E2411DDDF9A6BA5C3D02A4773A63EF377C6CAD621AF024DB406D14A34"
+  },
+  {
+    "file": "Assembled/Title-Main.png",
+    "width": 136,
+    "height": 208,
+    "count": 1,
+    "frames": null,
+    "sha256": "B135B1DC92F0B11851EF946335C4CD1F3E81F43A15937AED7AAF33A5B48B5327"
+  },
+  {
+    "file": "Assembled/Title-Mini.png",
+    "width": 216,
+    "height": 218,
+    "count": 1,
+    "frames": null,
+    "sha256": "C957A2F03C1843DB6F61D497713CE6D8D4F88C8C1C86E05FDD7F6CE6F32C5883"
+  },
+  {
+    "file": "Assembled/Ready-Main.png",
+    "width": 136,
+    "height": 208,
+    "count": 1,
+    "frames": null,
+    "sha256": "213A9CFE089CF5C4B59420ADE7AB45E7325DDEBDF93CB03AEE0B1E35CE428A8D"
+  },
+  {
+    "file": "Assembled/Ready-Mini.png",
+    "width": 216,
+    "height": 218,
+    "count": 1,
+    "frames": null,
+    "sha256": "C5420E33E6FE30A697D8D46375DCFABDA3CCA866EF6E060524916D47AD7BA48A"
+  },
+  {
+    "file": "Assembled/Jackpot-Main.png",
+    "width": 136,
+    "height": 208,
+    "count": 1,
+    "frames": null,
+    "sha256": "D4009211CA08769BFFDA85B80F9F5DD54F598D5B416FE04EFA505B859DA23E0A"
+  },
+  {
+    "file": "Assembled/Jackpot-Mini.png",
+    "width": 216,
+    "height": 218,
+    "count": 1,
+    "frames": null,
+    "sha256": "C6FCC173B2E9D8EC8D103E38AEF5F53D2D007AF39FF65C4C6758FD45F5824CCC"
+  }
+]

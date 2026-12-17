@@ -1,3 +1,6 @@
+import "./visits.js";
+import "./share.js";
+
 const CLIENT_PATTERN = /^ca-pub-\d{10,20}$/;
 const SLOT_PATTERN = /^\d{6,12}$/;
 

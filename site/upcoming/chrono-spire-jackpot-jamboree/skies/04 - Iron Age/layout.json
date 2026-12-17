@@ -1,0 +1,21 @@
+{
+  "id": "iron_age",
+  "name": "Iron Age",
+  "title": "Frostgate Dawn",
+  "sprite": "spr_backdrop_iron_age.png",
+  "width": 640,
+  "height": 360,
+  "frames": 1,
+  "pivot": "bottom_center",
+  "origin": [
+    0,
+    0
+  ],
+  "hudHeight": 62,
+  "groundOffset": [
+    -32,
+    94
+  ],
+  "preview": "iron-age-sky-preview.png",
+  "approvedReference": "iron_dawn.png"
+}

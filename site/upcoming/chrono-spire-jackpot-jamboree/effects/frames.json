@@ -1,0 +1,635 @@
+{
+  "title": "Tower Effects",
+  "order": "Horizontal strips, left to right. Zero-based frame numbers. Anchors in frame pixels.",
+  "timing": "Preview cycles span four seconds. Structure states use the game layout. Motion rates are frames per second.",
+  "items": [
+    {
+      "id": "spr_weapon_industrial_gatling",
+      "name": "Gatling",
+      "type": "Towers",
+      "files": [
+        {
+          "name": "Standard/spr_weapon_industrial_gatling.png",
+          "w": 14,
+          "h": 14,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            7,
+            14
+          ],
+          "unique": 1
+        },
+        {
+          "name": "Motion/industrial_gatling/deluxe.png",
+          "w": 40,
+          "h": 40,
+          "n": 12,
+          "rate": 18,
+          "anchor": [
+            20,
+            38
+          ],
+          "unique": 11
+        },
+        {
+          "name": "Motion/industrial_gatling/trail.png",
+          "w": 96,
+          "h": 32,
+          "n": 12,
+          "rate": 30,
+          "anchor": [
+            48,
+            16
+          ],
+          "unique": 12
+        },
+        {
+          "name": "Motion/industrial_gatling/impact.png",
+          "w": 64,
+          "h": 64,
+          "n": 16,
+          "rate": 30,
+          "anchor": [
+            32,
+            32
+          ],
+          "unique": 16
+        }
+      ]
+    },
+    {
+      "id": "spr_weapon_info_fiber_laser",
+      "name": "Fiber Laser",
+      "type": "Towers",
+      "files": [
+        {
+          "name": "Standard/spr_weapon_info_fiber_laser.png",
+          "w": 14,
+          "h": 14,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            7,
+            14
+          ],
+          "unique": 1
+        },
+        {
+          "name": "Motion/info_fiber_laser/deluxe.png",
+          "w": 40,
+          "h": 40,
+          "n": 12,
+          "rate": 18,
+          "anchor": [
+            20,
+            38
+          ],
+          "unique": 11
+        },
+        {
+          "name": "Motion/info_fiber_laser/trail.png",
+          "w": 96,
+          "h": 32,
+          "n": 12,
+          "rate": 30,
+          "anchor": [
+            48,
+            16
+          ],
+          "unique": 12
+        },
+        {
+          "name": "Motion/info_fiber_laser/impact.png",
+          "w": 64,
+          "h": 64,
+          "n": 16,
+          "rate": 30,
+          "anchor": [
+            32,
+            32
+          ],
+          "unique": 16
+        }
+      ]
+    },
+    {
+      "id": "spr_weapon_ai_auto_railgun",
+      "name": "Auto Railgun",
+      "type": "Towers",
+      "files": [
+        {
+          "name": "Standard/spr_weapon_ai_auto_railgun.png",
+          "w": 14,
+          "h": 14,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            7,
+            14
+          ],
+          "unique": 1
+        },
+        {
+          "name": "Motion/ai_auto_railgun/deluxe.png",
+          "w": 40,
+          "h": 40,
+          "n": 12,
+          "rate": 18,
+          "anchor": [
+            20,
+            38
+          ],
+          "unique": 12
+        },
+        {
+          "name": "Motion/ai_auto_railgun/trail.png",
+          "w": 96,
+          "h": 32,
+          "n": 12,
+          "rate": 30,
+          "anchor": [
+            48,
+            16
+          ],
+          "unique": 12
+        },
+        {
+          "name": "Motion/ai_auto_railgun/impact.png",
+          "w": 64,
+          "h": 64,
+          "n": 16,
+          "rate": 30,
+          "anchor": [
+            32,
+            32
+          ],
+          "unique": 16
+        }
+      ]
+    },
+    {
+      "id": "spr_weapon_scifi_orbital_beam",
+      "name": "Orbital Beam",
+      "type": "Towers",
+      "files": [
+        {
+          "name": "Standard/spr_weapon_scifi_orbital_beam.png",
+          "w": 14,
+          "h": 14,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            7,
+            14
+          ],
+          "unique": 1
+        },
+        {
+          "name": "Motion/scifi_orbital_beam/deluxe.png",
+          "w": 40,
+          "h": 40,
+          "n": 12,
+          "rate": 18,
+          "anchor": [
+            20,
+            38
+          ],
+          "unique": 12
+        },
+        {
+          "name": "Motion/scifi_orbital_beam/trail.png",
+          "w": 96,
+          "h": 32,
+          "n": 12,
+          "rate": 30,
+          "anchor": [
+            48,
+            16
+          ],
+          "unique": 12
+        },
+        {
+          "name": "Motion/scifi_orbital_beam/impact.png",
+          "w": 64,
+          "h": 64,
+          "n": 16,
+          "rate": 30,
+          "anchor": [
+            32,
+            32
+          ],
+          "unique": 16
+        }
+      ]
+    },
+    {
+      "id": "spr_weapon_scifi_frost_ray",
+      "name": "Frost Ray",
+      "type": "Towers",
+      "files": [
+        {
+          "name": "Standard/spr_weapon_scifi_frost_ray.png",
+          "w": 14,
+          "h": 14,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            7,
+            14
+          ],
+          "unique": 1
+        },
+        {
+          "name": "Motion/scifi_frost_ray/deluxe.png",
+          "w": 40,
+          "h": 40,
+          "n": 12,
+          "rate": 18,
+          "anchor": [
+            20,
+            38
+          ],
+          "unique": 11
+        },
+        {
+          "name": "Motion/scifi_frost_ray/trail.png",
+          "w": 96,
+          "h": 32,
+          "n": 12,
+          "rate": 30,
+          "anchor": [
+            48,
+            16
+          ],
+          "unique": 12
+        },
+        {
+          "name": "Motion/scifi_frost_ray/impact.png",
+          "w": 64,
+          "h": 64,
+          "n": 16,
+          "rate": 30,
+          "anchor": [
+            32,
+            32
+          ],
+          "unique": 16
+        }
+      ]
+    },
+    {
+      "id": "spr_weapon_scifi_arc_plasma",
+      "name": "Arc Plasma",
+      "type": "Towers",
+      "files": [
+        {
+          "name": "Standard/spr_weapon_scifi_arc_plasma.png",
+          "w": 14,
+          "h": 14,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            7,
+            14
+          ],
+          "unique": 1
+        },
+        {
+          "name": "Motion/scifi_arc_plasma/deluxe.png",
+          "w": 40,
+          "h": 40,
+          "n": 12,
+          "rate": 18,
+          "anchor": [
+            20,
+            38
+          ],
+          "unique": 11
+        },
+        {
+          "name": "Motion/scifi_arc_plasma/trail.png",
+          "w": 96,
+          "h": 32,
+          "n": 12,
+          "rate": 30,
+          "anchor": [
+            48,
+            16
+          ],
+          "unique": 12
+        },
+        {
+          "name": "Motion/scifi_arc_plasma/impact.png",
+          "w": 64,
+          "h": 64,
+          "n": 16,
+          "rate": 30,
+          "anchor": [
+            32,
+            32
+          ],
+          "unique": 16
+        }
+      ]
+    },
+    {
+      "id": "spr_weapon_info_drone_hangar",
+      "name": "Drone Hangar",
+      "type": "Towers",
+      "files": [
+        {
+          "name": "Standard/spr_weapon_info_drone_hangar.png",
+          "w": 14,
+          "h": 14,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            7,
+            14
+          ],
+          "unique": 1
+        },
+        {
+          "name": "Motion/info_drone_hangar/deluxe.png",
+          "w": 40,
+          "h": 40,
+          "n": 12,
+          "rate": 18,
+          "anchor": [
+            20,
+            38
+          ],
+          "unique": 10
+        },
+        {
+          "name": "Motion/info_drone_hangar/trail.png",
+          "w": 96,
+          "h": 32,
+          "n": 12,
+          "rate": 30,
+          "anchor": [
+            48,
+            16
+          ],
+          "unique": 12
+        },
+        {
+          "name": "Motion/info_drone_hangar/impact.png",
+          "w": 64,
+          "h": 64,
+          "n": 16,
+          "rate": 30,
+          "anchor": [
+            32,
+            32
+          ],
+          "unique": 16
+        }
+      ]
+    },
+    {
+      "id": "spr_weapon_info_flak_turret",
+      "name": "Flak Turret",
+      "type": "Towers",
+      "files": [
+        {
+          "name": "Standard/spr_weapon_info_flak_turret.png",
+          "w": 14,
+          "h": 14,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            7,
+            14
+          ],
+          "unique": 1
+        },
+        {
+          "name": "Motion/info_flak_turret/deluxe.png",
+          "w": 40,
+          "h": 40,
+          "n": 12,
+          "rate": 18,
+          "anchor": [
+            20,
+            38
+          ],
+          "unique": 12
+        },
+        {
+          "name": "Motion/info_flak_turret/trail.png",
+          "w": 96,
+          "h": 32,
+          "n": 12,
+          "rate": 30,
+          "anchor": [
+            48,
+            16
+          ],
+          "unique": 12
+        },
+        {
+          "name": "Motion/info_flak_turret/impact.png",
+          "w": 64,
+          "h": 64,
+          "n": 16,
+          "rate": 30,
+          "anchor": [
+            32,
+            32
+          ],
+          "unique": 16
+        }
+      ]
+    },
+    {
+      "id": "spr_weapon_ai_neural_emp",
+      "name": "Neural EMP",
+      "type": "Towers",
+      "files": [
+        {
+          "name": "Standard/spr_weapon_ai_neural_emp.png",
+          "w": 14,
+          "h": 14,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            7,
+            14
+          ],
+          "unique": 1
+        },
+        {
+          "name": "Motion/ai_neural_emp/deluxe.png",
+          "w": 40,
+          "h": 40,
+          "n": 12,
+          "rate": 18,
+          "anchor": [
+            20,
+            38
+          ],
+          "unique": 12
+        },
+        {
+          "name": "Motion/ai_neural_emp/trail.png",
+          "w": 96,
+          "h": 32,
+          "n": 12,
+          "rate": 30,
+          "anchor": [
+            48,
+            16
+          ],
+          "unique": 12
+        },
+        {
+          "name": "Motion/ai_neural_emp/impact.png",
+          "w": 64,
+          "h": 64,
+          "n": 16,
+          "rate": 30,
+          "anchor": [
+            32,
+            32
+          ],
+          "unique": 16
+        }
+      ]
+    },
+    {
+      "id": "spr_proj_bullet",
+      "name": "Bullet",
+      "type": "Projectiles",
+      "files": [
+        {
+          "name": "Standard/spr_proj_bullet.png",
+          "w": 6,
+          "h": 4,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            3,
+            4
+          ],
+          "unique": 1
+        }
+      ]
+    },
+    {
+      "id": "spr_proj_goblin_laser",
+      "name": "Goblin Laser",
+      "type": "Projectiles",
+      "files": [
+        {
+          "name": "Standard/spr_proj_goblin_laser.png",
+          "w": 16,
+          "h": 4,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            8,
+            4
+          ],
+          "unique": 1
+        }
+      ]
+    },
+    {
+      "id": "spr_proj_rail_slug",
+      "name": "Rail Slug",
+      "type": "Projectiles",
+      "files": [
+        {
+          "name": "Standard/spr_proj_rail_slug.png",
+          "w": 12,
+          "h": 4,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            6,
+            4
+          ],
+          "unique": 1
+        }
+      ]
+    },
+    {
+      "id": "spr_proj_drone_shot",
+      "name": "Drone Shot",
+      "type": "Projectiles",
+      "files": [
+        {
+          "name": "Standard/spr_proj_drone_shot.png",
+          "w": 8,
+          "h": 4,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            4,
+            4
+          ],
+          "unique": 1
+        }
+      ]
+    },
+    {
+      "id": "spr_proj_flak_shell",
+      "name": "Flak Shell",
+      "type": "Projectiles",
+      "files": [
+        {
+          "name": "Standard/spr_proj_flak_shell.png",
+          "w": 8,
+          "h": 5,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            4,
+            5
+          ],
+          "unique": 1
+        }
+      ]
+    },
+    {
+      "id": "spr_proj_overmind_bolt",
+      "name": "Overmind Bolt",
+      "type": "Projectiles",
+      "files": [
+        {
+          "name": "Standard/spr_proj_overmind_bolt.png",
+          "w": 12,
+          "h": 8,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            6,
+            8
+          ],
+          "unique": 1
+        }
+      ]
+    },
+    {
+      "id": "spr_proj_reflected",
+      "name": "Reflected",
+      "type": "Projectiles",
+      "files": [
+        {
+          "name": "Standard/spr_proj_reflected.png",
+          "w": 10,
+          "h": 10,
+          "n": 1,
+          "rate": 0,
+          "anchor": [
+            5,
+            10
+          ],
+          "unique": 1
+        }
+      ]
+    }
+  ]
+}

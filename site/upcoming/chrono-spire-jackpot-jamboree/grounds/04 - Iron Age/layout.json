@@ -1,0 +1,39 @@
+{
+  "id": "iron_age",
+  "name": "Iron Age",
+  "title": "Frost Road",
+  "sprite": "spr_ground_iron_age.png",
+  "width": 704,
+  "height": 266,
+  "frames": 1,
+  "pivot": "bottom_left",
+  "origin": [
+    -32,
+    94
+  ],
+  "viewport": [
+    640,
+    360
+  ],
+  "laneEdges": [
+    165,
+    193,
+    221,
+    249,
+    277,
+    305,
+    333
+  ],
+  "spriteEdges": [
+    71,
+    99,
+    127,
+    155,
+    183,
+    211,
+    239
+  ],
+  "hazeBase": "#4d5359",
+  "grass": null,
+  "preview": "iron-age-preview.png"
+}

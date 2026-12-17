@@ -1,0 +1,39 @@
+{
+  "id": "industrial",
+  "name": "Industrial Age",
+  "title": "Gearworks",
+  "sprite": "spr_ground_industrial.png",
+  "width": 704,
+  "height": 266,
+  "frames": 1,
+  "pivot": "bottom_left",
+  "origin": [
+    -32,
+    94
+  ],
+  "viewport": [
+    640,
+    360
+  ],
+  "laneEdges": [
+    165,
+    193,
+    221,
+    249,
+    277,
+    305,
+    333
+  ],
+  "spriteEdges": [
+    71,
+    99,
+    127,
+    155,
+    183,
+    211,
+    239
+  ],
+  "hazeBase": "#4a4a4a",
+  "grass": null,
+  "preview": "industrial-preview.png"
+}
