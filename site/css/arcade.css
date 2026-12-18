@@ -383,7 +383,6 @@ kbd {
 
 @media (min-width: 1040px) {
   .preview-grid { grid-template-columns: repeat(4, 1fr); }
-  .playtest-grid { grid-template-columns: repeat(auto-fit, minmax(17.5rem, 1fr)); }
 }
 
 .playtest-home { margin: 0 0 0.35rem; }
