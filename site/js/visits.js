@@ -74,12 +74,17 @@ async function addCounts(path, page, site) {
   return response.json();
 }
 
+function automatedBrowser() {
+  const ua = navigator.userAgent || "";
+  return navigator.webdriver === true || /bot|crawler|spider|slurp|facebookexternalhit|semrush|ahrefs|headless|curl|wget/i.test(ua);
+}
+
 async function start() {
   const path = currentPath();
   const home = path === "/";
   const seen = remembered();
-  const countPage = !seen[path];
-  const countSite = !seen[SITE_KEY];
+  const countPage = !automatedBrowser() && !seen[path];
+  const countSite = !automatedBrowser() && !seen[SITE_KEY];
   try {
     const counts = countPage || countSite
       ? await addCounts(path, countPage, countSite)

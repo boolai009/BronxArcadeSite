@@ -126,6 +126,16 @@ async function bumpVisit(env, path) {
   ).bind(path).run();
 }
 
+// The house connection and known crawlers still load the page. They do not
+// move the counter. The client cannot see its own public address.
+function quietVisitor(request, env) {
+  const quiet = String(env.QUIET_IPS || "").split(",").map((item) => item.trim()).filter(Boolean);
+  const ip = request.headers.get("CF-Connecting-IP") || "";
+  if (ip && quiet.includes(ip)) return true;
+  const ua = request.headers.get("User-Agent") || "";
+  return /bot|crawler|spider|slurp|facebookexternalhit|semrush|ahrefs|petalbot|bytespider|headless|curl\/|wget|python-requests/i.test(ua);
+}
+
 async function handleVisits(request, env, url) {
   if (!env.FEEDBACK) return json({ error: "The counter is quiet." }, 503);
   if (request.method === "GET") {
@@ -143,8 +153,10 @@ async function handleVisits(request, env, url) {
   }
   const path = visitPath(body && body.path);
   if (!path) return json({ error: "That page has no counter." }, 400);
-  if (body.page === true) await bumpVisit(env, path);
-  if (body.site === true) await bumpVisit(env, "__site__");
+  if (!quietVisitor(request, env)) {
+    if (body.page === true) await bumpVisit(env, path);
+    if (body.site === true) await bumpVisit(env, "__site__");
+  }
   return json(await visitCounts(env, path), 200);
 }
 
@@ -200,6 +212,14 @@ async function handleFeedback(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.hostname === "www.bronxarcade.com") {
+      url.hostname = "bronxarcade.com";
+      return Response.redirect(url, 301);
+    }
+    // The demo lives at /iron-requiem/. There is no build under /games/.
+    if (url.pathname === "/games/iron-requiem" || url.pathname === "/games/iron-requiem/" || url.pathname === "/games/iron-requiem/index.html") {
+      return Response.redirect(new URL("/iron-requiem/", url), 301);
+    }
     // Search Console fetches this exact name. auto-trailing-slash would
     // 307 /file.html to /file, and that redirect fails the check.
     if (url.pathname === "/googlef574d6c23ac2dbc9.html" && (request.method === "GET" || request.method === "HEAD")) {

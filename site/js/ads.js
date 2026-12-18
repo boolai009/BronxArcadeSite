@@ -37,7 +37,7 @@ function clientFrom(config) {
 export async function mountAds(root = document) {
   let config;
   try {
-    const response = await fetch("adsense.json");
+    const response = await fetch("/adsense.json");
     if (!response.ok) return;
     config = await response.json();
   } catch {
