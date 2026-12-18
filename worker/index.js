@@ -200,6 +200,21 @@ async function handleFeedback(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // Search Console fetches this exact name. auto-trailing-slash would
+    // 307 /file.html to /file, and that redirect fails the check.
+    if (url.pathname === "/googlef574d6c23ac2dbc9.html" && (request.method === "GET" || request.method === "HEAD")) {
+      return new Response(
+        request.method === "HEAD" ? null : "google-site-verification: googlef574d6c23ac2dbc9.html",
+        {
+          status: 200,
+          headers: {
+            "Content-Type": "text/html; charset=utf-8",
+            "Cache-Control": "no-cache",
+            "X-Content-Type-Options": "nosniff",
+          },
+        },
+      );
+    }
     // A folder index.html is served at /name/. The bare path 404s.
     if (url.pathname === "/iron-requiem" || url.pathname === "/spill-the-tea") {
       return Response.redirect(new URL(`${url.pathname}/`, url), 307);
