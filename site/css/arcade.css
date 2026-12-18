@@ -355,6 +355,7 @@ kbd {
 }
 
 .lineup h2,
+.playtest-home h2,
 .blurb h2 {
   margin: 1.2rem 0 0.2rem;
   font-size: clamp(2rem, 5vw, 3rem);
@@ -382,6 +383,52 @@ kbd {
 
 @media (min-width: 1040px) {
   .preview-grid { grid-template-columns: repeat(4, 1fr); }
+  .playtest-grid { grid-template-columns: repeat(auto-fit, minmax(17.5rem, 1fr)); }
+}
+
+.playtest-home { margin: 0 0 0.35rem; }
+
+.playtest-home[hidden] { display: none; }
+
+.playtest-home-note {
+  margin: 0.15rem 0.35rem 0;
+  max-width: 42rem;
+  color: var(--cream);
+  font-weight: 800;
+}
+
+.playtest-home-more {
+  margin: 0 0.35rem 0.2rem;
+  font-weight: 800;
+}
+
+.playtest-home-more a { color: var(--lime); }
+
+.playtest-card .card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 0.85rem;
+  align-items: center;
+  margin-top: auto;
+}
+
+.playtest-card .card-actions .play { margin-top: 0; }
+
+.playtest-card .notes-link {
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.playtest-card .notes-link:hover { color: var(--pink); }
+
+.playtest-card .notes-link:focus-visible {
+  outline: 3px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+.stamp.playtest {
+  color: #120c0f;
+  background: var(--lime);
 }
 
 .more-card {
