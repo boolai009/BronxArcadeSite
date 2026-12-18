@@ -811,11 +811,14 @@ a.play {
   box-shadow: 6px 6px 0 #111;
 }
 
-.promo-frame iframe {
+.promo-frame iframe,
+.promo-frame video {
   width: 100%;
   height: 100%;
   border: 0;
   display: block;
+  background: #000;
+  object-fit: contain;
 }
 
 .paper .play { margin-top: 0.35rem; }

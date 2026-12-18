@@ -4,6 +4,11 @@
     "preview": ["chrono-spire", "tower-siege", "last-train"],
     "news": [
       {
+        "title": "SPILL THE TEA!",
+        "line": "Notes, art, and the playtest.",
+        "href": "/upcoming/spill-the-tea"
+      },
+      {
         "title": "IRON REQUIEM",
         "line": "Concept art is up. The demo is not.",
         "href": "/iron-requiem"
@@ -613,6 +618,26 @@
       "notes": "/upcoming/iron-requiem",
       "line": "Concept art is up. The demo is not.",
       "controls": "The demo is not up. The planned keyboard and controller layout is on the game page."
+    },
+    {
+      "slug": "spill-the-tea",
+      "title": "SPILL THE TEA!",
+      "tagline": "Match the props. Uncover the receipts. Watch the drama unfold.",
+      "description": "A portrait match-3 told as a comic. Playtest only: this build is ready to try, and it is not the finished game. The rules, the art, the story, and the playtest itself can still change.",
+      "tags": [
+        "match-3",
+        "comic",
+        "puzzle"
+      ],
+      "engine": "Godot 4.7",
+      "players": "1",
+      "status": "playtest",
+      "cover": "assets/covers/spill-the-tea.jpg",
+      "accent": "#ff3d8a",
+      "aspect": "9:16",
+      "notes": "/upcoming/spill-the-tea",
+      "line": "Match the props. The playtest is up.",
+      "controls": "Tap or drag a tile onto a neighbor. Arrows move the cursor. Shift and an arrow swaps. Enter or Space uses the outlined button or the tile under the cursor. Tab and Shift+Tab move between buttons."
     }
   ]
 }

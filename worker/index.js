@@ -200,9 +200,9 @@ async function handleFeedback(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    // iron-requiem/index.html is served at /iron-requiem/. The bare path 404s.
-    if (url.pathname === "/iron-requiem") {
-      return Response.redirect(new URL("/iron-requiem/", url), 307);
+    // A folder index.html is served at /name/. The bare path 404s.
+    if (url.pathname === "/iron-requiem" || url.pathname === "/spill-the-tea") {
+      return Response.redirect(new URL(`${url.pathname}/`, url), 307);
     }
     if (url.pathname === "/api/bdg-token") {
       return handleBdgToken(request, env);

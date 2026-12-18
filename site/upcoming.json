@@ -1,0 +1,16 @@
+{
+  "games": [
+    {
+      "slug": "spill-the-tea",
+      "title": "SPILL THE TEA!",
+      "line": "Match the props. The playtest is up.",
+      "accent": "#ff3d8a"
+    },
+    {
+      "slug": "chrono-spire-jackpot-jamboree",
+      "title": "Chrono-Spire: Jackpot Jamboree",
+      "line": "Not on the wall yet. The short is Come at Me, Father-in-Law.",
+      "accent": "#c6ff4a"
+    }
+  ]
+}
