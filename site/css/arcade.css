@@ -618,7 +618,15 @@ a.play {
   color: #f0d9c8;
 }
 
-.kofi { margin: 0.85rem 0 0.15rem; }
+.kofi {
+  position: fixed;
+  left: 0.75rem;
+  bottom: 4.4rem;
+  z-index: 20;
+  margin: 0;
+}
+
+.kofi a { display: inline-block; }
 
 .kofi img {
   display: block;
