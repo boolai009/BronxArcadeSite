@@ -129,6 +129,7 @@
       "players": "1",
       "status": "playtest",
       "label": "demo",
+      "wall": true,
       "notes": "/upcoming/chrono-spire-jackpot-jamboree",
       "cover": "assets/covers/chrono-spire-jackpot-jamboree.jpg",
       "accent": "#c6ff4a",

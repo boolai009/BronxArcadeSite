@@ -161,7 +161,8 @@ async function main() {
   const cards = picked.map((game, index) => card({ ...game, playable: isPlayable(game, ready[index]) }));
   for (const node of cards) moreCard.before(node);
 
-  const open = list.filter((game) => game.status === "playtest" && game.wall !== true);
+  const previewSlugs = new Set(slugs);
+  const open = list.filter((game) => game.status === "playtest" && !(game.wall === true && previewSlugs.has(game.slug)));
   if (open.length && playtests && playtestList) {
     playtestList.replaceChildren(...open.map(playtestCard));
     playtests.hidden = false;
