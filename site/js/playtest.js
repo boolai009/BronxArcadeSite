@@ -61,6 +61,15 @@ function card(game) {
     line.textContent = game.tagline;
     body.append(line);
   }
+  if (game.slug === "spill-the-tea") {
+    const phone = document.createElement("span");
+    phone.className = "retro-line";
+    const link = document.createElement("a");
+    link.href = "https://play.google.com/apps/internaltest/4700299871362071715";
+    link.textContent = "this link";
+    phone.append("Want to play on your phone? Go to ", link, ".");
+    body.append(phone);
+  }
 
   const actions = document.createElement("span");
   actions.className = "playtest-actions";

@@ -338,6 +338,18 @@ function mountPlaytestDisclaimer(game) {
     );
   }
   stage.before(note);
+  mountPhonePlaytest(game);
+}
+
+function mountPhonePlaytest(game) {
+  if (game.slug !== "spill-the-tea") return;
+  const note = document.createElement("p");
+  note.className = "playtest-disclaimer";
+  const link = document.createElement("a");
+  link.href = "https://play.google.com/apps/internaltest/4700299871362071715";
+  link.textContent = "this link";
+  note.append("Want to play on your phone? Go to ", link, ".");
+  document.querySelector(".playtest-disclaimer").after(note);
 }
 
 function mountNote(game) {
