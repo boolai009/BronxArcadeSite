@@ -67,7 +67,7 @@ function card(game) {
   const play = document.createElement("a");
   play.className = "play";
   play.href = `/play?game=${encodeURIComponent(game.slug)}`;
-  play.textContent = "Playtest";
+  play.textContent = game.label === "demo" ? "DEMO" : "Playtest";
   actions.append(play);
   const notes = notesHref(game);
   if (notes) {

@@ -52,9 +52,10 @@ function card(game) {
     img.height = 832;
     media.append(img);
   }
+  const playtest = game.status === "playtest";
   const stamp = document.createElement("span");
-  stamp.className = game.playable ? "stamp live" : "stamp";
-  stamp.textContent = game.playable ? "LIVE" : "SOON";
+  stamp.className = playtest ? "stamp playtest" : game.playable ? "stamp live" : "stamp";
+  stamp.textContent = playtest ? "PLAYTEST" : game.playable ? "LIVE" : "SOON";
   media.append(stamp);
 
   const body = document.createElement("div");
@@ -70,8 +71,8 @@ function card(game) {
   tagline.className = "tagline";
   tagline.textContent = game.tagline ?? "";
   const action = document.createElement("span");
-  action.className = game.playable ? "play" : "play soon";
-  action.textContent = game.playable ? "Play" : "Details";
+  action.className = playtest || game.playable ? "play" : "play soon";
+  action.textContent = playtest ? "Playtest" : game.playable ? "Play" : "Details";
   body.append(heading, tagline, action);
   article.append(media, body);
   return article;
@@ -94,9 +95,10 @@ function playtestCard(game) {
     img.height = 832;
     media.append(img);
   }
+  const demo = game.label === "demo";
   const stamp = document.createElement("span");
   stamp.className = "stamp playtest";
-  stamp.textContent = "PLAYTEST";
+  stamp.textContent = demo ? "DEMO" : "PLAYTEST";
   media.append(stamp);
 
   const body = document.createElement("div");
@@ -111,7 +113,7 @@ function playtestCard(game) {
   const play = document.createElement("a");
   play.className = "play";
   play.href = `/play?game=${encodeURIComponent(game.slug)}`;
-  play.textContent = "Playtest";
+  play.textContent = demo ? "DEMO" : "Playtest";
   actions.append(play);
   const notes = notesHref(game);
   if (notes) {
@@ -151,7 +153,7 @@ async function main() {
   if (!response.ok) throw new Error(`catalog ${response.status}`);
   const data = await response.json();
   const list = parseCatalog(data);
-  const slugs = Array.isArray(data.home && data.home.preview) ? data.home.preview.slice(0, 3) : [];
+  const slugs = Array.isArray(data.home && data.home.preview) ? data.home.preview.slice(0, 4) : [];
   const picked = slugs
     .map((slug) => list.find((game) => game.slug === slug))
     .filter(Boolean);
@@ -159,7 +161,7 @@ async function main() {
   const cards = picked.map((game, index) => card({ ...game, playable: isPlayable(game, ready[index]) }));
   for (const node of cards) moreCard.before(node);
 
-  const open = list.filter((game) => game.status === "playtest");
+  const open = list.filter((game) => game.status === "playtest" && game.wall !== true);
   if (open.length && playtests && playtestList) {
     playtestList.replaceChildren(...open.map(playtestCard));
     playtests.hidden = false;

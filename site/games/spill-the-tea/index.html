@@ -3,7 +3,7 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-		<title>Spill the Tea!</title>
+		<title>Spill the Tea! Web Demo</title>
 		<style>
 html, body, #canvas {
 	margin: 0;
@@ -95,12 +95,18 @@ body {
 
 	<!-- Tea web shell -->
 <meta name="theme-color" content="#093e48">
-<meta name="description" content="Match the props, collect the receipts and solve a wedding mystery. Play a free Daily Dish puzzle every day.">
+<meta name="description" content="Play Spill the Tea! for free. Play the 12-puzzle wedding demo, collect 8 receipts and come back for the Daily Dish.">
 <style>
 body,#status{background:#093e48;color:#fff0d0;font-family:system-ui,sans-serif}
 #status-splash{position:static;display:block;width:min(38vw,30vh,192px);margin:0 auto}
 #status h1{font-size:clamp(22px,6vw,42px);font-weight:900;font-style:italic;color:#ff7381;text-shadow:3px 3px #211923;text-align:center}
-#status-progress{width:min(75%,330px);height:20px;accent-color:#ffcb42}
+#status{visibility:visible;box-sizing:border-box;padding:16px;text-align:center;background:radial-gradient(ellipse at center,#155964,#062c34)}
+#status h1{margin:8px 0 12px}
+#status-progress{display:block;position:static;width:min(75%,330px);height:20px;accent-color:#ffcb42;margin:12px auto}
+#tea-message{font-weight:600;margin:0 0 6px}
+#tea-retry{color:#211923;background:#ffcb42;font:700 17px system-ui;padding:11px 30px;border:3px solid #211923;box-shadow:3px 3px #211923;margin-top:16px;cursor:pointer}
+#tea-retry:focus-visible{outline:3px solid white;outline-offset:5px}
+@media(max-height:450px){#status-splash{width:min(18vh,90px)}#status h1{font-size:22px;margin:4px}}
 #status-notice{max-width:38rem;max-height:38vh;overflow:auto}
 :root{--l:env(safe-area-inset-left,0px);--t:env(safe-area-inset-top,0px);--r:env(safe-area-inset-right,0px);--b:env(safe-area-inset-bottom,0px)}
 </style>
@@ -113,6 +119,7 @@ window.teaReady = persistent => {
   performance.mark('tea-first-frame');
   document.documentElement.dataset.gameReady='true';
   document.documentElement.dataset.storage=persistent?'persistent':'session';
+  document.getElementById('status')?.remove();
 };
 </script>
 
@@ -122,19 +129,53 @@ window.teaReady = persistent => {
 			Your browser does not support the canvas tag.
 		</canvas>
 
-		<noscript>
+		<noscript><style>#status{display:none}</style>
 			Your browser does not support JavaScript.
 		</noscript>
 
 		<div id="status">
-			<img id="status-splash" src="index.icon.png" alt=""><h1>SPILL THE TEA!</h1>
-			<progress aria-label="Loading the wedding issue" id="status-progress"></progress>
-			<div role="alert" id="status-notice"></div>
+			<img id="status-splash" src="index.icon.png" alt=""><h1>SPILL THE TEA! &middot; DEMO</h1>
+			<p id="tea-message" role="status">Opening the first page…</p>
+<progress aria-label="Loading Spill the Tea!" id="status-progress"></progress>
+<button type="button" hidden id="tea-retry">Try again</button>
+<script>
+(() => {
+  const retry = document.getElementById('tea-retry');
+  const progress = document.getElementById('status-progress');
+  const message = document.getElementById('tea-message');
+  let failed = false;
+  retry.addEventListener('click', () => location.reload());
+  window.teaFail = unsupported => {
+    if (document.documentElement.dataset.gameReady || failed) return;
+    failed = true;
+    message.textContent = unsupported
+      ? 'This game needs WebGL 2 and WebAssembly. Try a recent browser with graphics acceleration enabled.'
+      : 'The game couldn’t load. Check your connection and try again.';
+    progress.style.display = 'none';
+    retry.hidden = false;
+  };
+  window.teaProgress = (current, total) => {
+    if (failed || !total) return;
+    const percent = Math.min(100, Math.floor(100 * current / total));
+    message.textContent = percent < 100 ? 'Loading ' + percent + '%' : 'Setting the table…';
+  };
+  window.addEventListener('error', event => {
+    if (event.target?.id === 'tea-engine' || event.target === window) window.teaFail(false);
+  }, true);
+  setTimeout(() => {
+    if (failed || document.documentElement.dataset.gameReady) return;
+    message.textContent = 'Still loading. You can wait or try again.';
+    retry.hidden = false;
+  }, 45000);
+})();
+</script>
+
+			<div id="status-notice"></div>
 		</div>
 
-		<script src="index.js"></script>
+		<script id="tea-engine" src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":7455720,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":7286736,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
@@ -181,7 +222,7 @@ const engine = new Engine(GODOT_CONFIG);
 		} else {
 			setStatusNotice('An unknown error occurred.');
 		}
-		setStatusMode('notice');
+		window.teaFail(false);
 		initializing = false;
 	}
 
@@ -217,15 +258,15 @@ const engine = new Engine(GODOT_CONFIG);
 			});
 		} else {
 			// Display the message as usual
-			const missingMsg = 'This game needs WebGL 2 and WebAssembly. Try a recent browser with hardware acceleration, or another device.\nThe following features required to run Godot projects on the Web are missing:\n';
-			displayFailureNotice(missingMsg + missing.join('\n'));
+			const missingMsg = 'Error\nThe following features required to run Godot projects on the Web are missing:\n';
+			window.teaFail(true); displayFailureNotice(missingMsg + missing.join('\n'));
 		}
 	} else {
 		setStatusMode('progress');
 		engine.startGame({
 			'onProgress': function (current, total) {
 				if (current > 0 && total > 0) {
-					statusProgress.value = current;
+					window.teaProgress(current,total); statusProgress.value = current;
 					statusProgress.max = total;
 				} else {
 					statusProgress.removeAttribute('value');
@@ -233,7 +274,7 @@ const engine = new Engine(GODOT_CONFIG);
 				}
 			},
 		}).then(() => {
-			setStatusMode('hidden');
+			if (document.documentElement.dataset.gameReady) setStatusMode('hidden');
 		}, displayFailureNotice);
 	}
 }());

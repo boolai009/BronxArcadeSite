@@ -327,12 +327,16 @@ function mountPlaytestDisclaimer(game) {
   if (game.status !== "playtest" || document.querySelector(".playtest-disclaimer")) return;
   const note = document.createElement("p");
   note.className = "playtest-disclaimer";
-  const lead = document.createElement("strong");
-  lead.textContent = "Playtest only.";
-  note.append(
-    lead,
-    " This build is ready to try, and it is not the finished game. Anything about it can change or be taken down later, including the rules, the art, the sound, the story, scores, saves, and the playtest itself. A save from this build may not open in a later one."
-  );
+  if (game.label === "demo") {
+    note.textContent = "Free demo: Stone, Copper and Bronze Ages, 24 waves, then Endless.";
+  } else {
+    const lead = document.createElement("strong");
+    lead.textContent = "Playtest only.";
+    note.append(
+      lead,
+      " This build is ready to try, and it is not the finished game. Anything about it can change or be taken down later, including the rules, the art, the sound, the story, scores, saves, and the playtest itself. A save from this build may not open in a later one."
+    );
+  }
   stage.before(note);
 }
 

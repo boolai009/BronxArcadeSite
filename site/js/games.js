@@ -75,9 +75,10 @@ function card(game) {
     img.height = 832;
     media.append(img);
   }
+  const playtest = game.status === "playtest";
   const stamp = document.createElement("span");
-  stamp.className = game.playable ? "stamp live" : "stamp";
-  stamp.textContent = game.playable ? "LIVE" : "SOON";
+  stamp.className = playtest ? "stamp playtest" : game.playable ? "stamp live" : "stamp";
+  stamp.textContent = playtest ? "PLAYTEST" : game.playable ? "LIVE" : "SOON";
   media.append(stamp);
 
   const body = document.createElement("div");
@@ -91,7 +92,7 @@ function card(game) {
   link.textContent = game.title;
   const state = document.createElement("span");
   state.className = "vh";
-  state.textContent = game.playable ? ", playable" : ", coming soon";
+  state.textContent = playtest ? ", playtest" : game.playable ? ", playable" : ", coming soon";
   link.append(state);
   heading.append(link);
 
@@ -116,8 +117,8 @@ function card(game) {
   }
 
   const action = document.createElement("span");
-  action.className = game.playable ? "play" : "play soon";
-  action.textContent = game.playable ? "Play" : "Details";
+  action.className = playtest || game.playable ? "play" : "play soon";
+  action.textContent = playtest ? "Playtest" : game.playable ? "Play" : "Details";
 
   body.append(heading, tagline, action, desc, meta, tagRow);
   article.append(media, body);
