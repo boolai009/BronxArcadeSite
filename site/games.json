@@ -4,6 +4,11 @@
     "preview": ["spill-the-tea", "chrono-spire", "tower-siege", "last-train"],
     "news": [
       {
+        "title": "CritterFold",
+        "line": "Swap critters like cards, bond with them, build them a home.",
+        "href": "/upcoming/critterfold"
+      },
+      {
         "title": "SPILL THE TEA!",
         "line": "Notes, art, and the playtest.",
         "href": "/upcoming/spill-the-tea"
