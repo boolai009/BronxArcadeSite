@@ -1,6 +1,12 @@
 {
   "games": [
     {
+      "slug": "critterfold",
+      "title": "CritterFold",
+      "line": "Swap critters like cards mid-fight, bond with them, and build them a home.",
+      "accent": "#ff6a1a"
+    },
+    {
       "slug": "spill-the-tea",
       "title": "SPILL THE TEA!",
       "line": "Match the props. The playtest is up.",
