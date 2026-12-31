@@ -1,4 +1,4 @@
-import { collectTags, filterGames, isPlayable, normalize, parseCatalog } from "./filter.js";
+import { collectTags, filterGames, isPlayable, normalize, parseCatalog, siteHref } from "./filter.js";
 
 const grid = document.querySelector("#grid");
 const count = document.querySelector("#count");
@@ -87,9 +87,10 @@ function card(game) {
 
   const heading = document.createElement("h3");
   const link = document.createElement("a");
-  link.href = game.status === "coming-soon"
+  const site = siteHref(game);
+  link.href = site || (game.status === "coming-soon"
     ? `/upcoming/${encodeURIComponent(game.slug)}`
-    : `/play?game=${encodeURIComponent(game.slug)}`;
+    : `/play?game=${encodeURIComponent(game.slug)}`);
   link.textContent = game.title;
   const state = document.createElement("span");
   state.className = "vh";
@@ -118,8 +119,8 @@ function card(game) {
   }
 
   const action = document.createElement("span");
-  action.className = playtest || game.playable ? "play" : "play soon";
-  action.textContent = demo ? "Demo" : playtest ? "Playtest" : game.playable ? "Play" : "Details";
+  action.className = playtest || game.playable || site ? "play" : "play soon";
+  action.textContent = demo ? "Demo" : playtest ? "Playtest" : game.playable ? "Play" : site ? "Visit" : "Details";
 
   body.append(heading, tagline, action, desc, meta, tagRow);
   article.append(media, body);

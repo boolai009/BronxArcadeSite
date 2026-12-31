@@ -1,4 +1,4 @@
-import { isPlayable, notesHref, parseCatalog } from "./filter.js";
+import { isPlayable, notesHref, parseCatalog, siteHref } from "./filter.js";
 
 const preview = document.querySelector("#preview");
 const moreCard = document.querySelector("#more");
@@ -62,17 +62,18 @@ function card(game) {
   body.className = "card-body";
   const heading = document.createElement("h3");
   const link = document.createElement("a");
-  link.href = game.status === "coming-soon"
+  const site = siteHref(game);
+  link.href = site || (game.status === "coming-soon"
     ? `/upcoming/${encodeURIComponent(game.slug)}`
-    : `/play?game=${encodeURIComponent(game.slug)}`;
+    : `/play?game=${encodeURIComponent(game.slug)}`);
   link.textContent = game.title;
   heading.append(link);
   const tagline = document.createElement("p");
   tagline.className = "tagline";
   tagline.textContent = game.tagline ?? "";
   const action = document.createElement("span");
-  action.className = playtest || game.playable ? "play" : "play soon";
-  action.textContent = playtest ? "Playtest" : game.playable ? "Play" : "Details";
+  action.className = playtest || game.playable || site ? "play" : "play soon";
+  action.textContent = playtest ? "Playtest" : game.playable ? "Play" : site ? "Visit" : "Details";
   body.append(heading, tagline, action);
   article.append(media, body);
   return article;
@@ -153,7 +154,7 @@ async function main() {
   if (!response.ok) throw new Error(`catalog ${response.status}`);
   const data = await response.json();
   const list = parseCatalog(data);
-  const slugs = Array.isArray(data.home && data.home.preview) ? data.home.preview.slice(0, 4) : [];
+  const slugs = Array.isArray(data.home && data.home.preview) ? data.home.preview.slice(0, 5) : [];
   const picked = slugs
     .map((slug) => list.find((game) => game.slug === slug))
     .filter(Boolean);

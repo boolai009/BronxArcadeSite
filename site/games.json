@@ -1,7 +1,7 @@
 {
-  "about": "List every web game here. Put its index.html in games/<slug>/. status \"auto\" shows Play once that file exists, and Details until then. \"coming-soon\" stays on the wall but will not launch, and it is listed on /upcoming. \"playtest\" stays off the wall and off Games, and it is listed on /playtest. \"wall\": true keeps that playtest on the wall and on Games, and the card still opens /play?game=<slug>. Add \"dev\" as a list of {\"title\",\"href\"} pages under /dev/ for that build. \"hidden\" stays off the wall. \"playable\" always offers Play.",
+  "about": "List every web game here. Put its index.html in games/<slug>/. status \"auto\" shows Play once that file exists, and Details until then. \"coming-soon\" stays on the wall but will not launch, and it is listed on /upcoming. \"playtest\" stays off the wall and off Games, and it is listed on /playtest. \"wall\": true keeps that playtest on the wall and on Games, and the card still opens /play?game=<slug>. Add \"dev\" as a list of {\"title\",\"href\"} pages under /dev/ for that build. \"hidden\" stays off the wall. \"playable\" always offers Play. Add \"site\" with an https address when a game has its own website, and its card opens that.",
   "home": {
-    "preview": ["spill-the-tea", "chrono-spire", "tower-siege", "last-train"],
+    "preview": ["spill-the-tea", "chrono-spire", "tower-siege", "last-train", "critterfold"],
     "news": [
       {
         "title": "CritterFold",
@@ -606,6 +606,26 @@
       "cover": "assets/covers/grimmore.png",
       "accent": "#e6c36a",
       "controls": "Drag pieces from the shelf or the list. Click a candle or the incense to light it. Chalk draws on the open cloth. The book reads a working once. Chant repeats the words."
+    },
+    {
+      "slug": "critterfold",
+      "title": "CritterFold",
+      "tagline": "Discover. Bond. Unfold.",
+      "description": "A creature collecting adventure where your critters are your cards. The picture is concept art. The video game is not playable yet.",
+      "tags": [
+        "action",
+        "adventure",
+        "creatures"
+      ],
+      "engine": "Godot 4.7",
+      "players": "1",
+      "status": "coming-soon",
+      "cover": "assets/covers/critterfold-panel.jpg",
+      "accent": "#ff6a1a",
+      "site": "https://critterfold.com/",
+      "notes": "/upcoming/critterfold",
+      "line": "Swap critters like cards mid-fight, bond with them, and build them a home.",
+      "controls": "The video game is not up yet."
     },
     {
       "slug": "iron-requiem",

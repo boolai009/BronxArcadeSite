@@ -67,6 +67,11 @@ export function notesHref(game) {
   return game.notes === href ? href : "";
 }
 
+/** A game with its own website opens there instead of on this site. */
+export function siteHref(game) {
+  return typeof game?.site === "string" && /^https:\/\/[a-z0-9.-]+\/$/.test(game.site) ? game.site : "";
+}
+
 export function isPlayable(game, exportReady) {
   if (!game || game.status === "hidden" || game.status === "coming-soon") return false;
   if (game.status === "playable") return true;
